@@ -27,7 +27,7 @@ use std::sync::Arc;
 use std::time::Duration;
 
 use tokio::net::{TcpListener, UnixListener};
-use tokio::signal::unix::{SignalKind, signal};
+use tokio::signal::unix::{Signal, SignalKind, signal};
 use tracing::{info, warn};
 
 use uflinux_rds_common::Config;
@@ -117,6 +117,17 @@ async fn run(args: Args, env: Env) -> Result<()> {
     let state = Arc::new(State::new(config, &args.config_path));
     let args = Arc::new(args);
 
+    // Registered here, before the control socket exists, rather than inside the
+    // tasks that wait on them: tokio installs a handler when a watcher is first
+    // polled, not when it is spawned, and the socket is already serving by the
+    // time these tasks get their turn. A client that connects and signals in the
+    // same breath would otherwise meet the default disposition — SIGTERM
+    // killing the broker mid-startup instead of shutting it down cleanly, SIGHUP
+    // losing a reload the same way.
+    let terminate = signal(SignalKind::terminate());
+    let interrupt = signal(SignalKind::interrupt());
+    let sighup = signal(SignalKind::hangup());
+
     let server = control::bind(&args.socket_path, args.take_over).await?;
     info!(
         socket = %server.path().display(),
@@ -137,9 +148,27 @@ async fn run(args: Args, env: Env) -> Result<()> {
         tokio::spawn(server.serve(Arc::clone(&state), Arc::clone(&args))),
         tokio::spawn(web::supervise(Arc::clone(&state), Arc::clone(&args))),
         tokio::spawn(listeners(Arc::clone(&state), Arc::clone(&args))),
-        tokio::spawn(reload(Arc::clone(&state), Arc::clone(&args))),
-        tokio::spawn(shutdown_watcher(Arc::clone(&state))),
     ];
+    match (terminate, interrupt) {
+        (Ok(terminate), Ok(interrupt)) => tasks.push(tokio::spawn(shutdown_watcher(
+            Arc::clone(&state),
+            terminate,
+            interrupt,
+        ))),
+        (Err(error), _) | (_, Err(error)) => {
+            warn!("cannot listen for SIGTERM or SIGINT: {error}");
+        }
+    }
+    match sighup {
+        Ok(sighup) => tasks.push(tokio::spawn(reload(
+            Arc::clone(&state),
+            Arc::clone(&args),
+            sighup,
+        ))),
+        Err(error) => {
+            warn!("cannot listen for SIGHUP: {error}; configuration reloads are disabled");
+        }
+    }
     if !args.idle_quit.is_zero() {
         tasks.push(tokio::spawn(idle_quit(
             Arc::clone(&state),
@@ -392,11 +421,7 @@ where
 
 /// Reload the configuration on `SIGHUP`, the signal the OpenRC `reload` verb
 /// sends. Termination signals belong to [`shutdown_watcher`].
-async fn reload(state: Arc<State>, args: Arc<Args>) {
-    let Ok(mut sighup) = signal(SignalKind::hangup()) else {
-        warn!("cannot listen for SIGHUP; configuration reloads are disabled");
-        return;
-    };
+async fn reload(state: Arc<State>, args: Arc<Args>, mut sighup: Signal) {
     loop {
         tokio::select! {
             received = sighup.recv() => {
@@ -433,16 +458,13 @@ async fn reload(state: Arc<State>, args: Arc<Args>) {
     }
 }
 
-/// Turn `SIGTERM`/`SIGINT` into a shutdown request.
-async fn shutdown_watcher(state: Arc<State>) {
-    let Ok(mut terminate) = signal(SignalKind::terminate()) else {
-        warn!("cannot listen for SIGTERM");
-        return;
-    };
-    let Ok(mut interrupt) = signal(SignalKind::interrupt()) else {
-        warn!("cannot listen for SIGINT");
-        return;
-    };
+/// Turn `SIGTERM`/`SIGINT` into a shutdown request. The handlers come from
+/// [`run`], which registers them before the control socket goes up: a signal
+/// that arrives before this task is first polled is therefore already caught.
+/// Returning here drops them, so a second signal during the shutdown grace
+/// stops the broker the hard way, which is what an escalating service manager
+/// asks for.
+async fn shutdown_watcher(state: Arc<State>, mut terminate: Signal, mut interrupt: Signal) {
     tokio::select! {
         _ = terminate.recv() => info!("SIGTERM received"),
         _ = interrupt.recv() => info!("SIGINT received"),
