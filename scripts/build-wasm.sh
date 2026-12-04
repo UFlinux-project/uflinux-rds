@@ -21,7 +21,7 @@ set -eu
 
 # wasm-bindgen refuses to process a module whose embedded version marker differs
 # from its own, so pin the exact version the crate depends on.
-BINDGEN_VERSION="0.2.122"
+BINDGEN_VERSION="0.2.128"
 CRATE="uflinux-rds-web"
 TARGET="wasm32-unknown-unknown"
 
