@@ -19,6 +19,27 @@ fi
 exec "$UFLINUX_RDS_CARGO" "$@"
 WRAPPER
 chmod +x "$work/wrapper/cargo"
+# Alpine's linker puts the Cortex-A53 erratum 843419 workaround veneers into the
+# aarch64 binaries it links, and BOLT refuses to rewrite one until it is told to drop
+# them: "binary contains Cortex-A53 erratum 843419 workaround veneers; pass
+# --drop-cortex-a53-843419-veneers only if the BOLTed binary will not run on the
+# affected cores". Those cores are Cortex-A53 r0p0 through r0p4, and the erratum is
+# about code that changes what lives at an address after it has been fetched, which is
+# not what a rewritten binary does to itself; BOLT rewrites every branch anyway. Which
+# binaries get veneers is a question about link layout, so the wrapper covers every
+# aarch64 build rather than only the one that failed first. The real path is resolved
+# before the wrapper directory goes on PATH and written into the wrapper itself, so the
+# wrapper cannot recurse.
+case "$target" in
+    aarch64-*)
+        bolt=$(command -v llvm-bolt)
+        cat > "$work/wrapper/llvm-bolt" <<BOLTWRAPPER
+#!/bin/sh
+exec "$bolt" --drop-cortex-a53-843419-veneers "\$@"
+BOLTWRAPPER
+        chmod +x "$work/wrapper/llvm-bolt"
+        ;;
+esac
 PATH="$work/wrapper:$PATH"
 export PATH CARGO_PROFILE_RELEASE_OPT_LEVEL=3 CARGO_PROFILE_RELEASE_LTO=fat CARGO_PROFILE_RELEASE_STRIP=none
 RUSTFLAGS="${RUSTFLAGS:-} -Clink-arg=-Wl,-z,nopack-relative-relocs -Csymbol-mangling-version=v0"
