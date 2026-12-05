@@ -4,11 +4,12 @@ mod config;
 mod protocol;
 
 pub mod openrc;
+pub mod slots;
 
 pub use config::{
     CertificateSource, CodecConfig, Config, ConfigError, DEFAULT_CONFIG_PATH,
     DEFAULT_IDLE_TIMEOUT_SECS, DEFAULT_MAX_FPS, DEFAULT_MAX_SESSIONS, DEFAULT_RDP_PORT,
-    DEFAULT_SESSION_COMMAND, DEFAULT_WEB_PORT, H264Policy, WebConfig,
+    DEFAULT_SESSION_COMMAND, DEFAULT_WEB_PORT, H264Policy, MoonlightConfig, WebConfig,
 };
 pub use protocol::{BrokerState, Reply, Request, SessionInfo, SystemAction};
 

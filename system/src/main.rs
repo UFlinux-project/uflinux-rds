@@ -9,6 +9,7 @@
 mod bus;
 mod certificate;
 mod operations;
+mod moonlight;
 
 pub type Result<T> = std::result::Result<T, String>;
 
@@ -42,6 +43,12 @@ pub enum RdpSystemOperation {
     Status,
     /// Read the local broker's listener and session state.
     BrokerState,
+    MoonlightStatus,
+    MoonlightEnable { enabled: bool },
+    MoonlightPin,
+    MoonlightPair { request: String, pin: String },
+    MoonlightRevoke { client: String },
+    MoonlightDisconnect { session: String },
     /// Apply the Settings panel's supported configuration fields.
     BrokerConfigure {
         config: Box<uflinux_rds_common::Config>,

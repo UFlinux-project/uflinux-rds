@@ -61,7 +61,7 @@ rustls = { workspace = true, features = ["ring"] }
 rustls-pemfile.workspace = true
 rcgen.workspace = true
 pam = { workspace = true, optional = true }
-nix.workspace = true
+nix = { workspace = true, features = ["socket", "uio"] }
 libc.workspace = true
 tracing.workspace = true
 tracing-subscriber.workspace = true
@@ -73,3 +73,8 @@ base64.workspace = true
 [lints.rust]
 unsafe_op_in_unsafe_fn = "deny"
 unused_must_use = "deny"
+
+[[bin]]
+name = "uflinux-moonlight-session"
+path = "src/moonlight.rs"
+required-features = ["pam"]

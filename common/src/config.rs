@@ -46,6 +46,13 @@ pub struct Config {
     pub session_command: String,
     pub codec: CodecConfig,
     pub web: WebConfig,
+    pub moonlight: MoonlightConfig,
+}
+
+#[derive(Debug, Clone, Default, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(default, deny_unknown_fields)]
+pub struct MoonlightConfig {
+    pub enabled: bool,
 }
 
 /// Codec negotiation policy and encoder tuning.
@@ -143,6 +150,7 @@ impl Default for Config {
             session_command: DEFAULT_SESSION_COMMAND.to_owned(),
             codec: CodecConfig::default(),
             web: WebConfig::default(),
+            moonlight: MoonlightConfig::default(),
         }
     }
 }
@@ -363,6 +371,13 @@ pub enum ConfigError {
 
 #[cfg(test)]
 mod tests {
+    #[test]
+    fn older_configuration_leaves_moonlight_disabled() {
+        let config: super::Config = serde_json::from_str(r#"{"enabled":true}"#).unwrap();
+        assert!(config.enabled);
+        assert!(!config.moonlight.enabled);
+    }
+
     use super::*;
 
     #[test]

@@ -127,6 +127,14 @@ pub fn run() -> Result<()> {
 
 async fn execute(operation: &RdpSystemOperation) -> Result<serde_json::Value> {
     match operation {
+        RdpSystemOperation::MoonlightEnable { enabled } => {
+            crate::moonlight::set_enabled(*enabled).await
+        }
+        RdpSystemOperation::MoonlightStatus
+        | RdpSystemOperation::MoonlightPin
+        | RdpSystemOperation::MoonlightPair { .. }
+        | RdpSystemOperation::MoonlightRevoke { .. }
+        | RdpSystemOperation::MoonlightDisconnect { .. } => crate::moonlight::execute(operation).await,
         RdpSystemOperation::Enable => {
             // The runlevel decides whether the broker starts, but the broker
             // reads its own state out of the configuration file, so both have
@@ -341,11 +349,11 @@ fn command(executable: &Path, args: &[&str], timeout: u64) -> Result<String> {
     }
 }
 
-async fn rc_update(args: &[&'static str]) -> Result<serde_json::Value> {
+pub(crate) async fn rc_update(args: &[&'static str]) -> Result<serde_json::Value> {
     run_openrc(uflinux_rds_common::openrc::rc_update(), args).await
 }
 
-async fn rc_service(args: &[&'static str]) -> Result<serde_json::Value> {
+pub(crate) async fn rc_service(args: &[&'static str]) -> Result<serde_json::Value> {
     run_openrc(uflinux_rds_common::openrc::rc_service(), args).await
 }
 
@@ -380,7 +388,7 @@ async fn authorized(
     operation: &RdpSystemOperation,
 ) -> Result<()> {
     let action = match operation {
-        RdpSystemOperation::Status | RdpSystemOperation::BrokerState => return Ok(()),
+        RdpSystemOperation::Status | RdpSystemOperation::BrokerState | RdpSystemOperation::MoonlightStatus => return Ok(()),
         RdpSystemOperation::ApplyCertificate { .. } => "org.uflinux.rds.certificate",
         _ => "org.uflinux.rds.configure",
     };

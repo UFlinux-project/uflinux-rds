@@ -398,6 +398,22 @@ where
         return;
     }
 
+    let reservation = if unsafe { libc::geteuid() } == 0 {
+        let runtime = args.socket_path.parent().unwrap_or(std::path::Path::new("/run/uflinux-rds"));
+        match uflinux_rds_common::slots::reserve(runtime, config.max_sessions) {
+            Ok(Some(slot)) => Some(slot),
+            Ok(None) => {
+                warn!("refusing {peer}: the shared session limit is reached");
+                return;
+            }
+            Err(error) => {
+                warn!("refusing {peer}: cannot reserve a session slot: {error}");
+                return;
+            }
+        }
+    } else {
+        None
+    };
     let config_path = state.config_path();
     match session::spawn(
         &args.session_binary,
@@ -410,7 +426,11 @@ where
             let pid = session::pid_of(&spawned.child);
             let id = state.add_session(pid);
             info!("session {id} for {peer} started as pid {pid}");
-            tokio::spawn(session::watch(spawned, Arc::clone(state), id));
+            let state = Arc::clone(state);
+            tokio::spawn(async move {
+                let _reservation = reservation;
+                session::watch(spawned, state, id).await;
+            });
         }
         Err(error) => {
             warn!("refusing {peer}: {error}");

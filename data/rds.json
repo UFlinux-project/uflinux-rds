@@ -15,6 +15,9 @@
     "max_fps": 30,
     "vaapi_device": null
   },
+  "moonlight": {
+    "enabled": false
+  },
   "web": {
     "enabled": true,
     "port": 3390,

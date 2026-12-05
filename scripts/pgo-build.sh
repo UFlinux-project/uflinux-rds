@@ -110,7 +110,7 @@ has_profile() {
         exit 1
     fi
 }
-set -- --workspace --bins --frozen --target "$target" --target-dir "$work" \
+set -- --workspace --frozen --target "$target" --target-dir "$work" \
     --bin uflinux-rdsd --bin uflinux-rds-web --bin uflinux-rdp-session \
     --bin uflinux-rdsctl --bin uflinux-rds-system
 # The packaging recipe selects the optional capabilities; cargo-pgo rebuilds

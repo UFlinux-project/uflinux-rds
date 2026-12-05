@@ -210,3 +210,25 @@ repository at one commit that `scripts/update-rds.py` of that repository moves t
 the head of the default branch, and publishes the result into the apps index the
 desktop subscribes to. UFLinux's images install the broker from there, disabled,
 and Settings is what turns it on.
+
+## Moonlight streaming
+
+Install `uflinux-rds-moonlight` and turn on **Moonlight (GameStream)** in
+**Settings → Remote Desktop**. Moonlight has its own switch and service. Both
+services use the RDS account allow-lists and share the maximum session count.
+
+- With the Moonlight GUI, start pairing on the client and enter the displayed PIN
+  on the client's pairing request in Settings. Use **Refresh pairing requests**
+  if the request has yet to appear.
+- With Moonlight Qt's command line, choose **Show PIN** in Settings and run
+  `moonlight pair HOST --pin PIN` on the client within one minute.
+
+Choose **Desktop** in Moonlight and sign in with a UFLinux account in ReGreet.
+**Disconnect** keeps the desktop available to the same paired client for five
+minutes, including running applications. **Quit** or logging out ends the
+desktop immediately. Launch Desktop again to choose a different account.
+Moonlight can request a different resolution and frame rate on reconnect.
+
+The server uses TCP ports 47984, 47989 and 48010 and UDP ports 47999, 48100
+and 48200. LAN discovery also uses mDNS. The host certificate, key and paired
+client records are in `/var/lib/uflinux-rds-moonlight`.
