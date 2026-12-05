@@ -168,8 +168,8 @@ RDS uses IronRDP's upstream Git repository because `ironrdp-web` is unpublished.
 From this directory, run `cargo update -p ironrdp` to refresh the upstream
 revision in `Cargo.lock`, then rebuild the browser assets and gateway.
 
-The GitHub Actions package build regenerates the browser bundle in the RDS
-package's `prepare()` step. It runs Binaryen's `wasm-opt -Os` after
+The package build regenerates the browser bundle in the RDS package's
+`prepare()` step. It runs Binaryen's `wasm-opt -Os` after
 wasm-bindgen, then generates Brotli assets before compiling the gateway. The Wasm module
 and its generated JavaScript loader are build outputs. The console controller
 lives in the Rust web client.
@@ -188,8 +188,25 @@ _rds_features="uflinux-rds-gateway/pam,uflinux-rds-server/pam,uflinux-rds-server
 
 `pam` is opt-in because `pam-sys` runs bindgen, which needs libclang and the
 libpam headers. `scripts/pgo-build.sh` does the profile-guided and BOLT-optimized
-build used by `aports/uflinux-rds`, the same way `settings/` does for Settings:
-train, rebuild with `-fprofile-generate`, train again, `llvm-bolt`, train a third
+build the packaged binaries are built with: train, rebuild with
+`-fprofile-generate`, train again, `llvm-bolt`, train a third
 time. `scripts/pgo-train.sh` drives one real loop — start the broker, log in over
 the web gateway, watch a session appear, disconnect — and needs a session bus
 and `gdbus`; the session program itself is stubbed out with `/bin/true`.
+
+That pipeline needs `cargo-pgo`, which the recipe installs beside the build, and
+`llvm-bolt` and `merge-fdata`, which it expects on `PATH`. Alpine publishes
+neither, so the recipe's own repository builds BOLT once out of the LLVM sources
+for all its profiled packages and hands it over as a package instead of this
+workspace compiling it again. It is also why the flag for the Cortex-A53 erratum
+veneers is passed by a wrapper around `llvm-bolt` in this workspace rather than
+by the caller: `cargo-pgo` replaces BOLT's flag set rather than adding to it.
+
+## Packaging
+
+The recipe is `aports/apps/uflinux-rds/APKBUILD` in
+[UFlinux-project/apps](https://github.com/UFlinux-project/apps), which pins this
+repository at one commit that `scripts/update-rds.py` of that repository moves to
+the head of the default branch, and publishes the result into the apps index the
+desktop subscribes to. UFLinux's images install the broker from there, disabled,
+and Settings is what turns it on.
