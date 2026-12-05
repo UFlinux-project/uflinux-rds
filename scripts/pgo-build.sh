@@ -8,6 +8,13 @@ work=$base/rds-pgo
 profiles=$base/rds-training
 replay=${UFLINUX_RDS_PGO_REPLAY:-0}
 mkdir -p "$work/wrapper"
+# The profiles directory is where a run leaves what it measured, for the replay at the
+# top of this script to pick up. The script reads it only in that mode and writes it in
+# every mode, and it never created it: where this script was written the build harness
+# made the directory, and in a packaging recipe's own target directory, which starts
+# empty on a cold cache, the copy at the end of a run had nowhere to go and failed the
+# build after two hours of compiling.
+mkdir -p "$profiles"
 rm -rf "$work/pgo-profiles" "$work/bolt-profiles"
 export UFLINUX_RDS_CARGO
 UFLINUX_RDS_CARGO=$(command -v cargo)
