@@ -1,7 +1,7 @@
 #!/sbin/openrc-run
 # shellcheck shell=sh disable=SC2034
 
-description="UFLinux Remote Desktop broker"
+description="UFlinux Remote Desktop broker"
 
 # No command_user on purpose: the broker must stay root. It forks a session host
 # per connection, and the host validates the RDP credentials and only then drops

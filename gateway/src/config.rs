@@ -31,7 +31,7 @@ pub struct Args {
 impl Args {
     /// `--help` / `-h` text.
     pub const HELP: &str = "\
-uflinux-rds-web — UFLinux RDS web gateway
+uflinux-rds-web — UFlinux RDS web gateway
 
 USAGE:
     uflinux-rds-web [OPTIONS]

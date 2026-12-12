@@ -1,6 +1,6 @@
 [package]
 name = "uflinux-rds-ctl"
-description = "Command-line control for the UFLinux RDS broker"
+description = "Command-line control for the UFlinux RDS broker"
 version.workspace = true
 edition.workspace = true
 license.workspace = true

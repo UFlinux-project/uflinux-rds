@@ -1,6 +1,6 @@
 [package]
 name = "uflinux-rds-web"
-description = "WebAssembly RDP client for the UFLinux RDS web gateway"
+description = "WebAssembly RDP client for the UFlinux RDS web gateway"
 version.workspace = true
 edition.workspace = true
 license.workspace = true

@@ -1,6 +1,6 @@
 [package]
 name = "uflinux-rds-common"
-description = "UFLinux RDS configuration schema and broker control protocol"
+description = "UFlinux RDS configuration schema and broker control protocol"
 version.workspace = true
 edition.workspace = true
 license.workspace = true

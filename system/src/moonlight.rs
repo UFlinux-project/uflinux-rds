@@ -12,7 +12,7 @@ const SOCKET: &str = "/run/uflinux-rds-moonlight/wolf/control.sock";
 
 pub async fn set_enabled(enabled: bool) -> Result<Value> {
     if enabled && !std::path::Path::new(WOLF).is_file() {
-        return Err("The UFLinux Moonlight package is missing".into());
+        return Err("The UFlinux Moonlight package is missing".into());
     }
     let path = config_file_path();
     let mut config = Config::load(&path).map_err(|error| error.to_string())?;

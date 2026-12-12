@@ -1,6 +1,6 @@
 [package]
 name = "uflinux-rds-gateway"
-description = "UFLinux RDS web gateway: axum HTTPS server and RDCleanPath WebSocket bridge"
+description = "UFlinux RDS web gateway: axum HTTPS server and RDCleanPath WebSocket bridge"
 version.workspace = true
 edition.workspace = true
 license.workspace = true

@@ -1,6 +1,6 @@
 [package]
 name = "uflinux-rds-wayland"
-description = "Headless Wayland compositor spawn, capture and input injection for UFLinux RDS"
+description = "Headless Wayland compositor spawn, capture and input injection for UFlinux RDS"
 version.workspace = true
 edition.workspace = true
 license.workspace = true

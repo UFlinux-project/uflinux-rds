@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN" "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
 <policyconfig>
-  <vendor>UFLinux</vendor>
+  <vendor>UFlinux</vendor>
   <icon_name>org.uflinux.Settings</icon_name>
   <action id="org.uflinux.rds.configure">
     <description>Manage Remote Desktop settings and sessions</description>

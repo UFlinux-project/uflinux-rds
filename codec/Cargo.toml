@@ -1,6 +1,6 @@
 [package]
 name = "uflinux-rds-codec"
-description = "Encoder tier selection and H.264 backends for UFLinux RDS"
+description = "Encoder tier selection and H.264 backends for UFlinux RDS"
 version.workspace = true
 edition.workspace = true
 license.workspace = true

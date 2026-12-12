@@ -1,6 +1,6 @@
 [package]
 name = "uflinux-rds-broker"
-description = "Resident UFLinux RDS broker: listeners, fork-per-connection, session roster"
+description = "Resident UFlinux RDS broker: listeners, fork-per-connection, session roster"
 version.workspace = true
 edition.workspace = true
 license.workspace = true

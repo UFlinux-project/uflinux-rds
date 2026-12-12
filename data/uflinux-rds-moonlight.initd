@@ -1,7 +1,7 @@
 #!/sbin/openrc-run
 # shellcheck shell=sh disable=SC2034
 
-description="UFLinux Moonlight streaming"
+description="UFlinux Moonlight streaming"
 command="/usr/libexec/uflinux-moonlight-session"
 command_background=true
 pidfile="/run/uflinux-rds-moonlight/supervisor.pid"

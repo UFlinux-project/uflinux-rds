@@ -1,6 +1,6 @@
 [package]
 name = "uflinux-rds-server"
-description = "Per-connection UFLinux RDS session host"
+description = "Per-connection UFlinux RDS session host"
 version.workspace = true
 edition.workspace = true
 license.workspace = true

@@ -1,6 +1,6 @@
 [package]
 name = "uflinux-rds-system"
-description = "Privileged helper for the UFLinux Remote Desktop service"
+description = "Privileged helper for the UFlinux Remote Desktop service"
 version.workspace = true
 edition.workspace = true
 license.workspace = true

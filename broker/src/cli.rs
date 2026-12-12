@@ -24,7 +24,7 @@ const DEFAULT_IDLE_QUIT_SECS: u64 = 45;
 
 /// Text printed for `-h`/`--help` and on a parse failure.
 pub(crate) const HELP: &str = "\
-uflinux-rdsd — UFLinux remote-desktop broker
+uflinux-rdsd — UFlinux remote-desktop broker
 
 USAGE
   uflinux-rdsd [OPTIONS]
