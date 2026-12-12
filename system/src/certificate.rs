@@ -174,7 +174,7 @@ fn generate_rsa_pem() -> Result<String> {
     use rsa::pkcs8::EncodePrivateKey;
 
     let mut rng = rsa::rand_core::UnwrapErr(getrandom::SysRng);
-    let private = rsa::RsaPrivateKey::new(&mut rng, 2048).map_err(|e| e.to_string())?;
+    let private = rsa::PrivateKey::new(&mut rng, 2048).map_err(|e| e.to_string())?;
     let pem = private
         .to_pkcs8_pem(rsa::pkcs8::LineEnding::LF)
         .map_err(|error| error.to_string())?;

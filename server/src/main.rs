@@ -1246,10 +1246,10 @@ impl InputBridge {
 impl RdpServerInputHandler for InputBridge {
     fn keyboard(&mut self, event: KeyboardEvent) {
         match event {
-            KeyboardEvent::Pressed { code, extended } => {
+            KeyboardEvent::Pressed { code, extended, .. } => {
                 self.send_key(keysym_for(code, extended), true)
             }
-            KeyboardEvent::Released { code, extended } => {
+            KeyboardEvent::Released { code, extended, .. } => {
                 self.send_key(keysym_for(code, extended), false)
             }
             KeyboardEvent::UnicodePressed(value) => {

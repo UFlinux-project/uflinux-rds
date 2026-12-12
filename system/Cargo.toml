@@ -23,7 +23,7 @@ rcgen.workspace = true
 rustls-pemfile.workspace = true
 # RSA-2048 key generation; rcgen's ring backend signs RSA but cannot generate
 # the key, so the pair is keyed here and signed through rcgen.
-rsa = "=0.10.0-rc.18"
+rsa = "0.10"
 getrandom = { version = "=0.4.3", features = ["sys_rng"] }
 # rcgen depends on `time` without the formatting/parsing features; Status must
 # render RFC 3339 expiry stamps, so request them explicitly.

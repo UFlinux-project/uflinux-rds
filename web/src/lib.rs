@@ -255,8 +255,24 @@ pub async fn connect(options: ConnectOptions) -> Result<Client, JsValue> {
     let (cw, ch) = canvas_size(&canvas);
 
     let mut b = construct(&bridge, "SessionBuilder", &[])?;
-    b = call_method(&b, "username", &[JsValue::from_str(&options.username)])?;
-    b = call_method(&b, "password", &[JsValue::from_str(&options.password)])?;
+    let credentials = js_sys::Object::new();
+    Reflect::set(
+        &credentials,
+        &JsValue::from_str("username"),
+        &JsValue::from_str(&options.username),
+    )?;
+    Reflect::set(
+        &credentials,
+        &JsValue::from_str("password"),
+        &JsValue::from_str(&options.password),
+    )?;
+    let credentials_callback =
+        Closure::<dyn Fn() -> js_sys::Object>::new(move || credentials.clone());
+    let logon = Extension::create(
+        "credentials_callback".to_owned(),
+        credentials_callback.as_ref().clone(),
+    );
+    b = call_method(&b, "extension", &[logon.into()])?;
     b = call_method(
         &b,
         "destination",

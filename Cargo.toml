@@ -11,28 +11,29 @@ rust-version = "1.94"
 homepage = "https://uflinux.org"
 repository = "https://github.com/UFlinux-project/uflinux"
 
-# Use one upstream source for all IronRDP crates, including the unpublished
-# web client. Cargo.lock records the resolved revision for distro builds.
+# Pin all IronRDP crates, including the unpublished web client, to the
+# same upstream release commit.
 [workspace.dependencies]
-ironrdp = { git = "https://github.com/Devolutions/IronRDP", default-features = false }
-ironrdp-server = { git = "https://github.com/Devolutions/IronRDP", default-features = false }
-ironrdp-egfx = { git = "https://github.com/Devolutions/IronRDP" }
-ironrdp-acceptor = { git = "https://github.com/Devolutions/IronRDP" }
-ironrdp-pdu = { git = "https://github.com/Devolutions/IronRDP" }
-ironrdp-core = { git = "https://github.com/Devolutions/IronRDP" }
-ironrdp-cliprdr = { git = "https://github.com/Devolutions/IronRDP" }
-ironrdp-rdpsnd = { git = "https://github.com/Devolutions/IronRDP" }
-ironrdp-graphics = { git = "https://github.com/Devolutions/IronRDP" }
-ironrdp-input = { git = "https://github.com/Devolutions/IronRDP" }
-ironrdp-rdcleanpath = { git = "https://github.com/Devolutions/IronRDP" }
+iron-remote-desktop = { git = "https://github.com/Devolutions/IronRDP", tag = "ironrdp-egfx-v0.5.1" }
+ironrdp = { git = "https://github.com/Devolutions/IronRDP", tag = "ironrdp-egfx-v0.5.1", default-features = false }
+ironrdp-server = { git = "https://github.com/Devolutions/IronRDP", tag = "ironrdp-egfx-v0.5.1", default-features = false }
+ironrdp-egfx = { git = "https://github.com/Devolutions/IronRDP", tag = "ironrdp-egfx-v0.5.1" }
+ironrdp-acceptor = { git = "https://github.com/Devolutions/IronRDP", tag = "ironrdp-egfx-v0.5.1" }
+ironrdp-pdu = { git = "https://github.com/Devolutions/IronRDP", tag = "ironrdp-egfx-v0.5.1" }
+ironrdp-core = { git = "https://github.com/Devolutions/IronRDP", tag = "ironrdp-egfx-v0.5.1" }
+ironrdp-cliprdr = { git = "https://github.com/Devolutions/IronRDP", tag = "ironrdp-egfx-v0.5.1" }
+ironrdp-rdpsnd = { git = "https://github.com/Devolutions/IronRDP", tag = "ironrdp-egfx-v0.5.1" }
+ironrdp-graphics = { git = "https://github.com/Devolutions/IronRDP", tag = "ironrdp-egfx-v0.5.1" }
+ironrdp-input = { git = "https://github.com/Devolutions/IronRDP", tag = "ironrdp-egfx-v0.5.1" }
+ironrdp-rdcleanpath = { git = "https://github.com/Devolutions/IronRDP", tag = "ironrdp-egfx-v0.5.1" }
 # ironrdp-server does not re-export these, but the EGFX wire path needs them:
 # drain_output() yields DvcMessage, which must be wrapped with
 # encode_dvc_messages() into SvcMessage before being sent as
 # EgfxServerMessage::SendMessages.
-ironrdp-svc = { git = "https://github.com/Devolutions/IronRDP" }
-ironrdp-dvc = { git = "https://github.com/Devolutions/IronRDP" }
-ironrdp-displaycontrol = { git = "https://github.com/Devolutions/IronRDP" }
-ironrdp-web = { git = "https://github.com/Devolutions/IronRDP", default-features = false }
+ironrdp-svc = { git = "https://github.com/Devolutions/IronRDP", tag = "ironrdp-egfx-v0.5.1" }
+ironrdp-dvc = { git = "https://github.com/Devolutions/IronRDP", tag = "ironrdp-egfx-v0.5.1" }
+ironrdp-displaycontrol = { git = "https://github.com/Devolutions/IronRDP", tag = "ironrdp-egfx-v0.5.1" }
+ironrdp-web = { git = "https://github.com/Devolutions/IronRDP", tag = "ironrdp-egfx-v0.5.1", default-features = false }
 
 tokio = { version = "1.52", default-features = false, features = ["rt-multi-thread", "macros", "net", "io-util", "sync", "time", "signal"] }
 tokio-rustls = { version = "0.26", default-features = false }

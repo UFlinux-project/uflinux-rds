@@ -165,8 +165,9 @@ be pointed at any local RDP server.
 ## Building
 
 RDS uses IronRDP's upstream Git repository because `ironrdp-web` is unpublished.
-From this directory, run `cargo update -p ironrdp` to refresh the upstream
-revision in `Cargo.lock`, then rebuild the browser assets and gateway.
+All IronRDP dependencies use the same release tag in the workspace
+`Cargo.toml`. To upgrade, change those tags together, run
+`cargo update -p ironrdp`, then rebuild the browser assets and gateway.
 
 The package build regenerates the browser bundle in the RDS package's
 `prepare()` step. It runs Binaryen's `wasm-opt -Os` after
