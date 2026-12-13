@@ -11,7 +11,7 @@ static SOCKET_SEQ: AtomicU32 = AtomicU32::new(0);
 /// Everything the backend needs to know in order to start one desktop.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct DesktopSpec {
-    /// Session program to execute, e.g. `uflinux-session` or `labwc`.
+    /// Session program to execute, e.g. `uflinux-session` or `pila`.
     ///
     /// A bare name is looked up in `$PATH`; a value containing `/` is used as
     /// a path. `None` in [`Config::session_command`] maps to the default
@@ -23,6 +23,8 @@ pub struct DesktopSpec {
     pub width: u32,
     /// Initial vertical resolution of the desktop, in pixels.
     pub height: u32,
+    /// Headless refresh rate, in Hz.
+    pub refresh: u32,
     /// Drop privileges to this user before executing the compositor.
     /// `None` inherits the credentials of the RDS process.
     pub user: Option<String>,
@@ -38,11 +40,8 @@ impl DesktopSpec {
     ///
     /// This is the distro launcher rather than a bare compositor: it starts
     /// `dbus-run-session` and `uflinux-compositor`, so the shell and everything
-    /// else in `/etc/xdg/labwc/autostart` get a session bus.
+    /// else in `/usr/libexec/uflinux-autostart` get a session bus.
     pub const DEFAULT_COMMAND: &'static str = "uflinux-session";
-
-    /// Compositor fallbacks tried when [`Self::command`] cannot be executed.
-    pub const FALLBACK_COMMANDS: &'static [&'static str] = &["cage"];
 
     /// A spec for `command` at `width`x`height`, running as the calling user
     /// below `runtime_dir`.
@@ -56,6 +55,7 @@ impl DesktopSpec {
             command: command.into(),
             width,
             height,
+            refresh: 60,
             user: None,
             session_id: None,
             runtime_dir: runtime_dir.into(),
@@ -80,10 +80,7 @@ impl DesktopSpec {
 
     /// A unique socket name for this session.
     ///
-    /// Informational: wlroots compositors create their listening socket with
-    /// `wl_display_add_socket_auto`, which picks its own `wayland-N` name
-    /// inside [`Self::runtime_dir`], so the name actually used is discovered
-    /// after startup rather than dictated by it.
+    /// Pila chooses its own wayland-N socket. Discover it after startup.
     pub fn socket_name(&self) -> String {
         let seq = SOCKET_SEQ.fetch_add(1, Ordering::Relaxed);
         format!("wayland-uflinux-{}-{seq}", std::process::id())
@@ -96,7 +93,11 @@ impl DesktopSpec {
     }
 
     pub(crate) fn validate(&self) -> Result<(), BackendError> {
-        if self.width == 0 || self.height == 0 {
+        if !(1..=8192).contains(&self.width)
+            || !(1..=8192).contains(&self.height)
+            || self.width * self.height > 33_554_432
+            || !(1..=240).contains(&self.refresh)
+        {
             return Err(BackendError::spawn(
                 self.effective_command().to_owned(),
                 format!("invalid desktop size {}x{}", self.width, self.height),
@@ -131,25 +132,25 @@ mod tests {
 
     #[test]
     fn socket_names_are_unique() {
-        let spec = DesktopSpec::new("labwc", 64, 64, "/tmp/x");
+        let spec = DesktopSpec::new("pila", 64, 64, "/tmp/x");
         assert_ne!(spec.socket_name(), spec.socket_name());
     }
 
     #[test]
     fn socket_path_is_under_runtime_dir() {
-        let spec = DesktopSpec::new("labwc", 64, 64, "/run/user/1000/sess");
+        let spec = DesktopSpec::new("pila", 64, 64, "/run/user/1000/sess");
         let path = spec.socket_path("wayland-1");
         assert_eq!(path, PathBuf::from("/run/user/1000/sess/wayland-1"));
     }
 
     #[test]
     fn zero_sized_desktop_is_rejected() {
-        let err = DesktopSpec::new("labwc", 0, 720, "/tmp/x")
+        let err = DesktopSpec::new("pila", 0, 720, "/tmp/x")
             .validate()
             .unwrap_err();
         match err {
             BackendError::Spawn { command, reason } => {
-                assert_eq!(command, "labwc");
+                assert_eq!(command, "pila");
                 assert!(reason.contains("0x720"), "{reason}");
             }
             other => panic!("unexpected error: {other:?}"),
@@ -158,7 +159,7 @@ mod tests {
 
     #[test]
     fn empty_runtime_dir_is_rejected() {
-        let spec = DesktopSpec::new("labwc", 64, 64, "");
+        let spec = DesktopSpec::new("pila", 64, 64, "");
         assert!(spec.validate().is_err());
     }
 }

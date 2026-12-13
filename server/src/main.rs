@@ -646,6 +646,8 @@ impl DesktopLauncher {
             u32::from(initial.height),
             dir,
         );
+        let fps = plan.pacer.fps();
+        spec.refresh = if fps == 0 { 60 } else { fps.min(240) };
         spec.session_id = session_id.map(str::to_owned);
         if let Some(owner) = &owner {
             spec = spec.with_user(owner.name.clone());
@@ -928,6 +930,7 @@ fn build_server(parts: ServerParts) -> RdpServer {
     let displayed = secured
         .with_input_handler(bridge)
         .with_display_handler(display)
+        .with_honor_client_desktop_size(Some(SessionDisplay::MAX_INITIAL_SIZE))
         .with_cliprdr_factory(Some(Box::new(clipboard::Factory::new(Arc::clone(
             &desktop_endpoint,
         )))))

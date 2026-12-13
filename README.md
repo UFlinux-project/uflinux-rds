@@ -86,7 +86,7 @@ The session host creates private desktop runtime directories under
    user's supplementary groups and a private `XDG_RUNTIME_DIR` owned by it —
    and starts the headless compositor for `session_command` (by default the
    `uflinux-session` launcher, so the session gets its own D-Bus session bus,
-   `uflinux-compositor`, labwc and everything in `/etc/xdg/labwc/autostart`),
+   `uflinux-compositor`, pila and everything in `/usr/libexec/uflinux-autostart`),
    attaching to it over Wayland using the virtual-pointer, virtual-keyboard and
    screencopy protocols. Input is injected rather than shared, so two users on
    one machine cannot see or drive each other's desktop. This is why the service

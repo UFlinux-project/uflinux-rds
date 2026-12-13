@@ -67,7 +67,7 @@ use crate::spec::DesktopSpec;
 /// directives are resolved by the compositor against the system xkb rules.
 const KEYMAP: &[u8] = include_bytes!("keymap/us.xkb");
 /// `zwp_virtual_keyboard_v1::keymap` format of an XKB text keymap
-/// Compile the labwc keyboard settings for the virtual keyboard. Read only
+/// Compile the Pila keyboard settings for the virtual keyboard. Read only
 /// assignment values and use the distro's XKB data directory.
 fn keymap(spec: &DesktopSpec) -> Vec<u8> {
     use std::io::Read;
@@ -99,6 +99,22 @@ fn keymap(spec: &DesktopSpec) -> Vec<u8> {
         if file.take(65_537).read_to_string(&mut input).is_err() || input.len() > 65_536 {
             return;
         }
+        if path.extension().is_some_and(|ext| ext == "toml") {
+            let Ok(config) = input.parse::<toml::Table>() else {
+                return;
+            };
+            let Some(kb) = config.get("keyboard").and_then(toml::Value::as_table) else {
+                return;
+            };
+            input = ["layout", "variant", "model", "options"]
+                .into_iter()
+                .filter_map(|key| {
+                    let v = kb.get(key)?.as_str()?;
+                    (!v.contains(['\n', '\r']))
+                        .then(|| format!("XKB_DEFAULT_{}={v}\n", key.to_uppercase()))
+                })
+                .collect();
+        }
         for line in input.lines() {
             let Some((name, value)) = line.trim().split_once('=') else {
                 continue;
@@ -117,16 +133,15 @@ fn keymap(spec: &DesktopSpec) -> Vec<u8> {
         }
     };
 
-    read_settings(std::path::Path::new("/etc/xdg/labwc/environment"), 0);
+    read_settings(std::path::Path::new("/etc/uflinux-keyboard"), 0);
     if let Some(user) = spec
         .user
         .as_deref()
         .and_then(|name| nix::unistd::User::from_name(name).ok().flatten())
     {
-        read_settings(
-            &user.dir.join(".config/labwc/environment"),
-            user.uid.as_raw(),
-        );
+        for name in ["uflinux-migrated.toml", "config.toml"] {
+            read_settings(&user.dir.join(".config/pila").join(name), user.uid.as_raw());
+        }
     }
     if values.iter().all(Option::is_none) {
         return KEYMAP.to_vec();
@@ -158,9 +173,6 @@ fn keymap(spec: &DesktopSpec) -> Vec<u8> {
 
 /// (`XKB_KEYMAP_FORMAT_TEXT_V1`).
 const KEYMAP_FORMAT_XKB_V1: u32 = 1;
-/// How long the event loop blocks in `poll` before re-checking the command
-/// channel. Bounds shutdown latency without busy-waiting.
-const POLL_TIMEOUT_MS: i32 = 16;
 /// Depth of the frame rendezvous channel.
 const FRAME_CHANNEL_DEPTH: usize = 1;
 const OUTPUT_CONFIG_TIMEOUT: Duration = Duration::from_secs(2);
@@ -175,6 +187,8 @@ enum Command {
 
 /// State shared between the API thread and the event-loop thread.
 struct Shared {
+    // One eventfd coalesces bursts of input while the Wayland thread sleeps.
+    wake: OwnedFd,
     size: Mutex<(u32, u32)>,
     error: Mutex<Option<BackendError>>,
 }
@@ -235,7 +249,6 @@ impl Drop for ShmBuffer {
 struct Capture {
     /// Held so the frame proxy stays referenced for the lifetime of the
     /// capture; dropping the last reference destroys it.
-    #[allow(dead_code)]
     frame: ZwlrScreencopyFrameV1,
     width: u32,
     height: u32,
@@ -655,7 +668,11 @@ impl Session {
                 return;
             }
         }
-        proxy.copy_with_damage(&buffer);
+        if self.previous_size == (width, height) {
+            proxy.copy_with_damage(&buffer);
+        } else {
+            proxy.copy(&buffer);
+        }
     }
 
     /// (Re)create the capture memfd and its read-only mapping. Returns false
@@ -741,6 +758,13 @@ impl Dispatch<ZwlrScreencopyFrameV1, ()> for Session {
         _conn: &Connection,
         _qhandle: &QueueHandle<Session>,
     ) {
+        if session
+            .capture
+            .as_ref()
+            .is_none_or(|capture| capture.frame != *proxy)
+        {
+            return;
+        }
         match event {
             frame_evt::Event::Buffer {
                 format,
@@ -748,7 +772,7 @@ impl Dispatch<ZwlrScreencopyFrameV1, ()> for Session {
                 height,
                 stride,
             } => {
-                // wlroots offers the output's native format. `setup_buffer`
+                // Pila offers the output's native format. `setup_buffer`
                 // rejects anything we cannot turn into RGBA8888.
                 let offered = match format {
                     WEnum::Value(format) => Some(format),
@@ -870,7 +894,14 @@ impl Dispatch<ZwlrOutputConfigurationV1, ()> for Session {
         _qhandle: &QueueHandle<Session>,
     ) {
         let result = match event {
-            cfg_evt::Event::Succeeded => Ok(()),
+            cfg_evt::Event::Succeeded => {
+                // A damage request on the old geometry can wait indefinitely
+                // for a change on an idle desktop. Request the new output.
+                if let Some(old) = session.capture.take() {
+                    old.frame.destroy();
+                }
+                Ok(())
+            }
             cfg_evt::Event::Failed => Err(BackendError::wayland("output configuration failed")),
             cfg_evt::Event::Cancelled => {
                 Err(BackendError::wayland("output configuration cancelled"))
@@ -1060,14 +1091,29 @@ fn event_loop(
         }
 
         if let Some(guard) = queue.prepare_read() {
-            let mut poll_fd = libc::pollfd {
-                fd: guard.connection_fd().as_raw_fd(),
-                events: libc::POLLIN,
-                revents: 0,
-            };
-            // SAFETY: one `pollfd` holding a live connection descriptor.
-            let ready = unsafe { libc::poll(&mut poll_fd, 1, POLL_TIMEOUT_MS) };
-            if ready > 0 {
+            let mut fds = [
+                libc::pollfd {
+                    fd: guard.connection_fd().as_raw_fd(),
+                    events: libc::POLLIN,
+                    revents: 0,
+                },
+                libc::pollfd {
+                    fd: shared.wake.as_raw_fd(),
+                    events: libc::POLLIN,
+                    revents: 0,
+                },
+            ];
+            // SAFETY: both descriptors remain live until poll returns. The
+            // timeout is only a child-liveness backstop.
+            let ready = unsafe { libc::poll(fds.as_mut_ptr(), 2, 1000) };
+            if ready < 0 && Errno::last() != Errno::EINTR {
+                session.fail(BackendError::wayland(std::io::Error::last_os_error()));
+                break;
+            }
+            if fds[1].revents & libc::POLLIN != 0 {
+                let _ = nix::unistd::read(&shared.wake, &mut [0u8; 8]);
+            }
+            if fds[0].revents != 0 {
                 let _ = guard.read();
             }
             // Otherwise the guard is dropped, which cancels the pending read.
@@ -1181,7 +1227,14 @@ impl DesktopBackend {
         let pointer_manager: Option<ZwlrVirtualPointerManagerV1> =
             globals.bind(&qhandle, 1..=2, ()).ok();
 
+        // SAFETY: eventfd returns a new descriptor or -1 on failure.
+        let fd = unsafe { libc::eventfd(0, libc::EFD_CLOEXEC | libc::EFD_NONBLOCK) };
+        if fd < 0 {
+            return Err(BackendError::wayland(std::io::Error::last_os_error()));
+        }
         let shared = Arc::new(Shared {
+            // SAFETY: the successful call above gives us sole ownership.
+            wake: unsafe { OwnedFd::from_raw_fd(fd) },
             size: Mutex::new((spec.width, spec.height)),
             error: Mutex::new(None),
         });
@@ -1313,7 +1366,14 @@ impl DesktopBackend {
     fn send(&self, command: Command) -> Result<(), BackendError> {
         self.commands
             .send(command)
-            .map_err(|_| self.terminal_error())
+            .map_err(|_| self.terminal_error())?;
+        loop {
+            match nix::unistd::write(&self.shared.wake, &1u64.to_ne_bytes()) {
+                Ok(_) | Err(Errno::EAGAIN) => return Ok(()),
+                Err(Errno::EINTR) => continue,
+                Err(error) => return Err(BackendError::wayland(error)),
+            }
+        }
     }
 
     fn terminal_error(&self) -> BackendError {
@@ -1338,7 +1398,7 @@ impl DesktopBackend {
     }
 
     fn teardown(&mut self) {
-        let _ = self.commands.send(Command::Shutdown);
+        let _ = self.send(Command::Shutdown);
         if let Some(thread) = self.loop_thread.take() {
             let _ = thread.join();
         }
@@ -1579,7 +1639,7 @@ mod tests {
 
     #[test]
     fn keymap_is_text_xkb() {
-        // wlroots parses the fd with XKB_KEYMAP_FORMAT_TEXT_V1, so the shipped
+        // Pila parses the fd with XKB_KEYMAP_FORMAT_TEXT_V1, so the shipped
         // keymap must be text, not a compiled (`mkx` / 0x0f magic) blob.
         assert!(!KEYMAP.is_empty());
         assert_eq!(&KEYMAP[..10], b"xkb_keymap");
@@ -1607,27 +1667,28 @@ mod tests {
     fn spec_rejects_zero_dimensions() {
         let dir = std::env::temp_dir().join(format!("uflinux-rds-resize-{}", std::process::id()));
         assert!(
-            DesktopSpec::new("labwc", 0, 480, dir.clone())
+            DesktopSpec::new("pila", 0, 480, dir.clone())
                 .validate()
                 .is_err()
         );
         assert!(
-            DesktopSpec::new("labwc", 640, 480, dir.clone())
+            DesktopSpec::new("pila", 640, 480, dir.clone())
                 .validate()
                 .is_ok()
         );
         let _ = fs::remove_dir_all(&dir);
     }
 
-    /// Spawns a real headless compositor (`labwc`, falling back to `cage`) and
+    /// Spawns a real headless compositor (`pila`), checks modes with wlr-randr and
     /// drives one frame plus some input. Run with:
     /// `cargo test -p uflinux-rds-wayland -- --ignored --nocapture`
     #[test]
     #[ignore = "spawns a real headless compositor; run with `cargo test -- --ignored`"]
     fn end_to_end_desktop_session() {
         let dir = std::env::temp_dir().join(format!("uflinux-rds-e2e-{}", std::process::id()));
-        let command = if which("labwc") { "labwc" } else { "cage" };
-        let spec = DesktopSpec::new(command, 1280, 720, dir.clone());
+        let command = "pila";
+        let mut spec = DesktopSpec::new(command, 1280, 720, dir.clone());
+        spec.refresh = 30;
         let mut backend = DesktopBackend::spawn(spec).expect("spawn the compositor");
         assert_eq!(backend.size(), (1280, 720));
         assert!(backend.pid().is_some());
@@ -1640,10 +1701,10 @@ mod tests {
         assert_eq!(frame.height, 720);
         assert_eq!(frame.pixels.len(), 1280 * 720 * 4);
 
-        if command == "labwc" {
+        {
             // The first resize changes the geometry while keeping the same
             // pixel count. Even an unchanged background needs a new frame.
-            for (width, height) in [(960, 960), (1600, 900), (800, 600)] {
+            for (width, height) in [(960, 960), (1024, 768), (1920, 1080), (800, 600)] {
                 backend.resize(width, height).expect("apply output mode");
                 let deadline = std::time::Instant::now() + Duration::from_secs(3);
                 loop {
@@ -1653,6 +1714,17 @@ mod tests {
                         .expect("timed out waiting for resized frame");
                     if (frame.width, frame.height) == (width, height) {
                         assert_eq!(backend.size(), (width, height));
+                        // Pila's built-in test modes used to reset RDP to 60 Hz.
+                        let output = std::process::Command::new("wlr-randr")
+                            .env("WAYLAND_DISPLAY", backend.socket_path().unwrap())
+                            .env_remove("WAYLAND_SOCKET")
+                            .env("LC_ALL", "C")
+                            .output()
+                            .expect("query the headless output");
+                        assert!(output.status.success());
+                        let modes = String::from_utf8(output.stdout).unwrap();
+                        let current = modes.lines().find(|line| line.contains("current")).unwrap();
+                        assert!(current.contains(&format!("{width}x{height} px, 30.")), "{modes}");
                         break;
                     }
                 }
@@ -1670,11 +1742,5 @@ mod tests {
             .expect("key press");
         let _ = backend.next_frame(Duration::from_millis(500));
         backend.shutdown().expect("shutdown");
-    }
-
-    fn which(binary: &str) -> bool {
-        std::env::var_os("PATH")
-            .map(|paths| std::env::split_paths(&paths).any(|dir| dir.join(binary).is_file()))
-            .unwrap_or(false)
     }
 }

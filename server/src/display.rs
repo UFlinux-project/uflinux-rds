@@ -213,6 +213,12 @@ impl std::fmt::Debug for SessionDisplay {
 }
 
 impl SessionDisplay {
+    /// Limit initial framebuffer allocation independently of the fallback mode.
+    pub const MAX_INITIAL_SIZE: DesktopSize = DesktopSize {
+        width: 3840,
+        height: 2160,
+    };
+
     /// New display for a backend that already reports its size.
     pub fn new(backend: &DesktopBackend, tier: CodecTier) -> Self {
         let (width, height) = backend.size();
@@ -230,7 +236,7 @@ impl SessionDisplay {
         Self {
             shared: Arc::new(std::sync::Mutex::new(DisplayShared {
                 size,
-                max_size: size,
+                max_size: Self::MAX_INITIAL_SIZE,
                 awaiting_reactivation: false,
                 #[cfg(feature = "egfx")]
                 gfx: None,
@@ -842,8 +848,11 @@ impl Sink {
                     return;
                 }
                 capability if self.require_h264 => {
-                    if capability == Some(false) || now.duration_since(self.started) >= Duration::from_secs(5) {
-                        self.lock().failed = Some("The client did not negotiate H.264 AVC420".to_owned());
+                    if capability == Some(false)
+                        || now.duration_since(self.started) >= Duration::from_secs(5)
+                    {
+                        self.lock().failed =
+                            Some("The client did not negotiate H.264 AVC420".to_owned());
                     }
                     return;
                 }
@@ -1358,6 +1367,22 @@ mod tests {
             suppressed_since: None,
             first_frame_sent: false,
         }
+    }
+
+    #[test]
+    fn initial_size_can_exceed_fallback_but_stays_within_budget() {
+        let display = SessionDisplay::from_size(1280, 720, CodecTier::Qoi);
+        for (width, height) in [(1024, 768), (1920, 1080)] {
+            let requested = DesktopSize { width, height };
+            assert_eq!(display.request_size_no_pump(requested), Some(requested));
+            assert_eq!(display.size(), requested);
+        }
+        let limit = SessionDisplay::MAX_INITIAL_SIZE;
+        assert_eq!(
+            display.request_size_no_pump(clamp_size(8192, 8192)),
+            Some(limit)
+        );
+        assert_eq!(display.size(), limit);
     }
 
     #[test]

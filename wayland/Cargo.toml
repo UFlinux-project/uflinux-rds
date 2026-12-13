@@ -21,6 +21,7 @@ nix.workspace = true
 libc.workspace = true
 bytes.workspace = true
 tracing.workspace = true
+toml = { version = "=1.2.2", default-features = false, features = ["parse", "std", "serde"] }
 thiserror.workspace = true
 
 [lints.rust]

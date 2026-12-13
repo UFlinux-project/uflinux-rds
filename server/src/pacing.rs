@@ -1,9 +1,7 @@
 //! Frame pacing.
 //!
-//! `config.codec.max_fps` is a ceiling on how often the desktop is *sent*, not
-//! a timer the compositor obeys: `labwc` repaints as fast as it likes and the
-//! backend queues frames. Rather than drop frames on the floor and then spin a
-//! second timer, the loop asks this gate whether the next frame may go out.
+//! Pila schedules damaged frames at the negotiated headless refresh rate.
+//! The network ceiling still applies when a client or compositor runs faster.
 //!
 //! The gate is a plain struct over an injectable clock so the arithmetic can be
 //! tested without sleeping.

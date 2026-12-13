@@ -283,7 +283,7 @@ mod tests {
             "--transport",
             "web",
             "--session-command",
-            "labwc --session foo",
+            "pila --backend headless",
             "--idle-timeout",
             "0",
         ])
@@ -293,7 +293,7 @@ mod tests {
         assert_eq!(args.status_fd, Some(8));
         assert_eq!(args.session_user(), Some("panos"));
         assert_eq!(args.transport, Transport::Web);
-        assert_eq!(args.session_command.as_deref(), Some("labwc --session foo"));
+        assert_eq!(args.session_command.as_deref(), Some("pila --backend headless"));
         assert_eq!(args.idle_timeout, Some(0));
     }
 
@@ -308,12 +308,12 @@ mod tests {
             "--config",
             "/etc/uflinux/rds.json",
             "--session-command",
-            "labwc",
+            "pila",
         ])
         .expect("broker command line");
         assert_eq!(args.client_fd, Some(3));
         assert_eq!(args.status_fd, Some(4));
-        assert_eq!(args.session_command.as_deref(), Some("labwc"));
+        assert_eq!(args.session_command.as_deref(), Some("pila"));
     }
 
     #[test]

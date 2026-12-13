@@ -357,15 +357,15 @@ fn serve(mut socket: UnixStream) -> io::Result<()> {
     let mut command =
         account_command_with_input("/usr/bin/uflinux-session", &owner, Some(&devices))?;
     if !Path::new("/dev/dri/renderD128").exists() {
-        command.env("WLR_RENDERER", "pixman");
+        command
+            .env("LIBGL_ALWAYS_SOFTWARE", "1")
+            .env("GSK_RENDERER", "cairo");
     }
     command
         .env("XDG_RUNTIME_DIR", &desktop)
         .env("UFLINUX_RDS_SESSION", "1")
         .env("XDG_SESSION_TYPE", "wayland")
-        .env("XDG_SESSION_CLASS", "user")
-        .env("WLR_BACKENDS", "wayland")
-        .env("WLR_WL_OUTPUTS", "1");
+        .env("XDG_SESSION_CLASS", "user");
     if let Some(id) = &login.session_id {
         command.env("XDG_SESSION_ID", id);
     }

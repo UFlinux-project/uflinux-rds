@@ -648,7 +648,7 @@ pub mod login {
             for entry in [
                 "XDG_SESSION_TYPE=wayland",
                 "XDG_SESSION_CLASS=user",
-                "XDG_SESSION_DESKTOP=labwc",
+                "XDG_SESSION_DESKTOP=pila",
                 "XDG_SESSION_REMOTE=1",
             ] {
                 pam::putenv(login.handle, entry)
