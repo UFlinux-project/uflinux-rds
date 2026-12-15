@@ -110,7 +110,8 @@ import(import.meta.url).then(async (bridge) => {
     await bridge.startConsole(bridge);
 }).catch(() => {
     const status = document.getElementById("status");
-    if (status) status.textContent = "Could not load the RDP client.";
+    const message = "Could not load the RDP client.";
+    if (status) status.textContent = JSON.parse(document.documentElement.dataset.messages || "{}")[message] || message;
 });
 JS
 mv "$asset_stage/$lib_name.js" "$out_dir/$lib_name.js"

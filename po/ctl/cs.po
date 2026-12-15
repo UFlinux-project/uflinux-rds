@@ -1,0 +1,125 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: uflinux-rds\n"
+"PO-Revision-Date: 2026-12-14 12:00+0100\n"
+"Last-Translator: UFlinux contributors\n"
+"Language-Team: cs\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid ""
+"Usage: uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"Commands:\n"
+"  status               Configuration, listener and roster summary\n"
+"  sessions             One line per live session\n"
+"  disconnect <id>      Terminate one session\n"
+"  apply <file>         Push a JSON configuration to the broker\n"
+"  enable               Add the service to the default runlevel\n"
+"  disable              Remove the service from the default runlevel\n"
+"  start                Start the service now\n"
+"  stop                 Stop the service now\n"
+"\n"
+"Options:\n"
+"  --socket <path>      Control socket (default $UFLINUX_RDS_CONTROL_SOCKET or\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Show this help\n"
+msgstr ""
+"Použití: uflinux-rdsctl [VOLBY] <PŘÍKAZ>\n"
+"\n"
+"Příkazy:\n"
+"  status               Přehled konfigurace, portů a relací\n"
+"  sessions             Jeden řádek pro každou aktivní relaci\n"
+"  disconnect <id>      Ukončit relaci\n"
+"  apply <file>         Předat správci relací konfiguraci JSON\n"
+"  enable               Přidat službu do výchozí úrovně běhu\n"
+"  disable              Odebrat službu z výchozí úrovně běhu\n"
+"  start                Spustit službu\n"
+"  stop                 Zastavit službu\n"
+"\n"
+"Volby:\n"
+"  --socket <path>      Řídicí soket (výchozí $UFLINUX_RDS_CONTROL_SOCKET\n"
+"                       nebo /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Zobrazit tuto nápovědu\n"
+
+msgid "configuration applied"
+msgstr "Použitá konfigurace"
+
+msgid "--socket needs a path"
+msgstr "Volba --socket vyžaduje cestu"
+
+msgid "disconnect needs a session id"
+msgstr "Příkaz disconnect vyžaduje ID relace"
+
+msgid "apply needs a configuration file"
+msgstr "Příkaz apply vyžaduje konfigurační soubor"
+
+msgid "broker returned no state"
+msgstr "Správce relací nevrátil stav"
+
+msgid "broker returned no sessions"
+msgstr "Správce relací nevrátil žádné relace"
+
+msgid "Service"
+msgstr "Služba"
+
+msgid "enabled"
+msgstr "povolena"
+
+msgid "disabled"
+msgstr "zakázána"
+
+msgid "running"
+msgstr "běží"
+
+msgid "stopped"
+msgstr "zastavena"
+
+msgid "listening"
+msgstr "naslouchá"
+
+msgid "closed"
+msgstr "uzavřeno"
+
+msgid "required"
+msgstr "vyžadováno"
+
+msgid "off, TLS only"
+msgstr "vypnuto, pouze TLS"
+
+msgid "Web:       disabled"
+msgstr "Web:       vypnut"
+
+msgid "Codecs"
+msgstr "Kodeky"
+
+msgid "on"
+msgstr "zapnuto"
+
+msgid "off"
+msgstr "vypnuto"
+
+msgid "Sessions"
+msgstr "Relace"
+
+msgid "Fault"
+msgstr "Chyba"
+
+msgid "broker closed the connection"
+msgstr "Správce relací ukončil spojení"
+
+msgid "Manage Remote Desktop settings and sessions"
+msgstr "Spravovat nastavení a relace vzdálené plochy"
+
+msgid "Administrator authentication is required to manage Remote Desktop"
+msgstr "Správa vzdálené plochy vyžaduje ověření správce"
+
+msgid "Install the Remote Desktop TLS certificate"
+msgstr "Nainstalovat certifikát TLS vzdálené plochy"
+
+msgid "Authentication is required to change the Remote Desktop certificate"
+msgstr "Změna certifikátu vzdálené plochy vyžaduje ověření"

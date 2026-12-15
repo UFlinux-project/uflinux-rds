@@ -71,12 +71,55 @@ fn insert(headers: &mut HeaderMap, name: HeaderName, value: &str) {
     }
 }
 
-async fn index() -> Response {
-    html(static_assets::LOGIN_HTML)
+async fn index(headers: HeaderMap) -> Response {
+    page(&headers, false)
 }
 
-async fn session_page() -> Response {
-    html(static_assets::SESSION_HTML)
+async fn session_page(headers: HeaderMap) -> Response {
+    page(&headers, true)
+}
+
+fn page(headers: &HeaderMap, session: bool) -> Response {
+    let translations: &[(&str, &str, &str)] = include!(concat!(env!("OUT_DIR"), "/pages.rs"));
+    let languages = headers.get(header::ACCEPT_LANGUAGE)
+        .and_then(|v| v.to_str().ok()).unwrap_or_default();
+    let mut best = 0.0;
+    let mut body = if session { static_assets::SESSION_HTML } else { static_assets::LOGIN_HTML };
+    for choice in languages.split(',') {
+        let mut fields = choice.trim().split(';');
+        let tag = fields.next().unwrap_or_default().trim();
+        let weight = fields.next().map_or(1.0, |q| q.trim().strip_prefix("q=")
+            .and_then(|s| s.parse::<f32>().ok()).unwrap_or_default());
+        if weight <= best || !(0.0..=1.0).contains(&weight) { continue; }
+        let mut candidate = tag;
+        let selected = loop {
+            let alias = match candidate.to_ascii_lowercase().as_str() {
+                "zh-cn" | "zh-sg" | "zh-hans" => "zh-Hans-CN",
+                "zh-hk" | "zh-mo" => "zh-Hant-HK",
+                "zh-tw" | "zh-hant" | "zh" => "zh-Hant-TW",
+                "az-ir" | "az-arab" => "az-Arab-IR",
+                "ca-valencia" => "ca-ES-valencia",
+                "sr-ijekavsk" => "sr-Cyrl-ijekavsk",
+                _ => candidate,
+            };
+            if let Some((_, login, console)) = translations.iter()
+                .find(|(code, _, _)| code.eq_ignore_ascii_case(alias))
+            {
+                break Some(if session { *console } else { *login });
+            }
+            if ["en", "*"].iter().any(|code| candidate.eq_ignore_ascii_case(code)) {
+                break Some(if session { static_assets::SESSION_HTML } else { static_assets::LOGIN_HTML });
+            }
+            let Some((parent, _)) = candidate.rsplit_once('-') else { break None };
+            candidate = parent;
+        };
+        let Some(selected) = selected else { continue };
+        body = selected;
+        best = weight;
+    }
+    let mut response = html(body);
+    response.headers_mut().insert(header::VARY, HeaderValue::from_static("Accept-Language"));
+    response
 }
 
 /// How long a browser may reuse a cached asset before revalidating. Short
@@ -565,5 +608,26 @@ mod tests {
         assert!(!accepts("br;q=0"));
         assert!(!accepts("br;q=0.0"));
         assert!(!accepts(""));
+    }
+}
+
+#[tokio::test]
+async fn localized_pages_follow_each_client() {
+    for (language, expected) in [
+        ("cs-CZ, en;q=0.5", "Přihlásit se"),
+        ("cs;q=0.3, en", "Sign in"),
+        ("xx", "Sign in"),
+        ("ar;q=0.9, en;q=0.5", "dir=\"rtl\""),
+        ("zh-HK", "lang=\"zh-Hant-HK\""),
+        ("sr-Latn-RS", "lang=\"sr-Latn\""),
+        ("en-GB", "lang=\"en-GB\""),
+        ("ar;q=0, en;q=1.0", "Sign in"),
+    ] {
+        let mut headers = HeaderMap::new();
+        headers.insert(header::ACCEPT_LANGUAGE, HeaderValue::from_static(language));
+        let response = page(&headers, false);
+        assert_eq!(response.headers()[header::VARY], "Accept-Language");
+        let bytes = axum::body::to_bytes(response.into_body(), 100_000).await.unwrap();
+        assert!(std::str::from_utf8(&bytes).unwrap().contains(expected));
     }
 }

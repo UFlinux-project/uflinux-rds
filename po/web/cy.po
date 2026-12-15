@@ -1,0 +1,156 @@
+# Translations for uflinux-rds-web.
+msgid ""
+msgstr ""
+"Project-Id-Version: uflinux-rds-web\n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: UFLinux contributors\n"
+"Language-Team: Welsh\n"
+"Language: cy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n == 0 ? 0 : n == 1 ? 1 : n == 2 ? 2 : n == 3 ? 3 : n == 6 ? 4 : 5);\n"
+
+msgid "Access denied by the server"
+msgstr ""
+
+msgid "Close the session"
+msgstr ""
+
+msgid "Connection closed."
+msgstr ""
+
+msgid "Connection error"
+msgstr ""
+
+msgid "Could not load the RDP client."
+msgstr ""
+
+msgid "Could not reach the gateway"
+msgstr ""
+
+msgid "Could not start the RDP session."
+msgstr ""
+
+msgid "Ctrl Alt Del"
+msgstr ""
+
+msgid "Disconnect"
+msgstr ""
+
+msgid "Fullscreen"
+msgstr ""
+
+msgid "Gateway handshake failed"
+msgstr ""
+
+msgid "Invalid credentials."
+msgstr ""
+
+msgid "Missing browser window"
+msgstr ""
+
+msgid "Missing session canvas"
+msgstr ""
+
+msgid "Missing session display"
+msgstr ""
+
+msgid "Missing session document"
+msgstr ""
+
+msgid "Network error. Check the connection and try again."
+msgstr ""
+
+msgid "No active sign-in. Open this page from the login screen."
+msgstr ""
+
+msgid "Password"
+msgstr ""
+
+msgid "Paste"
+msgstr ""
+
+msgid "Protocol negotiation failed"
+msgstr ""
+
+msgid "Reconnect"
+msgstr ""
+
+msgid "Remote Desktop"
+msgstr ""
+
+msgid "SESSION CLOSED"
+msgstr ""
+
+msgid "Send Ctrl+Alt+Del"
+msgstr ""
+
+msgid "Send local clipboard text to the desktop"
+msgstr ""
+
+msgid "Session storage is unavailable."
+msgstr ""
+
+msgid "Sign in"
+msgstr ""
+
+msgid "Sign-in failed."
+msgstr ""
+
+msgid "Sign-in is unavailable right now."
+msgstr ""
+
+msgid "Signing in…"
+msgstr ""
+
+msgid "Stored sign-in is unreadable. Sign in again."
+msgstr ""
+
+msgid "The server refused the logon"
+msgstr ""
+
+msgid "The session ended before it started."
+msgstr ""
+
+msgid "This browser blocks session storage; sign-in cannot continue."
+msgstr ""
+
+msgid "Toggle fullscreen"
+msgstr ""
+
+msgid "UFlinux RDS — Session"
+msgstr ""
+
+msgid "UFlinux Remote Desktop"
+msgstr ""
+
+msgid "Username"
+msgstr ""
+
+msgid "Username and password are required."
+msgstr ""
+
+msgid "Wrong username or password"
+msgstr ""
+
+msgid "Your token was spent, so coming back means signing in again."
+msgstr ""
+
+msgid "clipboard sent to session"
+msgstr ""
+
+msgid "connected"
+msgstr ""
+
+msgid "connecting"
+msgstr ""
+
+msgid "ctrl-alt-del sent"
+msgstr ""
+
+msgid "disconnected"
+msgstr ""
+
+msgid "remote clipboard ready — press Ctrl+C to keep it"
+msgstr ""

@@ -24,6 +24,12 @@ fn main() {
     let out_dir = std::env::var_os("OUT_DIR")
         .map(PathBuf::from)
         .expect("OUT_DIR");
+    for input in ["../po/web", "templates", "../web/src", "assets/login.js", "src/http.rs", "../scripts/build-wasm.sh"] {
+        println!("cargo:rerun-if-changed={input}");
+    }
+    assert!(std::process::Command::new("python3")
+        .arg("../po/web/pages.py").arg(&out_dir)
+        .status().expect("generate localized pages").success());
     for name in ["uflinux_rds_web.js", "uflinux_rds_web_bg.wasm"] {
         let path = Path::new("assets").join(name);
         assert!(

@@ -17,7 +17,7 @@ use uflinux_rds_common::{BrokerState, Config, Reply, Request, SessionInfo, Syste
 const SERVICE: &str = "uflinux-rds";
 /// Runlevel `enable` and `disable` operate on, matching the Settings helper.
 const RUNLEVEL: &str = "default";
-const USAGE: &str = "\
+const USAGE: &str = mark("\
 Usage: uflinux-rdsctl [OPTIONS] <COMMAND>
 
 Commands:
@@ -34,13 +34,20 @@ Options:
   --socket <path>      Control socket (default $UFLINUX_RDS_CONTROL_SOCKET or
                        /run/uflinux-rds/control.sock)
   -h, --help           Show this help
-";
+");
 
 fn main() {
+    gettextrs::setlocale(gettextrs::LocaleCategory::LcAll, "");
+    let _ = gettextrs::bindtextdomain(
+        "uflinux-rds",
+        option_env!("LOCALEDIR").unwrap_or("/usr/share/locale"),
+    );
+    let _ = gettextrs::bind_textdomain_codeset("uflinux-rds", "UTF-8");
+
     let code = match run() {
         Ok(()) => 0,
         Err(message) => {
-            eprintln!("uflinux-rdsctl: {message}");
+            eprintln!("uflinux-rdsctl: {}", tr(&message));
             1
         }
     };
@@ -56,11 +63,11 @@ fn run() -> Result<(), String> {
     while let Some(arg) = args.next() {
         match arg.as_str() {
             "-h" | "--help" => {
-                print!("{USAGE}");
+                print!("{}", tr(USAGE));
                 return Ok(());
             }
             "--socket" => {
-                socket = Some(PathBuf::from(args.next().ok_or("--socket needs a path")?));
+                socket = Some(PathBuf::from(args.next().ok_or(crate::tr("--socket needs a path"))?));
             }
             other if other.starts_with('-') => return Err(format!("unknown option {other}")),
             other => {
@@ -82,7 +89,7 @@ fn run() -> Result<(), String> {
         Some("sessions") => sessions(&socket),
         Some("disconnect") => {
             let id = argument
-                .ok_or("disconnect needs a session id")?
+                .ok_or(crate::tr("disconnect needs a session id"))?
                 .parse::<u32>()
                 .map_err(|_| "session id must be a number".to_owned())?;
             let reply = exchange(&socket, Request::Disconnect { session: id })?;
@@ -91,7 +98,7 @@ fn run() -> Result<(), String> {
             Ok(())
         }
         Some("apply") => {
-            let path = argument.ok_or("apply needs a configuration file")?;
+            let path = argument.ok_or(crate::tr("apply needs a configuration file"))?;
             let config =
                 Config::load(Path::new(&path)).map_err(|e| format!("cannot read {path}: {e}"))?;
             config.validate().map_err(|e| format!("{path}: {e}"))?;
@@ -103,7 +110,7 @@ fn run() -> Result<(), String> {
                     },
                 },
             )?)?;
-            println!("configuration applied");
+            println!("{}", crate::tr("configuration applied"));
             Ok(())
         }
         Some("enable") => set_enabled(&socket, true),
@@ -122,7 +129,7 @@ fn status(socket: &Path) -> Result<(), String> {
             print_state(&state);
             Ok(())
         }
-        Reply::Ok { .. } => Err("broker returned no state".to_owned()),
+        Reply::Ok { .. } => Err(crate::tr("broker returned no state")),
         Reply::Error { message } => Err(message),
     }
 }
@@ -138,7 +145,7 @@ fn sessions(socket: &Path) -> Result<(), String> {
             }
             Ok(())
         }
-        Reply::Ok { .. } => Err("broker returned no sessions".to_owned()),
+        Reply::Ok { .. } => Err(crate::tr("broker returned no sessions")),
         Reply::Error { message } => Err(message),
     }
 }
@@ -146,52 +153,55 @@ fn sessions(socket: &Path) -> Result<(), String> {
 fn print_state(state: &BrokerState) {
     let config = &state.effective;
     println!(
-        "Service:   {} / {}",
-        if state.enabled { "enabled" } else { "disabled" },
-        if state.running { "running" } else { "stopped" }
+        "{}:   {} / {}",
+        tr("Service"),
+        if state.enabled { tr("enabled") } else { tr("disabled") },
+        if state.running { tr("running") } else { tr("stopped") }
     );
     println!(
         "RDP:       {} on {}:{} (NLA {})",
         if state.rdp_listening {
-            "listening"
+            tr("listening")
         } else {
-            "closed"
+            tr("closed")
         },
         config.rdp_bind,
         config.rdp_port,
         if config.nla_required {
-            "required"
+            tr("required")
         } else {
-            "off, TLS only"
+            tr("off, TLS only")
         }
     );
     if config.web.enabled {
         println!(
             "Web:       {} on {}:{} ({})",
             if state.web_listening {
-                "listening"
+                tr("listening")
             } else {
-                "closed"
+                tr("closed")
             },
             config.web.bind,
             config.web.port,
             if config.web.https { "https" } else { "http" }
         );
     } else {
-        println!("Web:       disabled");
+        println!("{}", tr("Web:       disabled"));
     }
     println!(
-        "Codecs:    h264={}, remotefx={}, max {} fps",
+        "{}:    h264={}, remotefx={}, max {} fps",
+        tr("Codecs"),
         format!("{:?}", config.codec.h264).to_ascii_lowercase(),
         if config.codec.allow_remotefx {
-            "on"
+            tr("on")
         } else {
-            "off"
+            tr("off")
         },
         config.codec.max_fps
     );
     println!(
-        "Sessions:  {} of {}",
+        "{}:  {} of {}",
+        tr("Sessions"),
         state.sessions.len(),
         config.max_sessions
     );
@@ -199,7 +209,7 @@ fn print_state(state: &BrokerState) {
         print_session(session);
     }
     if let Some(fault) = &state.fault {
-        println!("Fault:     {fault}");
+        println!("{}:     {fault}", tr("Fault"));
     }
 }
 
@@ -240,7 +250,7 @@ fn exchange(socket: &Path, request: Request) -> Result<Reply, String> {
         .read_line(&mut line)
         .map_err(|e| e.to_string())?;
     if line.trim().is_empty() {
-        return Err("broker closed the connection".to_owned());
+        return Err(crate::tr("broker closed the connection"));
     }
     serde_json::from_str(line.trim_end()).map_err(|e| e.to_string())
 }
@@ -372,3 +382,10 @@ mod tests {
         );
     }
 }
+
+fn tr(message: &str) -> String {
+    if message.is_empty() { return String::new(); }
+    gettextrs::dgettext("uflinux-rds", message)
+}
+
+const fn mark(s: &str) -> &str { s }

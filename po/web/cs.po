@@ -1,0 +1,156 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: uflinux-rds-web\n"
+"PO-Revision-Date: 2026-12-14 12:00+0100\n"
+"Last-Translator: UFlinux contributors\n"
+"Language-Team: cs\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "Access denied by the server"
+msgstr "Server odepřel přístup"
+
+msgid "Close the session"
+msgstr "Ukončit relaci"
+
+msgid "Connection closed."
+msgstr "Spojení bylo ukončeno."
+
+msgid "Connection error"
+msgstr "Chyba připojení"
+
+msgid "Could not load the RDP client."
+msgstr "Klienta RDP se nepodařilo načíst."
+
+msgid "Could not reach the gateway"
+msgstr "Brána není dostupná."
+
+msgid "Could not start the RDP session."
+msgstr "Relaci RDP se nepodařilo spustit."
+
+msgid "Ctrl Alt Del"
+msgstr "Ctrl Alt Del"
+
+msgid "Disconnect"
+msgstr "Odpojit"
+
+msgid "Fullscreen"
+msgstr "Celá obrazovka"
+
+msgid "Gateway handshake failed"
+msgstr "Navázání spojení s bránou selhalo"
+
+msgid "Invalid credentials."
+msgstr "Neplatné přihlašovací údaje."
+
+msgid "Missing browser window"
+msgstr "Chybí okno prohlížeče"
+
+msgid "Missing session canvas"
+msgstr "Chybí plátno relace"
+
+msgid "Missing session display"
+msgstr "Chybí obrazovka relace"
+
+msgid "Missing session document"
+msgstr "Chybí dokument relace"
+
+msgid "Network error. Check the connection and try again."
+msgstr "Chyba sítě. Zkontrolujte připojení a zkuste to znovu."
+
+msgid "No active sign-in. Open this page from the login screen."
+msgstr "Nejste přihlášeni. Otevřete tuto stránku z přihlašovací obrazovky."
+
+msgid "Password"
+msgstr "Heslo"
+
+msgid "Paste"
+msgstr "Vložit"
+
+msgid "Protocol negotiation failed"
+msgstr "Dohodnutí protokolu selhalo"
+
+msgid "Reconnect"
+msgstr "Znovu připojit"
+
+msgid "Remote Desktop"
+msgstr "Vzdálená plocha"
+
+msgid "SESSION CLOSED"
+msgstr "RELACE UKONČENA"
+
+msgid "Send Ctrl+Alt+Del"
+msgstr "Odeslat Ctrl+Alt+Del"
+
+msgid "Send local clipboard text to the desktop"
+msgstr "Odeslat text z místní schránky na vzdálenou plochu"
+
+msgid "Session storage is unavailable."
+msgstr "Úložiště relace není dostupné."
+
+msgid "Sign in"
+msgstr "Přihlásit se"
+
+msgid "Sign-in failed."
+msgstr "Přihlášení selhalo."
+
+msgid "Sign-in is unavailable right now."
+msgstr "Přihlášení momentálně není dostupné."
+
+msgid "Signing in…"
+msgstr "Přihlašování…"
+
+msgid "Stored sign-in is unreadable. Sign in again."
+msgstr "Uložené přihlašovací údaje nelze přečíst. Přihlaste se znovu."
+
+msgid "The server refused the logon"
+msgstr "Server odmítl přihlášení"
+
+msgid "The session ended before it started."
+msgstr "Relace skončila ještě před spuštěním."
+
+msgid "This browser blocks session storage; sign-in cannot continue."
+msgstr "Prohlížeč blokuje úložiště relace. Přihlášení nemůže pokračovat."
+
+msgid "Toggle fullscreen"
+msgstr "Přepnout zobrazení na celou obrazovku"
+
+msgid "UFlinux RDS — Session"
+msgstr "UFlinux RDS — Relace"
+
+msgid "UFlinux Remote Desktop"
+msgstr "Vzdálená plocha UFlinux"
+
+msgid "Username"
+msgstr "Uživatelské jméno"
+
+msgid "Username and password are required."
+msgstr "Zadejte uživatelské jméno a heslo."
+
+msgid "Wrong username or password"
+msgstr "Chybné uživatelské jméno nebo heslo"
+
+msgid "Your token was spent, so coming back means signing in again."
+msgstr "Jednorázový token již byl použit. Pro návrat se přihlaste znovu."
+
+msgid "clipboard sent to session"
+msgstr "obsah schránky odeslán do relace"
+
+msgid "connected"
+msgstr "připojeno"
+
+msgid "connecting"
+msgstr "připojování"
+
+msgid "ctrl-alt-del sent"
+msgstr "odesláno Ctrl+Alt+Del"
+
+msgid "disconnected"
+msgstr "odpojeno"
+
+msgid "remote clipboard ready — press Ctrl+C to keep it"
+msgstr "vzdálená schránka připravena — stisknutím Ctrl+C obsah zkopírujete"

@@ -1,0 +1,109 @@
+# Translations for uflinux-rds.
+msgid ""
+msgstr ""
+"Project-Id-Version: uflinux-rds\n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: UFLinux contributors\n"
+"Language-Team: Telugu\n"
+"Language: te\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid ""
+"Usage: uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"Commands:\n"
+"  status               Configuration, listener and roster summary\n"
+"  sessions             One line per live session\n"
+"  disconnect <id>      Terminate one session\n"
+"  apply <file>         Push a JSON configuration to the broker\n"
+"  enable               Add the service to the default runlevel\n"
+"  disable              Remove the service from the default runlevel\n"
+"  start                Start the service now\n"
+"  stop                 Stop the service now\n"
+"\n"
+"Options:\n"
+"  --socket <path>      Control socket (default $UFLINUX_RDS_CONTROL_SOCKET or\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Show this help\n"
+msgstr ""
+
+msgid "--socket needs a path"
+msgstr ""
+
+msgid "disconnect needs a session id"
+msgstr ""
+
+msgid "apply needs a configuration file"
+msgstr ""
+
+msgid "configuration applied"
+msgstr ""
+
+msgid "broker returned no state"
+msgstr ""
+
+msgid "broker returned no sessions"
+msgstr ""
+
+msgid "Service"
+msgstr ""
+
+msgid "enabled"
+msgstr ""
+
+msgid "disabled"
+msgstr ""
+
+msgid "running"
+msgstr ""
+
+msgid "stopped"
+msgstr ""
+
+msgid "listening"
+msgstr ""
+
+msgid "closed"
+msgstr ""
+
+msgid "required"
+msgstr ""
+
+msgid "off, TLS only"
+msgstr ""
+
+msgid "Web:       disabled"
+msgstr ""
+
+msgid "Codecs"
+msgstr ""
+
+msgid "on"
+msgstr ""
+
+msgid "off"
+msgstr ""
+
+msgid "Sessions"
+msgstr ""
+
+msgid "Fault"
+msgstr ""
+
+msgid "broker closed the connection"
+msgstr ""
+
+msgid "Manage Remote Desktop settings and sessions"
+msgstr ""
+
+msgid "Administrator authentication is required to manage Remote Desktop"
+msgstr ""
+
+msgid "Install the Remote Desktop TLS certificate"
+msgstr ""
+
+msgid "Authentication is required to change the Remote Desktop certificate"
+msgstr ""

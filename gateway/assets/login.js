@@ -16,8 +16,9 @@
     return;
   }
 
+  const messages = JSON.parse(document.documentElement.dataset.messages || "{}");
   function say(message, isError) {
-    status.textContent = message;
+    status.textContent = messages[message] || message;
     status.classList.toggle("error", Boolean(isError));
   }
 

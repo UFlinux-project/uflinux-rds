@@ -12,6 +12,7 @@ use web_sys::{
 type Timer = RefCell<Option<(i32, Closure<dyn FnMut()>)>>;
 
 struct Console {
+    messages: JsValue,
     window: Window,
     document: Document,
     canvas: HtmlCanvasElement,
@@ -35,6 +36,8 @@ pub async fn start_console(bridge: JsValue) -> Result<(), JsValue> {
         .get_element_by_id("screen-wrap")
         .ok_or("Missing session display")?;
     let console = Rc::new(Console {
+        messages: document.document_element().and_then(|root| root.get_attribute("data-messages"))
+            .and_then(|data| JSON::parse(&data).ok()).unwrap_or(JsValue::NULL),
         window,
         document,
         canvas,
@@ -57,16 +60,21 @@ pub async fn start_console(bridge: JsValue) -> Result<(), JsValue> {
 }
 
 impl Console {
+    fn translate(&self, message: &str) -> String {
+        Reflect::get(&self.messages, &message.into()).ok()
+            .and_then(|value| value.as_string()).unwrap_or_else(|| message.to_owned())
+    }
+
     fn text(&self, id: &str, message: &str) {
         if let Some(element) = self.document.get_element_by_id(id) {
-            element.set_text_content(Some(message));
+            element.set_text_content(Some(&self.translate(message)));
         }
     }
 
     fn state(&self, state: &str, label: &str) {
         if let Some(pill) = self.document.get_element_by_id("state") {
             let _ = pill.set_attribute("data-state", state);
-            pill.set_text_content(Some(label));
+            pill.set_text_content(Some(&self.translate(label)));
         }
     }
 
@@ -90,7 +98,7 @@ impl Console {
         let Some(toast) = self.document.get_element_by_id("toast") else {
             return;
         };
-        toast.set_text_content(Some(message));
+        toast.set_text_content(Some(&self.translate(message)));
         let _ = toast.class_list().add_1("show");
         self.timeout(&self.toast_timer, 1800, move || {
             let _ = toast.class_list().remove_1("show");
