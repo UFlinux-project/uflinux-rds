@@ -15,7 +15,7 @@ msgid "Access denied by the server"
 msgstr ""
 
 msgid "Close the session"
-msgstr ""
+msgstr "Sitzung schliessen"
 
 msgid "Connection closed."
 msgstr ""

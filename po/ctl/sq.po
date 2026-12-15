@@ -29,81 +29,97 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Përdorimi: uflinux-rdsctl [OPSIONET] <COMMAND>\n"
+"\n"
+"Urdhrat:\n"
+"  status               Përmbledhje e konfigurimit, dëgjuesit dhe listës\n"
+"  sessions             Një rresht për çdo seancë aktive\n"
+"  disconnect <id>      Përfundon një seancë\n"
+"  apply <file>         Dërgon një JSON konfigurimi te broker-i\n"
+"  enable               Shton shërbimin në nivelin e ekzekutimit parazgjedhje\n"
+"  disable              Hiq shërbimin nga niveli i ekzekutimit parazgjedhje\n"
+"  start                Nis shërbimin tani\n"
+"  stop                 Ndalo shërbimin tani\n"
+"\n"
+"Opsionet:\n"
+"  --socket <path>      Shtokë kontrolli (parazgjedhje $UFLINUX_RDS_CONTROL_SOCKET ose\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Shfaq këtë ndihmë\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket kërkon një shteg"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect kërkon një id seance"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply kërkon një skedar konfigurimi"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "konfigurimi u aplikua"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker-i ktheu pa gjendje"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker-i ktheu pa seanca"
 
 msgid "Service"
-msgstr ""
+msgstr "Shërbim"
 
 msgid "enabled"
-msgstr ""
+msgstr "aktivizuar"
 
 msgid "disabled"
-msgstr ""
+msgstr "çaktivizuar"
 
 msgid "running"
-msgstr ""
+msgstr "në ekzekutim"
 
 msgid "stopped"
-msgstr ""
+msgstr "ndalur"
 
 msgid "listening"
-msgstr ""
+msgstr "dëgjon"
 
 msgid "closed"
-msgstr ""
+msgstr "mbyllur"
 
 msgid "required"
-msgstr ""
+msgstr "e detyrueshme"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "jashtë, vetëm TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       i çaktivizuar"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kodeket"
 
 msgid "on"
-msgstr ""
+msgstr "në"
 
 msgid "off"
-msgstr ""
+msgstr "jashtë"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Seancat"
 
 msgid "Fault"
-msgstr ""
+msgstr "Dështim"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker-i mbylli lidhjen"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Menaxhon cilësimet dhe seancat e Desktopit të Largët"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "Kërket vërtetim administratori për të menaxhuar Desktopin e Largët"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Instalon certifikatën TLS të Desktopit të Largët"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Kërket vërtetim për të ndryshuar certifikatën e Desktopit të Largët"

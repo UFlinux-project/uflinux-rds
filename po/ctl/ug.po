@@ -31,44 +31,44 @@ msgid ""
 msgstr ""
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket يولغا موھتاج"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect سېسسىيە id-سىغا موھتاج"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply كونفىگۇراتسىيە فايلغا موھتاج"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "كونفىگۇراتسىيە قوللىنىلدى"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker ھېچقانداق ھالەت قايتۇرمىدى"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker ھېچقانداق سېسسىيە قايتۇرمىدى"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "مۇلازىمەت"
 
 msgid "enabled"
-msgstr ""
+msgstr "ئېچىلغان"
 
 msgid "disabled"
-msgstr ""
+msgstr "يپىتىلغان"
 
 msgid "running"
-msgstr ""
+msgstr "ئىشلەۋاتىدۇ"
 
 msgid "stopped"
-msgstr ""
+msgstr "توختىتىلدى"
 
 msgid "listening"
-msgstr ""
+msgstr "ئاڭلاۋاتىدۇ"
 
 msgid "closed"
-msgstr ""
+msgstr "يپىتىلدى"
 
 msgid "required"
 msgstr ""
@@ -107,4 +107,4 @@ msgid "Install the Remote Desktop TLS certificate"
 msgstr ""
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "يىراق ئېكران گۇۋاھنامىسىنى ئۆزگەرتىش ئۈچۈن ئىسپاتلاش تەلەپ قىلىنىدۇ."

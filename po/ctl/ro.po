@@ -29,82 +29,102 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Utilizare: uflinux-rdsctl [OPȚIUNI] <COMMAND>\n"
+"\n"
+"Comenzi:\n"
+"  status               Rezumatul configurației, ascultătorului și listei\n"
+"  sessions             O linie pentru fiecare sesiune activă\n"
+"  disconnect <id>      Încheie o sesiune\n"
+"  apply <file>         Trimite o configurație JSON către broker\n"
+"  enable               Adaugă serviciul în nivelul de pornire implicit\n"
+"  disable              Elimină serviciul din nivelul de pornire implicit\n"
+"  start                Pornește serviciul acum\n"
+"  stop                 Oprește serviciul acum\n"
+"\n"
+"Opțiuni:\n"
+"  --socket <path>      Socket de control (implicit $UFLINUX_RDS_CONTROL_SOCKET sau\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Afișează această ajutor\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket are nevoie de un cale"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect are nevoie de un ID de sesiune"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply are nevoie de un fișier de configurare"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "configurație aplicată"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "brokerul nu a returnat nicio stare"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "brokerul nu a returnat nicio sesiune"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Serviciu"
 
 msgid "enabled"
-msgstr ""
+msgstr "activat"
 
 msgid "disabled"
-msgstr ""
+msgstr "dezactivat"
 
 msgid "running"
-msgstr ""
+msgstr "în funcțiune"
 
 msgid "stopped"
-msgstr ""
+msgstr "oprit"
 
 msgid "listening"
-msgstr ""
+msgstr "ascultă"
 
 msgid "closed"
-msgstr ""
+msgstr "închis"
 
 msgid "required"
-msgstr ""
+msgstr "obligatoriu"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "deconectat, doar TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       dezactivat"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Codecuri"
 
 msgid "on"
-msgstr ""
+msgstr "activat"
 
 msgid "off"
-msgstr ""
+msgstr "deconectat"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Ședințe"
 
 msgid "Fault"
-msgstr ""
+msgstr "Defect"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker-ul a închis conexiunea"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Gestionați setările și ședințele Desktop-ului de la distanță"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Autentificarea administratorului este necesară pentru a gestiona Desktop-ul "
+"de la distanță"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Instalați certificatul TLS pentru Desktop-ul de la distanță"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Autentificarea este necesară pentru a modifica certificatul Desktop-ului de "
+"la distanță"

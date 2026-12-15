@@ -33,10 +33,10 @@ msgid "Could not start the RDP session."
 msgstr ""
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Аз пайвасткунӣ"
 
 msgid "Fullscreen"
 msgstr ""
@@ -66,7 +66,7 @@ msgid "No active sign-in. Open this page from the login screen."
 msgstr ""
 
 msgid "Password"
-msgstr ""
+msgstr "Ниҳонвожа"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Paste"
@@ -76,10 +76,10 @@ msgid "Protocol negotiation failed"
 msgstr ""
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Аз нав пайваст шудан"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Мизи дурдаст"
 
 msgid "SESSION CLOSED"
 msgstr ""

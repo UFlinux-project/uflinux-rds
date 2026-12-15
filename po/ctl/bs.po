@@ -29,81 +29,100 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Korištenje: uflinux-rdsctl [OPCIJE] <COMMAND>\n"
+"\n"
+"Komande:\n"
+"  status               Sažetak konfiguracije, slušalaca i imenika\n"
+"  sessions             Jedan red po aktivnoj sesiji\n"
+"  disconnect <id>      Prekini jednu sesiju\n"
+"  apply <file>         Pošalji JSON konfiguraciju posredniku\n"
+"  enable               Dodaj uslugu u zadani nivo pokretanja\n"
+"  disable              Ukloni uslugu iz zadanog nivoa pokretanja\n"
+"  start                Pokreni uslugu odmah\n"
+"  stop                 Zaustavi uslugu odmah\n"
+"\n"
+"Opcije:\n"
+"  --socket <path>      Kontrolni soket (zadano $UFLINUX_RDS_CONTROL_SOCKET ili\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Prikaži ovu pomoć\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket zahtijeva putanju"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect zahtijeva ID sesije"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply zahtijeva datoteku konfiguracije"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "konfiguracija primijenjena"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "posrednik nije vratio stanje"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "posrednik nije vratio sesije"
 
 msgid "Service"
-msgstr ""
+msgstr "Usluga"
 
 msgid "enabled"
-msgstr ""
+msgstr "omogućeno"
 
 msgid "disabled"
-msgstr ""
+msgstr "onemogućeno"
 
 msgid "running"
-msgstr ""
+msgstr "pokrenuto"
 
 msgid "stopped"
-msgstr ""
+msgstr "zaustavljeno"
 
 msgid "listening"
-msgstr ""
+msgstr "slušanje"
 
 msgid "closed"
-msgstr ""
+msgstr "zatvoreno"
 
 msgid "required"
-msgstr ""
+msgstr "obavezno"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "isključeno, samo TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       onemogućeno"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kodeci"
 
 msgid "on"
-msgstr ""
+msgstr "uključeno"
 
 msgid "off"
-msgstr ""
+msgstr "isključeno"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sesije"
 
 msgid "Fault"
-msgstr ""
+msgstr "Kvar"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "posrednik je zatvorio vezu"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Upravljanje postavkama i sesijama udaljene radne površine"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Za upravljanje udaljenom radnom površinom potrebna je autentifikacija "
+"administratora"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Instalirajte TLS certifikat udaljene radne površine"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Za promjenu certifikata udaljene radne površine potrebna je autentifikacija"

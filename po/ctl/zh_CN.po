@@ -29,82 +29,98 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"用法：uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"命令：\n"
+"  status               显示配置、监听器和用户列表的摘要\n"
+"  sessions             每个活动会话显示一行\n"
+"  disconnect <id>      终止指定会话\n"
+"  apply <file>         将 JSON 配置发送给会话代理\n"
+"  enable               将服务添加到默认运行级别\n"
+"  disable              从默认运行级别移除服务\n"
+"  start                立即启动服务\n"
+"  stop                 立即停止服务\n"
+"\n"
+"选项：\n"
+"  --socket <path>      控制套接字（默认为 $UFLINUX_RDS_CONTROL_SOCKET 或\n"
+"                       /run/uflinux-rds/control.sock）\n"
+"  -h, --help           显示此帮助\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket 需要一个路径"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect 命令需要指定会话 ID"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply 需要一个配置文件"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "配置已应用"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "代理未返回状态"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "代理未返回会话"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "服务"
 
 msgid "enabled"
-msgstr ""
+msgstr "已启用"
 
 msgid "disabled"
-msgstr ""
+msgstr "已禁用"
 
 msgid "running"
-msgstr ""
+msgstr "正在运行"
 
 msgid "stopped"
-msgstr ""
+msgstr "已停止"
 
 msgid "listening"
-msgstr ""
+msgstr "正在监听"
 
 msgid "closed"
-msgstr ""
+msgstr "已关闭"
 
 msgid "required"
-msgstr ""
+msgstr "必需"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "关闭，仅使用 TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "网页端：    已禁用"
 
 msgid "Codecs"
-msgstr ""
+msgstr "编解码器"
 
 msgid "on"
-msgstr ""
+msgstr "开启"
 
 msgid "off"
-msgstr ""
+msgstr "关闭"
 
 msgid "Sessions"
-msgstr ""
+msgstr "会话"
 
 msgid "Fault"
-msgstr ""
+msgstr "故障"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "代理已关闭连接"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "管理远程桌面设置和会话"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "管理远程桌面需要管理员身份验证"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "安装远程桌面 TLS 证书"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "更改远程桌面证书需要身份验证"

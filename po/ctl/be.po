@@ -29,82 +29,101 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Выкарыстанне: uflinux-rdsctl [ПАРАМЕТРЫ] <COMMAND>\n"
+"\n"
+"Каманды:\n"
+"  status               Зводка канфігурацыі, слухача і спісу\n"
+"  sessions             Адзін радок на кожную актыўную сесію\n"
+"  disconnect <id>      Завершыць адну сесію\n"
+"  apply <file>         Адправіць канфігурацыю JSON у брокер\n"
+"  enable               Дадаць сэрвіс у зыходны ўзровень запуску\n"
+"  disable              Выдаліць сэрвіс са зыходнага ўзроўню запуску\n"
+"  start                Запусціць сэрвіс зараз\n"
+"  stop                 Спыніць сэрвіс зараз\n"
+"\n"
+"Параметры:\n"
+"  --socket <path>      Сокет кіравання (па змаўчанні $UFLINUX_RDS_CONTROL_SOCKET або\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Паказаць гэтую дапамогу\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket патрабуе шлях"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect патрабуе ідэнтыфікатар сесіі"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply патрабуе файл канфігурацыі"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "канфігурацыя прыменена"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "брокер не вярнуў стан"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "брокер не вярнуў сесій"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Сэрвіс"
 
 msgid "enabled"
-msgstr ""
+msgstr "уключаны"
 
 msgid "disabled"
-msgstr ""
+msgstr "выключаны"
 
 msgid "running"
-msgstr ""
+msgstr "запушчаны"
 
 msgid "stopped"
-msgstr ""
+msgstr "спынены"
 
 msgid "listening"
-msgstr ""
+msgstr "слухае"
 
 msgid "closed"
-msgstr ""
+msgstr "закрыты"
 
 msgid "required"
-msgstr ""
+msgstr "абавязковы"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "выкл., толькі TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       выключаны"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Кадакі"
 
 msgid "on"
-msgstr ""
+msgstr "уключаны"
 
 msgid "off"
-msgstr ""
+msgstr "выключаны"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Сесіі"
 
 msgid "Fault"
-msgstr ""
+msgstr "Збой"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "брокер зачыніў злучэнне"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Кіраванне наладамі і сесіямі аддаленага працоўнага стала"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Для кіравання аддаленым працоўным сталом патрабуецца аўтэнтыфікацыя "
+"адміністратара"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Усталяваць TLS-сертыфікат аддаленага працоўнага стала"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Для змены сертыфіката аддаленага працоўнага стала патрабуецца аўтэнтыфікацыя"

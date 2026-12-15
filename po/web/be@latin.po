@@ -12,59 +12,60 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Dostup adchileny siervieram"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Začynić siesiju"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Złučennie zakryta."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Pamyłka złučennia"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Nie ŭdałosia zahruzić klijent RDP."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Nie ŭdałosia dasiahnuć šluzu"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Nie ŭdałosia pačać siesiju RDP."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disconnect"
 msgstr "Adłučycca"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Na ŭvieś ekran"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Pamyłka ŭzajemadziejannia sa šluzam"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Niapravilnyja dadzienyja dla ŭvachodu."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Adsutničaje akno braŭziera"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Adsutničaje pałatno siesii"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Adsutničaje dysplej siesii"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Adsutničaje dakumient siesii"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Pamyłka sietki. Praviercie złučennie i pasprabujcie jašče raz."
 
 msgid "No active sign-in. Open this page from the login screen."
 msgstr ""
+"Niemaje aktyŭnaha ŭvachodu. Adkryjcie hetuju staronku z ekrana ŭvachodu."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -75,87 +76,87 @@ msgid "Paste"
 msgstr "Ustavić"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Pamyłka pierahavoraŭ prakałołu"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Pierazłučycca"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "Addaleny pracoŭny stoł"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SIESIJA ZAČYNIENA"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Adpravić Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Adpravić tekst z łakalnaha bufiera abmienu na pracoŭny stoł"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Chranišča siesii niedastupnaje."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Uvajsci"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Pamyłka ŭvachodu."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Uvachod zaraz niedastupny."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Vykanannie ŭvachodu…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Zachavanyja danyja ŭvachodu niečytalnyja. Uvajdzicie znoŭ."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Siervier adchiliŭ ustup"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Siesija skončyłasia da jaje pačatku."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "Hety braŭzier błakuje zachoŭvannie siesii; uvachod niemahčymy."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Pieraklučyć na ŭvieś ekran"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Siesija"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Addaleny pracoŭny stoł"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Imia karystalnika"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Nieabchodna ŭviesci imia karystalnika i parol."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Niapravilnaje imia karystalnika abo parol"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "Vaš tokien vykarystany, tamu dla viartannia nieabchodna ŭvajsci znoŭ."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "bufier abmienu adpraŭleny ŭ siesiju"
 
 msgid "connected"
-msgstr ""
+msgstr "złučennie ŭstanoŭlena"
 
 msgid "connecting"
-msgstr ""
+msgstr "złučennie"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Ctrl+Alt+Del adpraŭlena"
 
 msgid "disconnected"
-msgstr ""
+msgstr "adłučana"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "addaleny bufier abmienu hatovy — nacisnicie Ctrl+C, kab zachavać jaho"

@@ -12,58 +12,58 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "서버에 의해 액세스가 거부되었습니다"
 
 msgid "Close the session"
-msgstr ""
+msgstr "세션 닫기"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "연결이 닫혔습니다."
 
 msgid "Connection error"
-msgstr ""
+msgstr "연결 오류"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP 클라이언트를 로드할 수 없습니다."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "게이트웨이에 도달할 수 없습니다"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP 세션을 시작할 수 없습니다."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "연결 끊기"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "전체 화면"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "게이트웨이 핸드셰이크 실패"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "잘못된 자격 증명입니다."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "브라우저 창이 없습니다"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "세션 캔버스가 없습니다"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "세션 디스플레이가 없습니다"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "세션 문서가 없습니다"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "네트워크 오류입니다. 연결을 확인한 후 다시 시도하십시오."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "활성화된 로그인 세션이 없습니다. 로그인 화면에서 이 페이지를 여십시오."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -74,87 +74,87 @@ msgid "Paste"
 msgstr "붙여넣기"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "프로토콜 협상 실패"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "다시 연결"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "원격 데스크톱"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "세션이 종료되었습니다."
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del 보내기"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "로컬 클립보드 텍스트를 데스크톱으로 보내기"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "세션 저장소를 사용할 수 없습니다."
 
 msgid "Sign in"
-msgstr ""
+msgstr "로그인"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "로그인에 실패했습니다."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "현재 로그인을 사용할 수 없습니다."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "로그인 중…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "저장된 로그인 정보를 읽을 수 없습니다. 다시 로그인해 주세요."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "서버가 로그온을 거부했습니다"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "세션이 시작되기 전에 종료되었습니다."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "이 브라우저는 세션 저장을 차단하므로 로그인을 계속할 수 없습니다."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "전체 화면 전환"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — 세션"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux 원격 데스크톱"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "사용자 이름"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "사용자 이름과 비밀번호가 필요합니다."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "사용자 이름 또는 비밀번호가 잘못되었습니다"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "토큰이 사용되었으므로 다시 접속하려면 다시 로그인해야 합니다."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "클립보드를 세션으로 보냄"
 
 msgid "connected"
-msgstr ""
+msgstr "연결됨"
 
 msgid "connecting"
-msgstr ""
+msgstr "연결 중"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Ctrl+Alt+Del을 보냈습니다"
 
 msgid "disconnected"
-msgstr ""
+msgstr "연결 끊김"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "원격 클립보드 준비 완료 — 유지하려면 Ctrl+C를 누르세요"

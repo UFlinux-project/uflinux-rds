@@ -12,58 +12,58 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Достъпът е отказан от сървъра"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Затваряне на сесията"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Връзката е затворена."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Грешка при свързване"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Клиентът за RDP не може да бъде зареден."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Не може да се достигне до шлюза"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Сесията за RDP не може да бъде стартирана."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Разкачване"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Цял екран"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Неуспешна ръкуване със шлюза"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Невалидни данни за удостоверяване."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Липсва прозорец на браузъра"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Липсва платно на сесията"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Липсва дисплей на сесията"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Липсва документ на сесията"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Мрежова грешка. Проверете връзката и опитайте отново."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Няма активно влизане. Отворете тази страница от екрана за вход."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -74,85 +74,86 @@ msgid "Paste"
 msgstr "Поставяне"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Неуспешна преговорна процедура за протокол"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Повторно свързване"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Отдалечена графична връзка"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "СЕСИЯТА Е ЗАТВОРЕНА"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Изпращане на Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Изпращане на текста от локалния клипборд към работния плот"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Съхранението на сесията е недостъпно."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Вход"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Входът не е успешен."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Входът в момента е недостъпен."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Извършва се вход…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Съхраненият вход не може да бъде прочетен. Влезте отново."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Сървърът отказа влизането"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Сесията приключи, преди да е започнала."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Този браузър блокира съхранението на сесията; входът не може да продължи."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Превключване на цял екран"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Сесия"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Отдалечена графична връзка"
 
 msgid "Username"
-msgstr ""
+msgstr "Потребителско име"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Потребителското име и паролата са задължителни."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Грешно потребителско име или парола"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "Вашият токен е използван, така че връщането означава нов вход."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "клипбордът е изпратен към сесията"
 
 msgid "connected"
-msgstr ""
+msgstr "Свързан"
 
 msgid "connecting"
-msgstr ""
+msgstr "Свързване"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Ctrl+Alt+Del е изпратено"
 
 msgid "disconnected"
-msgstr ""
+msgstr "Разкачен"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "Отдалечният клипборд е готов — натиснете Ctrl+C, за да го запазите"

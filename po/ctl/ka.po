@@ -29,82 +29,101 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"გამოყენება: uflinux-rdsctl [ოპციები] <COMMAND>\n"
+"\n"
+"გადასახელებები:\n"
+"  status               კონფიგურაცია, მოსმენა და სიაშეჯამება\n"
+"  sessions             ერთი სტრიქონი თითოეული აქტიური სესისისთვის\n"
+"  disconnect <id>      ერთი სესიის დასრულება\n"
+"  apply <file>         JSON კონფიგურაციის ბროკერზე გაგზავნა\n"
+"  enable               სერვისის დეფოლტურ runlevel-ში დამატება\n"
+"  disable              სერვისის დეფოლტური runlevel-დან წაშლა\n"
+"  start                სერვისის ახლავე გაშვება\n"
+"  stop                 სერვისის ახლავე გაჩერება\n"
+"\n"
+"ოპციები:\n"
+"  --socket <path>      კონტროლის სოკეტი (დეფოლტურად $UFLINUX_RDS_CONTROL_SOCKET ან\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           ამ დახმარების ჩვენება\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket-ს გზა სჭირდება"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "გათავისუფლებისთვის სესიის იდენტიფიკატორი სჭირდება"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply-ს კონფიგურაციის ფაილი სჭირდება"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "კონფიგურაცია გამოიყენა"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "ბროკერმა მდგომარეობა არ დააბრუნა"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "ბროკერმა სესიები არ დააბრუნა"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "სერვისი"
 
 msgid "enabled"
-msgstr ""
+msgstr "ჩართულია"
 
 msgid "disabled"
-msgstr ""
+msgstr "გამორთულია"
 
 msgid "running"
-msgstr ""
+msgstr "მუშაობს"
 
 msgid "stopped"
-msgstr ""
+msgstr "გაჩერებულია"
 
 msgid "listening"
-msgstr ""
+msgstr "მოსმენაშია"
 
 msgid "closed"
-msgstr ""
+msgstr "დახურულია"
 
 msgid "required"
-msgstr ""
+msgstr "აუცილებელი"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "გამორთულია, მხოლოდ TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       გამორთულია"
 
 msgid "Codecs"
-msgstr ""
+msgstr "კოდეკები"
 
 msgid "on"
-msgstr ""
+msgstr "ჩართულია"
 
 msgid "off"
-msgstr ""
+msgstr "გამორთულია"
 
 msgid "Sessions"
-msgstr ""
+msgstr "სესიები"
 
 msgid "Fault"
-msgstr ""
+msgstr "შეცდომა"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker-მა დახურა კავშირი"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "მართეთ დისტანციური სამუშაო მაგიდის პარამეტრები და სესიები"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"დისტანციური სამუშაო მაგიდის მართვისთვის ადმინისტრატორის ავთენტიფიკაციაა "
+"საჭირო"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "დააყენეთ დისტანციური სამუშაო მაგიდის TLS სერტიფიკატი"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"დისტანციური სამუშაო მაგიდის სერტიფიკატის შესაცვლელად ავთენტიფიკაციაა საჭირო"

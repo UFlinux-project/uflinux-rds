@@ -12,146 +12,150 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n >= 2 && n <= 4 ? 1 : 2);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Prístup odmietnutý serverom"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Ukončiť reláciu"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Pripojenie bolo uzavreté."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Chyba pripojenia"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Nepodarilo sa načítať klienta RDP."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Nepodarilo sa spojiť sa s bránou"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Nepodarilo sa spustiť reláciu RDP."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Odpojí"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Celá obrazovka"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Zlyhalo dohodnutie s bránou"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Neplatné prihlasovacie údaje."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Chýba okno prehliadača"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Chýba plátno relácie"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Chýba displej relácie"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Chýba dokument relácie"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Chyba siete. Skontrolujte pripojenie a skúste to znova."
 
 msgid "No active sign-in. Open this page from the login screen."
 msgstr ""
+"Žiadna aktívna prihlásenie. Otvorte túto stránku z obrazovky prihlásenia."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
 msgstr "Heslo"
 
 msgid "Paste"
-msgstr ""
+msgstr "Vložiť"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Zlyhalo dohodnutie protokolu"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Prepojiť"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Vzdialená pracovná plocha"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SEDENIE UKONČENÉ"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Odoslať Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Odoslať text z lokálnej schránky na pracovnú plochu"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Úložisko sedenia nie je k dispozícii."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Prihlásiť sa"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Prihlásenie zlyhalo."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Prihlásenie v tejto chvíli nie je k dispozícii."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Prihlasovanie…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Uložené prihlásenie sa nedá prečítať. Prihláste sa znova."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Server odmietol prihlásenie"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Sedenie sa ukončilo predtým, ako sa začalo."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Tento prehliadač blokuje úložisko sedenia; prihlásenie sa nedá pokračovať."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Prepnúť na celú obrazovku"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Sedenie"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Vzdialená pracovná plocha"
 
 msgid "Username"
-msgstr ""
+msgstr "Meno používateľa"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Meno používateľa a heslo sú povinné."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Nesprávne meno používateľa alebo heslo"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Váš token bol spotrebovaný, takže návrat znamená opätovné prihlásenie."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "Schránka odoslaná do relácie"
 
 msgid "connected"
-msgstr ""
+msgstr "pripojené"
 
 msgid "connecting"
-msgstr ""
+msgstr "pripája sa"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "odoslané Ctrl+Alt+Del"
 
 msgid "disconnected"
-msgstr ""
+msgstr "odpojené"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
 msgstr ""
+"Vzdialená schránka je pripravená — stlačte Ctrl+C, aby ste ju zachovali"

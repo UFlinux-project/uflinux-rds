@@ -29,82 +29,101 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Lietošana: uflinux-rdsctl [OPCIJAS] <COMMAND>\n"
+"\n"
+"Komandas:\n"
+"  status               Konfigurācijas, klausītāja un saraksta kopsavilkums\n"
+"  sessions             Viena rinda katram aktīvajam sesijai\n"
+"  disconnect <id>      Beidz vienu sesiju\n"
+"  apply <file>         Nosūta JSON konfigurāciju brokerim\n"
+"  enable               Pievieno servisu noklusējuma palaišanas līmenim\n"
+"  disable              Noņem servisu no noklusējuma palaišanas līmeņa\n"
+"  start                Palaiž servisu tagad\n"
+"  stop                 Aptur servisu tagad\n"
+"\n"
+"Opcijas:\n"
+"  --socket <path>      Vadības ligzda (noklusēti $UFLINUX_RDS_CONTROL_SOCKET vai\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Rāda šo palīdzību\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket ir nepieciešama ceļš"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect ir nepieciešams sesijas id"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply ir nepieciešama konfigurācijas datne"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "konfigurācija piemērota"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "brokers neatgriezās stāvokli"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "brokers neatgriezās sesijas"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Serviss"
 
 msgid "enabled"
-msgstr ""
+msgstr "iespējots"
 
 msgid "disabled"
-msgstr ""
+msgstr "atspējots"
 
 msgid "running"
-msgstr ""
+msgstr "izpildās"
 
 msgid "stopped"
-msgstr ""
+msgstr "apturēts"
 
 msgid "listening"
-msgstr ""
+msgstr "klausās"
 
 msgid "closed"
-msgstr ""
+msgstr "aizvērts"
 
 msgid "required"
-msgstr ""
+msgstr "nepieciešams"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "izslēgts, tikai TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Tīmeklis:   atspējots"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kodeki"
 
 msgid "on"
-msgstr ""
+msgstr "ieslēgts"
 
 msgid "off"
-msgstr ""
+msgstr "izslēgts"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sesijas"
 
 msgid "Fault"
-msgstr ""
+msgstr "Kļūda"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker aizvēra savienojumu"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Pārvaldiet attālā darbvietas iestatījumus un sesijas"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Lai pārvaldītu attālo darbvietu, ir nepieciešama administratora "
+"autentifikācija"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Instalējiet attālā darbvietas TLS sertifikātu"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Lai mainītu attālā darbvietas sertifikātu, ir nepieciešama autentifikācija"

@@ -29,81 +29,97 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Itilizasyon: uflinux-rdsctl [OPSYON] <COMMAND>\n"
+"\n"
+"Kòmand yo:\n"
+"  status               Rezime konfigirasyon, tande ak lis la\n"
+"  sessions             Yon liy pou chak sesyon ki an dirèk\n"
+"  disconnect <id>      Fèmen yon sesyon\n"
+"  apply <file>         Voye yon konfigirasyon JSON bay broker la\n"
+"  enable               Ajoute sèvis la nan nivo ekzekisyon par defo\n"
+"  disable              Retire sèvis la nan nivo ekzekisyon par defo\n"
+"  start                Kòmanse sèvis la kounye a\n"
+"  stop                 Sote sèvis la kounye a\n"
+"\n"
+"Opsyon yo:\n"
+"  --socket <path>      Sokè kontwòl (par defo $UFLINUX_RDS_CONTROL_SOCKET oswa\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Montre èd sa a\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket bezwen yon chemen"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect bezwen yon id sesyon"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply bezwen yon fichye konfigirasyon"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "konfigirasyon an aplike"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker la tounen okenn eta"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker la tounen okenn sesyon"
 
 msgid "Service"
-msgstr ""
+msgstr "Sèvis"
 
 msgid "enabled"
-msgstr ""
+msgstr "aktive"
 
 msgid "disabled"
-msgstr ""
+msgstr "dezakive"
 
 msgid "running"
-msgstr ""
+msgstr "an mach"
 
 msgid "stopped"
-msgstr ""
+msgstr "sote"
 
 msgid "listening"
-msgstr ""
+msgstr "ap tande"
 
 msgid "closed"
-msgstr ""
+msgstr "fèmen"
 
 msgid "required"
-msgstr ""
+msgstr "obligatwa"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "dezakive, TLS sèlman"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Wèb:       dezakive"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kòdek"
 
 msgid "on"
-msgstr ""
+msgstr "aktive"
 
 msgid "off"
-msgstr ""
+msgstr "dezakive"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sesyon"
 
 msgid "Fault"
-msgstr ""
+msgstr "Panno"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker la fèmen koneksyon an"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Jere paramèt ak sesyon Buro Distanse a"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "Otorizasyon administratè obligatwa pou jere Buro Distanse a"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Enstale sètifika TLS Biwo Adistans lan"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Ou dwe otantifye pou w chanje sètifika Biwo Adistans lan"

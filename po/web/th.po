@@ -12,118 +12,119 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "เซิร์ฟเวอร์ปฏิเสธการเข้าถึง"
 
 msgid "Close the session"
-msgstr ""
+msgstr "ปิดเซสชัน"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "การเชื่อมต่อถูกปิดแล้ว"
 
 msgid "Connection error"
-msgstr ""
+msgstr "ข้อผิดพลาดการเชื่อมต่อ"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "ไม่สามารถโหลดไคลเอนต์ RDP ได้"
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "ไม่สามารถเชื่อมต่อถึงเกตเวย์ได้"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "ไม่สามารถเริ่มเซสชัน RDP ได้"
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disconnect"
 msgstr "ตัดการเชื่อมต่อ"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "เต็มหน้าจอ"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "การทำแฮนด์เชกกับเกตเวย์ล้มเหลว"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "ข้อมูลรับรองไม่ถูกต้อง"
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "หน้าต่างเบราว์เซอร์หายไป"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "แคนวาสเซสชันหายไป"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "ไม่มีการแสดงเซสชัน"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "ไม่มีเอกสารเซสชัน"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "เกิดข้อผิดพลาดทางเครือข่าย โปรดตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง"
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "ไม่มีการเข้าสู่ระบบที่ใช้งานอยู่ โปรดเปิดหน้านี้จากหน้าจอเข้าสู่ระบบ"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
 msgstr "รหัสผ่าน"
 
 msgid "Paste"
-msgstr ""
+msgstr "วาง"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "การเจรจาโปรโตคอลล้มเหลว"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "เชื่อมต่อใหม่"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "เดสก์ท็อประยะไกล"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "เซสชันปิดแล้ว"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "ส่ง Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "ส่งข้อความคลิปบอร์ดภายในเครื่องไปยังเดสก์ท็อป"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "ไม่สามารถใช้พื้นที่จัดเก็บเซสชันได้"
 
 msgid "Sign in"
-msgstr ""
+msgstr "เข้าสู่ระบบ"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "การเข้าสู่ระบบล้มเหลว"
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "การเข้าสู่ระบบไม่พร้อมใช้งานในขณะนี้"
 
 msgid "Signing in…"
-msgstr ""
+msgstr "กำลังเข้าสู่ระบบ…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "ข้อมูลการเข้าสู่ระบบที่จัดเก็บไว้อ่านไม่ได้ โปรดเข้าสู่ระบบอีกครั้ง"
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "เซิร์ฟเวอร์ปฏิเสธการเข้าสู่ระบบ"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "เซสชันสิ้นสุดลงก่อนที่จะเริ่มต้น"
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"เบราว์เซอร์นี้บล็อกการจัดเก็บเซสชัน การเข้าสู่ระบบจึงไม่สามารถดำเนินต่อไปได้"
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "เปิด/ปิดโหมดเต็มหน้าจอ"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — เซสชัน"
 
 msgid "UFlinux Remote Desktop"
 msgstr ""
@@ -133,28 +134,28 @@ msgid "Username"
 msgstr "ชื่อผู้ใช้"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "จำเป็นต้องใช้ชื่อผู้ใช้และรหัสผ่าน"
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "โทเค็นของคุณหมดอายุแล้ว การกลับมาจึงหมายถึงการเข้าสู่ระบบอีกครั้ง"
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "คลิปบอร์ดส่งไปยังเซสชัน"
 
 msgid "connected"
-msgstr ""
+msgstr "เชื่อมต่อแล้ว"
 
 msgid "connecting"
-msgstr ""
+msgstr "กำลังเชื่อมต่อ"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ส่ง ctrl-alt-del แล้ว"
 
 msgid "disconnected"
-msgstr ""
+msgstr "ตัดการเชื่อมต่อแล้ว"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "คลิปบอร์ดระยะไกลพร้อม — กด Ctrl+C เพื่อเก็บไว้"

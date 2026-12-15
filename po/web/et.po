@@ -12,147 +12,150 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Server keelas ligipääsu"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Sulge sessioon"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Ühendus katkestati."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Ühenduse viga"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP klienti ei õnnestunud laadida."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Väravani ei õnnestunud ühendust luua"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP sessiooni ei õnnestunud käivitada."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Katkesta ühendus"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Täisekraan"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Värava käepigistus ebaõnnestus"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Valed volitused."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Puudub brauseri aken"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Puudub sessiooni joonistuspind"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Puudub sessiooni ekraan"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Puudub sessiooni dokument"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Võrgu viga. Kontrollige ühendust ja proovige uuesti."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Aktiivset sisselogimist pole. Avage see leht sisselogimise ekraanist."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
 msgstr "Parool"
 
 msgid "Paste"
-msgstr ""
+msgstr "Klõpsi"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Protokoli läbirääkimised ebaõnnestus"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Ühendu uuesti"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Kauglaud"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SESSIUN LÄBI"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Saada Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Saada kohalik lõikelaud tekstina lauale"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Sessiooni salvestusruum ei ole saadaval."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Logi sisse"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Sisselogimine ebaõnnestus."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Sisselogimine ei ole praegu saadaval."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Logitakse sisse…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Salvestatud sisselogimist ei saa lugeda. Logi uuesti sisse."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Server keeldus sisselogimist"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Sessioon lõppes enne selle algust."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"See brauser blokeerib sessiooni salvestusruumi; sisselogimist ei saa "
+"jätkata."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Lülitu täisekraanirežiimi"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Sessioon"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Kauglaud"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Kasutajanimi"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Kasutajanimi ja parool on kohustuslikud."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Vale kasutajanimi või parool"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Teie token on kasutatud, seega tagasitulek tähendab uuesti sisselogimist."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "lõikelaud saadetud sessiooni"
 
 msgid "connected"
-msgstr ""
+msgstr "ühendatud"
 
 msgid "connecting"
-msgstr ""
+msgstr "ühendamine"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Ctrl-Alt-Del saadetud"
 
 msgid "disconnected"
-msgstr ""
+msgstr "ühendus katkestatud"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "kauglipulaud on valmis — hoidke selleks Ctrl+C"

@@ -12,149 +12,151 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Tilgongur neyðar av netstøðini"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Løka um sessin"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Tengingin varð avloktin."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Tengingarvilla"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Kundi ikki lesa RDP-kundanin."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Kundi ikki náa millumtøðina"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Kundi ikki byrja RDP-sessin."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disconnect"
 msgstr "Kopla frá"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Fullskermur"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Handskjal millumtøðina mislukkast"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Ógilda inngongartreytir."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Vantar vinnuborð"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Vantar sessmál"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Vantar sessskerm"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Vantar sessdokument"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Netvilla. Kanna tengingina og royna aftur."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Inngongur er ikki virkin. Opna hesa síðu frá inngongarskermnum."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
 msgstr "Loyniorð"
 
 msgid "Paste"
-msgstr ""
+msgstr "Seta inn"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Samskiftisavtala mislukkast"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Tengja aftur"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "Fjarskriviborð"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SESSJA LOKIN"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Send Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Send tekst úr lokala klippiborðinum til skriviborðið"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Goymsla av sessi er ikki til rætta."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Innskráning"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Innskráning mislukkast."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Innskráning er ikki til rætta í løtuni."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Innritað verður…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Goymd innskráning kann ikki lesast. Innritað verður aftur."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Tjónarinnin avvísaði innskráningina"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Sessi endaði áðrenn hann byrjaði."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Hesin vafarin blokkera sessagoymslu; innskráning kann ikki framhaldast."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Skifta í fullskerm"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Sessi"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Fjarskriviborð"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Brúkaranavn"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Brúkaranavn og loyniorð eru neyðugar."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Rongt brúkaranavn ella loyniorð"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Tín token var brúkt, so at koma aftur merkir at innritað verður aftur."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "klippiborð send til sessi"
 
 msgid "connected"
-msgstr ""
+msgstr "tengd"
 
 msgid "connecting"
-msgstr ""
+msgstr "tengir"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Ctrl-Alt-Del sent"
 
 msgid "disconnected"
-msgstr ""
+msgstr "koypt frá"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "fjarklippiborð klárt — trýst á Ctrl+C fyri at halda áfram"

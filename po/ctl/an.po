@@ -29,81 +29,102 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Uso: uflinux-rdsctl [OPCIONS] <COMMAND>\n"
+"\n"
+"Comandos:\n"
+"  status               Resumén d'a configuración, o listener y o roster\n"
+"  sessions             Una linia por cada sesión activa\n"
+"  disconnect <id>      Terminar una sesión\n"
+"  apply <file>         Empuñar una configuración JSON a o broker\n"
+"  enable               Adhibir o servicio a o runlevel por defecto\n"
+"  disable              Tovar o servicio d'o runlevel por defecto\n"
+"  start                Arrancar o servicio agora\n"
+"  stop                 Parar o servicio agora\n"
+"\n"
+"Opcions:\n"
+"  --socket <path>      Socket de control (por defecto $UFLINUX_RDS_CONTROL_SOCKET u\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Amostar esta ayuda\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket necesita una ruta"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect necesita un identificador de sesión"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply necesita un fichero de configuración"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "configuración aplicada"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "o broker no tornó cap estau"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "o broker no tornó cap sesión"
 
 msgid "Service"
-msgstr ""
+msgstr "Servicio"
 
 msgid "enabled"
-msgstr ""
+msgstr "activau"
 
 msgid "disabled"
-msgstr ""
+msgstr "desactivau"
 
 msgid "running"
-msgstr ""
+msgstr "corriendo"
 
 msgid "stopped"
-msgstr ""
+msgstr "parau"
 
 msgid "listening"
-msgstr ""
+msgstr "auscullando"
 
 msgid "closed"
-msgstr ""
+msgstr "cerrau"
 
 msgid "required"
-msgstr ""
+msgstr "necesario"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "off, nomás TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       desactivau"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Códexs"
 
 msgid "on"
-msgstr ""
+msgstr "activau"
 
 msgid "off"
-msgstr ""
+msgstr "desactivau"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sesions"
 
 msgid "Fault"
-msgstr ""
+msgstr "Falla"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "o broker zarró a conexión"
 
 msgid "Manage Remote Desktop settings and sessions"
 msgstr ""
+"Chestionar as preconfiguracions y as sesions d'a mesa de treballo remota"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Se necesita autenticación d'administrador ta chestionar a mesa de treballo "
+"remota"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Instalar o certificau TLS d'a mesa de treballo remota"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Se necesita autenticación ta cambiar o certificau d'a mesa de treballo "
+"remota"

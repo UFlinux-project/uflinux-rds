@@ -29,81 +29,98 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Úsáid: uflinux-rdsctl [ROGHAINNEACHA] <COMMAND>\n"
+"\n"
+"Ordair:\n"
+"  status               Achoimre ar an gcomhshocraíocht, an cluasach agus an liosta\n"
+"  sessions             Líne amháin in aghaidh seisiúin bheo\n"
+"  disconnect <id>      Críochnaigh seisiún amháin\n"
+"  apply <file>         Seol comhshocraíocht JSON chuig an brocaire\n"
+"  enable               Cuir an tseirbhís leis an leibhéal rith réamhshocraithe\n"
+"  disable              Bain an tseirbhís as an leibhéal rith réamhshocraithe\n"
+"  start                Tosaigh an tseirbhís anois\n"
+"  stop                 Stadaigh an tseirbhís anois\n"
+"\n"
+"Roghainneacha:\n"
+"  --socket <path>      Sogais rialaithe (réamhshocraithe $UFLINUX_RDS_CONTROL_SOCKET nó\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Taispeáil an t-aithris seo\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "Teastaíonn cosán ó --socket"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "Teastaíonn aith seisiúin ó disconnect"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "Teastaíonn comhad comhshocraithe ó apply"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "Comhshocraíocht curtha i bhfeidhm"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "Ní tháinig staid ar bith ón mbrocaire"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "Ní tháinig seisiúin ar bith ón mbrocaire"
 
 msgid "Service"
-msgstr ""
+msgstr "Seirbhís"
 
 msgid "enabled"
-msgstr ""
+msgstr "cumasaithe"
 
 msgid "disabled"
-msgstr ""
+msgstr "díchumasaithe"
 
 msgid "running"
-msgstr ""
+msgstr "ag rith"
 
 msgid "stopped"
-msgstr ""
+msgstr "stadaithe"
 
 msgid "listening"
-msgstr ""
+msgstr "ag clúistiú"
 
 msgid "closed"
-msgstr ""
+msgstr "dúnta"
 
 msgid "required"
-msgstr ""
+msgstr "riachtanach"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "as, TLS amháin"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Líon:       díchumasaithe"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Codach"
 
 msgid "on"
-msgstr ""
+msgstr "ar"
 
 msgid "off"
-msgstr ""
+msgstr "as"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Seisiúin"
 
 msgid "Fault"
-msgstr ""
+msgstr "Earráid"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "dún an brócaire an nasc"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Bainistigh socruithe agus seisiúin Deasc Iomána"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Tá fíorbhreithniú riarthóra riachtanach chun Deasc Iomána a bhainistiú"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Cuir teastais TLS Deasc Iomána suite"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Tá fíorbhreithniú riachtanach chun teastais Deasc Iomána a athrú"

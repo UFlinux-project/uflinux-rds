@@ -12,59 +12,59 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Pääsy kielletty palvelimella"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Sulje istunto"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Yhteys suljettu."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Yhteysvirhe"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP-asiakasta ei voitu ladata."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Yhteys porttiin epäonnistui"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP-istuntoa ei voitu käynnistää."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disconnect"
 msgstr "Katkaise yhteys"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Koko näyttö"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Portin kädenpuristus epäonnistui"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Virheelliset tunnistetiedot."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Selaimen ikkuna puuttuu"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Istunnon piirtoalusta puuttuu"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Istunnon näyttö puuttuu"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Istunnon asiakirja puuttuu"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Verkkovirhe. Tarkista yhteys ja yritä uudelleen."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Ei aktiivista kirjautumista. Avaa tämä sivu kirjautumisruudulta."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -75,86 +75,87 @@ msgid "Paste"
 msgstr "Liitä"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Protokollan neuvottelu epäonnistui"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Yhdistä uudelleen"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "Etätyöpöytä"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "Istunto suljettu"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Lähetä Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Lähetä paikallisen leikepöydän teksti työpöydälle"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Istunnon tallennus ei ole käytettävissä."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Kirjaudu sisään"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Kirjautuminen epäonnistui."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Kirjautuminen ei ole tällä hetkellä käytettävissä."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Kirjaudutaan sisään…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Tallennettua kirjautumista ei voi lukea. Kirjaudu sisään uudelleen."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Palvelin hylkäsi kirjautumisen"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Istunto päättyi ennen kuin se alkoi."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "Tämä selain estää istunnon tallennuksen; kirjautumista ei voi jatkaa."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Vaihda koko näytön tilaa"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Istunto"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Etätyöpöytä"
 
 msgid "Username"
-msgstr ""
+msgstr "Käyttäjätunnus"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Käyttäjätunnus ja salasana ovat pakollisia."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Väärä käyttäjätunnus tai salasana"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Tokenisi käytettiin, joten paluuta varten on kirjauduttava sisään uudelleen."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "leikepöytä lähetetty istuntoon"
 
 msgid "connected"
-msgstr ""
+msgstr "Yhteys muodostettu"
 
 msgid "connecting"
-msgstr ""
+msgstr "Yhteyttä muodostetaan"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Ctrl+Alt+Del lähetetty"
 
 msgid "disconnected"
-msgstr ""
+msgstr "Yhteys katkaistu"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "Etäleikepöytä valmis — paina Ctrl+C, jotta se säilyy"

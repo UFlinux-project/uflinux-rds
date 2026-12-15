@@ -12,58 +12,58 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Доступ запрещён сервером"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Закрыть сеанс"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Соединение закрыто."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Ошибка соединения"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Не удалось загрузить клиент RDP."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Не удалось установить соединение с шлюзом"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Не удалось запустить сеанс RDP."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Отключиться"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Полноэкранный режим"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Сбой рукопожатия шлюза"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Неверные учётные данные."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Отсутствует окно браузера"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Отсутствует холст сеанса"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Отсутствует дисплей сеанса"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Отсутствует документ сеанса"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Ошибка сети. Проверьте соединение и повторите попытку."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Нет активного входа. Откройте эту страницу с экрана входа."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -74,86 +74,87 @@ msgid "Paste"
 msgstr "Вставить"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Сбой согласования протокола"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Переподключиться"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Удалённый рабочий стол"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "СЕАНС ЗАКРЫТ"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Отправить Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Отправить текст из локального буфера обмена на рабочий стол"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Хранилище сеанса недоступно."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Войти"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Ошибка входа."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Вход сейчас недоступен."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Выполняется вход…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Сохранённые данные для входа нечитаемы. Войдите снова."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Сервер отклонил попытку входа"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Сессия завершилась до начала."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "Этот браузер блокирует сохранение сессии; вход невозможен."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Переключить полноэкранный режим"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Сессия"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Удалённый рабочий стол"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Имя пользователя"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Требуется имя пользователя и пароль."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Неверное имя пользователя или пароль"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Ваш токен был использован, поэтому для возврата необходимо войти снова."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "буфер обмена отправлен в сессию"
 
 msgid "connected"
-msgstr ""
+msgstr "подключено"
 
 msgid "connecting"
-msgstr ""
+msgstr "подключение"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Сочетание Ctrl+Alt+Del отправлено"
 
 msgid "disconnected"
-msgstr ""
+msgstr "отключено"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "удалённый буфер обмена готов — нажмите Ctrl+C, чтобы сохранить его"

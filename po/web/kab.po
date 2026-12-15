@@ -33,10 +33,10 @@ msgid "Could not start the RDP session."
 msgstr ""
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Senser tuqqna"
 
 msgid "Fullscreen"
 msgstr ""
@@ -79,7 +79,7 @@ msgid "Reconnect"
 msgstr ""
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Tanarit tagwemmaḍṭ"
 
 msgid "SESSION CLOSED"
 msgstr ""
@@ -127,7 +127,7 @@ msgid "UFlinux Remote Desktop"
 msgstr ""
 
 msgid "Username"
-msgstr ""
+msgstr "Isem n useqdac"
 
 msgid "Username and password are required."
 msgstr ""

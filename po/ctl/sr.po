@@ -31,80 +31,83 @@ msgid ""
 msgstr ""
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket треба пут"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect треба идентификатор сесије"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply треба датотеку конфигурације"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "конфигурација примењена"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "брокер није вратио стање"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "брокер није вратио сесије"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Услуга"
 
 msgid "enabled"
-msgstr ""
+msgstr "омогућено"
 
 msgid "disabled"
-msgstr ""
+msgstr "онемогућено"
 
 msgid "running"
-msgstr ""
+msgstr "у покрету"
 
 msgid "stopped"
-msgstr ""
+msgstr "заустављено"
 
 msgid "listening"
-msgstr ""
+msgstr "слуша"
 
 msgid "closed"
-msgstr ""
+msgstr "затворено"
 
 msgid "required"
-msgstr ""
+msgstr "обавезно"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "искључено, само TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Веб:       онемогућено"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Кодеци"
 
 msgid "on"
-msgstr ""
+msgstr "укључено"
 
 msgid "off"
-msgstr ""
+msgstr "искључено"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Сесије"
 
 msgid "Fault"
-msgstr ""
+msgstr "Грешка"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "брокер је затворио везу"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Управљање подешавањима и сесијама Удаљеног радног стола"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Потребна је аутентификација администратора за управљање Удаљеним радним "
+"столом"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Инсталирајте сертификат TLS-а за Удаљени радни сто"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Потребна је аутентификација за промену сертификата Удаљеног радног стола"

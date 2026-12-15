@@ -29,82 +29,102 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Uso: uflinux-rdsctl [OPTIONES] <COMMAND>\n"
+"\n"
+"Commandos:\n"
+"  status               Sumario de configuration, auditor e roster\n"
+"  sessions             Un linea per session vive\n"
+"  disconnect <id>      Terminar un session\n"
+"  apply <file>         Impulsar un JSON configuration al broker\n"
+"  enable               Adder le servicio al runlevel predefinite\n"
+"  disable              Remover le servicio del runlevel predefinite\n"
+"  start                Comenciar le servicio ora\n"
+"  stop                 Stoppar le servicio ora\n"
+"\n"
+"Optiones:\n"
+"  --socket <path>      Socket de controlo (predefinite $UFLINUX_RDS_CONTROL_SOCKET o\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Monstrar iste adjuta\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket require un via"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect require un identificantia de session"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply require un file de configuration"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "configuration applicate"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "le broker retornava nulle stato"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "le broker retornava nulle sessiones"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Servicio"
 
 msgid "enabled"
-msgstr ""
+msgstr "activate"
 
 msgid "disabled"
-msgstr ""
+msgstr "disactivate"
 
 msgid "running"
-msgstr ""
+msgstr "in execution"
 
 msgid "stopped"
-msgstr ""
+msgstr "stoppat"
 
 msgid "listening"
-msgstr ""
+msgstr "audiente"
 
 msgid "closed"
-msgstr ""
+msgstr "claudite"
 
 msgid "required"
-msgstr ""
+msgstr "require"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "off, solmente TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       disactivate"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Codificatores"
 
 msgid "on"
-msgstr ""
+msgstr "activate"
 
 msgid "off"
-msgstr ""
+msgstr "disactivate"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sessiones"
 
 msgid "Fault"
-msgstr ""
+msgstr "Falla"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "le broker ha claudite le connection"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Gerer le configuration e sessiones del Scraniote Remote"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Le authentication del administrator es requirite pro gerer le Scraniote "
+"Remote"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Installar le certificate TLS del Scraniote Remote"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Le authentication es requirite pro cambiar le certificate del Scraniote "
+"Remote"

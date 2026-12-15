@@ -12,148 +12,154 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Αρνήθηκε η πρόσβαση από τον διακομιστή"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Κλείσιμο της συνεδρίας"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Η σύνδεση κλείστηκε."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Σφάλμα σύνδεσης"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Δεν ήταν δυνατή η φόρτωση του πελάτη RDP."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Δεν ήταν δυνατή η πρόσβαση στη πύλη"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Δεν ήταν δυνατή η έναρξη της συνεδρίας RDP."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disconnect"
 msgstr "Αποσύνδεση"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Πλήρης οθόνη"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Απέτυχε η χειραψία της πύλης"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Μη έγκυρα διαπιστευτήρια."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Λείπει το παράθυρο του προγράμματος περιήγησης"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Λείπει το καμβάς της συνεδρίας"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Λείπει η οθόνη της συνεδρίας"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Λείπει το έγγραφο της συνεδρίας"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Σφάλμα δικτύου. Ελέγξτε τη σύνδεση και δοκιμάστε ξανά."
 
 msgid "No active sign-in. Open this page from the login screen."
 msgstr ""
+"Δεν υπάρχει ενεργή είσοδος. Ανοίξτε αυτήν τη σελίδα από την οθόνη σύνδεσης."
 
 msgid "Password"
-msgstr ""
+msgstr "Κωδικός πρόσβασης"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Paste"
 msgstr "Επικόλληση"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Απέτυχε η διαπραγμάτευση του πρωτοκόλλου"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Επανασύνδεση"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Απομακρυσμένη επιφάνεια εργασίας"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "Η ΣΥΝΔΕΣΗ ΚΛΕΙΣΕ"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Αποστολή Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Αποστολή κειμένου τοπικού πρόχειρου στην επιφάνεια εργασίας"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Η αποθήκευση συνεδρίας δεν είναι διαθέσιμη."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Σύνδεση"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Η σύνδεση απέτυχε."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Η σύνδεση δεν είναι διαθέσιμη αυτή τη στιγμή."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Σύνδεση…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Η αποθηκευμένη σύνδεση δεν είναι αναγνώσιμη. Συνδεθείτε ξανά."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Ο διακομιστής άρνησε την είσοδο"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Η συνεδρία τερματίστηκε πριν ξεκινήσει."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Αυτός ο περιηγητής εμποδίζει την αποθήκευση συνεδρίας· η σύνδεση δεν μπορεί "
+"να συνεχιστεί."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Εναλλαγή πλήρους οθόνης"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Συνεδρία"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Απομακρυσμένη επιφάνεια εργασίας"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Όνομα χρήστη"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Το όνομα χρήστη και ο κωδικός πρόσβασης είναι υποχρεωτικά."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Λάθος όνομα χρήστη ή κωδικός πρόσβασης"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Το διακριτικό σας χρησιμοποιήθηκε, οπότε η επιστροφή σημαίνει ξανασύνδεση."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "το πρόχειρο στάλθηκε στη συνεδρία"
 
 msgid "connected"
-msgstr ""
+msgstr "Συνδεδεμένο"
 
 msgid "connecting"
-msgstr ""
+msgstr "Σύνδεση"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Εστάλη Ctrl+Alt+Del"
 
 msgid "disconnected"
-msgstr ""
+msgstr "Αποσυνδεδεμένο"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
 msgstr ""
+"Το απομακρυσμένο πρόχειρο είναι έτοιμο — πατήστε Ctrl+C για να το "
+"διατηρήσετε"

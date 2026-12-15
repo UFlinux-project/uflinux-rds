@@ -12,59 +12,60 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Accès refusé par le serveur"
 
 msgid "Close the session"
 msgstr "Fermer la session"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Connexion fermée."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Erreur de connexion"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Impossible de charger le client RDP."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Impossible d'atteindre la passerelle"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Impossible de démarrer la session RDP."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Suppr"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disconnect"
 msgstr "Déconnecter"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Plein écran"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Échec de la poignée de main de la passerelle"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Identifiants invalides."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Fenêtre du navigateur manquante"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Canvas de session manquant"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Affichage de session manquant"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Document de session manquant"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Erreur réseau. Vérifiez la connexion et réessayez."
 
 msgid "No active sign-in. Open this page from the login screen."
 msgstr ""
+"Aucune connexion active. Ouvrez cette page depuis l'écran de connexion."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -75,86 +76,88 @@ msgid "Paste"
 msgstr "Coller"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Échec de la négociation du protocole"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Reconnecter"
 
 msgid "Remote Desktop"
 msgstr "Bureau à distance"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SESSION FERMÉE"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Envoyer Ctrl+Alt+Suppr"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Envoyer le texte du presse-papiers local vers le bureau"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Le stockage de session n'est pas disponible."
 
 msgid "Sign in"
 msgstr "Se connecter"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Échec de la connexion."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "La connexion n'est pas disponible pour le moment."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Connexion en cours…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "La connexion enregistrée est illisible. Veuillez vous reconnecter."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Le serveur a refusé la connexion"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "La session s'est terminée avant de démarrer."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Ce navigateur bloque le stockage de session ; la connexion ne peut pas se "
+"poursuivre."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Basculer en plein écran"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "Session RDS UFlinux"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Bureau à distance"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Nom d’utilisateur"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Le nom d’utilisateur et le mot de passe sont requis."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Nom d’utilisateur ou mot de passe incorrect"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "Votre jeton a été utilisé, vous devrez donc vous reconnecter."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "presse-papiers envoyé à la session"
 
 msgid "connected"
-msgstr ""
+msgstr "connecté"
 
 msgid "connecting"
-msgstr ""
+msgstr "connexion en cours"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del envoyé"
 
 msgid "disconnected"
-msgstr ""
+msgstr "déconnecté"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "presse-papiers distant prêt — appuyez sur Ctrl+C pour le conserver"

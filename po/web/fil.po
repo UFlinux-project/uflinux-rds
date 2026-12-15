@@ -12,145 +12,151 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1 && n != 2 && n != 3 && (n % 10 == 4 || n % 10 == 6 || n % 10 == 9);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Hindi pinayagan ng server"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Isara ang session"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Sarado ang koneksyon."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Error sa koneksyon"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Hindi ma-load ang RDP client."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Hindi maabot ang gateway"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Hindi magsimula ang RDP session."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "I-disconnect"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Buong Screen"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Hindi tagumpay ang gateway handshake"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Hindi wasto ang credentials."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Wala ang browser window"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Wala ang session canvas"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Wala ang session display"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Wala ang session document"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Error sa network. Suriin ang koneksyon at subukang muli."
 
 msgid "No active sign-in. Open this page from the login screen."
 msgstr ""
+"Walang aktibong sign-in. Buksan ang pahinang ito mula sa login screen."
 
 msgid "Password"
-msgstr ""
+msgstr "Password"
 
 msgid "Paste"
-msgstr ""
+msgstr "I-paste"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Hindi tagumpay ang protocol negotiation"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "I-reconnect"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Malayuang Desktop"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "NAGDULOT ANG SESYON"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ipadala ang Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Ipadala ang teksto ng lokal na clipboard sa desktop"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Hindi available ang imbakan ng sesyon."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Mag-sign in"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Hindi nakatagumpay ang pag-sign in."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Hindi available ang pag-sign in ngayon."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Nag-sign in…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Hindi mababasa ang na-imbak na pag-sign in. Mag-sign in ulit."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Tumanggi ang server sa pag-logon"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Natapos ang sesyon bago pa ito magsimula."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Pinipigilan ng browser na ito ang imbakan ng sesyon; hindi maaaring "
+"magpatuloy ang pag-sign in."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "I-toggle ang fullscreen"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Sesyon"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Malayuang Desktop"
 
 msgid "Username"
-msgstr ""
+msgstr "Pangalan ng user"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Kailangan ang pangalan ng user at password."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Maling pangalan ng user o password"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Ginamit na ang iyong token, kaya ang pagbabalik ay nangangahulugang mag-sign"
+" in ulit."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "ipinadala ang clipboard sa sesyon"
 
 msgid "connected"
-msgstr ""
+msgstr "Nakakonekta"
 
 msgid "connecting"
-msgstr ""
+msgstr "Nagkokonekta"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Ipadala ang ctrl-alt-del"
 
 msgid "disconnected"
-msgstr ""
+msgstr "Nai-disconnect"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
 msgstr ""
+"Handa na ang malayuang clipboard — pindutin ang Ctrl+C upang panatilihin ito"

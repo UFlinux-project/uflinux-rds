@@ -29,82 +29,98 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Användning: uflinux-rdsctl [FLAGGOR] <COMMAND>\n"
+"\n"
+"Kommandon:\n"
+"  status               Sammanfattning av konfiguration, lyssnare och deltagarlista\n"
+"  sessions             En rad per aktiv session\n"
+"  disconnect <id>      Avsluta en session\n"
+"  apply <file>         Skicka en JSON-konfiguration till mellanservern\n"
+"  enable               Lägg till tjänsten i standardstartnivån\n"
+"  disable              Ta bort tjänsten från standardstartnivån\n"
+"  start                Starta tjänsten nu\n"
+"  stop                 Stoppa tjänsten nu\n"
+"\n"
+"Flaggor:\n"
+"  --socket <path>      Kontrolluttag (standard $UFLINUX_RDS_CONTROL_SOCKET eller\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Visa denna hjälp\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket kräver en sökväg"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect kräver ett sessions-id"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply kräver en konfigurationsfil"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "konfiguration tillämpad"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "mellanservern returnerade inget tillstånd"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "mellanservern returnerade inga sessioner"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Tjänst"
 
 msgid "enabled"
-msgstr ""
+msgstr "aktiverad"
 
 msgid "disabled"
-msgstr ""
+msgstr "inaktiverad"
 
 msgid "running"
-msgstr ""
+msgstr "körande"
 
 msgid "stopped"
-msgstr ""
+msgstr "stoppad"
 
 msgid "listening"
-msgstr ""
+msgstr "lyssnar"
 
 msgid "closed"
-msgstr ""
+msgstr "stängd"
 
 msgid "required"
-msgstr ""
+msgstr "krävs"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "av, endast TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Webb:       inaktiverad"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kodekar"
 
 msgid "on"
-msgstr ""
+msgstr "på"
 
 msgid "off"
-msgstr ""
+msgstr "av"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sessioner"
 
 msgid "Fault"
-msgstr ""
+msgstr "Fel"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker stängde anslutningen"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Hantera inställningar och sessioner för fjärrskrivbord"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "Administratörsgodkännande krävs för att hantera fjärrskrivbord"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Installera TLS-certifikatet för fjärrskrivbord"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Godkännande krävs för att ändra certifikatet för fjärrskrivbord"

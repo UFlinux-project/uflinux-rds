@@ -12,145 +12,145 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=(0);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Sèvis la te refize aksè a"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Fèmen sesyon an"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Koneksyon an fèmen."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Erè koneksyon"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Pa t kapab chaje kliyan RDP a."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Pa t kapab rive nan pòtay la"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Pa t kapab kòmanse sesyon RDP a."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Dekonekte"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Ple en ekran"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Echou nan menm pòtay la"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Enfòmasyon pou konekte yo pa valab."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Fenèt navigatè a manke"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Kanvas sesyon an manke"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Ekran sesyon an manke"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Dokiman sesyon an manke"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Erè rezo. Tcheke koneksyon an epi eseye ankò."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Pa gen siy-antre aktif. Ouvri paj sa a depi ekran koneksyon an."
 
 msgid "Password"
-msgstr ""
+msgstr "Modpas"
 
 msgid "Paste"
-msgstr ""
+msgstr "Kole"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Negosyasyon pwotokòl la te echwe"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Rekonekte"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Biro Lwen"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SESYON AN FÈMEN"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Voye Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Voye tèks ki nan klipbòd lokal la sou biwo adistans lan"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Stokaj sesyon an pa disponib."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Antre"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Antre a echwe."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Antre a pa disponib kounye a."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "N ap antre…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Antre ki estoke a pa ka li. Antre ankò."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Sèvè a refize koneksyon an"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Sesyon an fini anvan li te kòmanse."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "Navigatè sa a bloke stokaj sesyon an; antre a pa ka kontinye."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Chanje an plene ekràn"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Sesyon"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Desktop Lwen"
 
 msgid "Username"
-msgstr ""
+msgstr "Non itilizatè"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Non itilizatè ak modpas yo obligatwa."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Non itilizatè a oswa modpas la pa kòrèk"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "Jeton ou a deja sèvi. Si w retounen, w ap bezwen konekte ankò."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "Tèks ki nan klipbòd la voye nan sesyon an"
 
 msgid "connected"
-msgstr ""
+msgstr "konekte"
 
 msgid "connecting"
-msgstr ""
+msgstr "ap konekte"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Ctrl+Alt+Del voye"
 
 msgid "disconnected"
-msgstr ""
+msgstr "dekonekte"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "Klipbòd adistans lan pare. Peze Ctrl+C pou kenbe sa ki ladan l."

@@ -29,82 +29,101 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Uso: uflinux-rdsctl [OPCIONES] <COMMAND>\n"
+"\n"
+"Comandos:\n"
+"  status               Resumen de configuración, listener y roster\n"
+"  sessions             Una línea por sesión activa\n"
+"  disconnect <id>      Terminar una sesión\n"
+"  apply <file>         Enviar una configuración JSON al broker\n"
+"  enable               Añadir el servicio al nivel de ejecución predeterminado\n"
+"  disable              Quitar el servicio del nivel de ejecución predeterminado\n"
+"  start                Iniciar el servicio ahora\n"
+"  stop                 Detener el servicio ahora\n"
+"\n"
+"Opciones:\n"
+"  --socket <path>      Socket de control (predeterminado $UFLINUX_RDS_CONTROL_SOCKET o\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Mostrar esta ayuda\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket necesita una ruta"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect necesita un id de sesión"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply necesita un archivo de configuración"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "configuración aplicada"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "el broker no devolvió estado"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "el broker no devolvió sesiones"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Servicio"
 
 msgid "enabled"
-msgstr ""
+msgstr "habilitado"
 
 msgid "disabled"
-msgstr ""
+msgstr "deshabilitado"
 
 msgid "running"
-msgstr ""
+msgstr "en ejecución"
 
 msgid "stopped"
-msgstr ""
+msgstr "detenido"
 
 msgid "listening"
-msgstr ""
+msgstr "escuchando"
 
 msgid "closed"
-msgstr ""
+msgstr "cerrado"
 
 msgid "required"
-msgstr ""
+msgstr "obligatorio"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "desactivado, solo TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       deshabilitado"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Códecs"
 
 msgid "on"
-msgstr ""
+msgstr "activado"
 
 msgid "off"
-msgstr ""
+msgstr "desactivado"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sesiones"
 
 msgid "Fault"
-msgstr ""
+msgstr "Fallo"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "el broker cerró la conexión"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Gestionar la configuración y las sesiones del escritorio remoto"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Se requiere autenticación de administrador para gestionar el escritorio "
+"remoto"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Instalar el certificado TLS del escritorio remoto"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Se requiere autenticación para cambiar el certificado de Escritorio remoto"

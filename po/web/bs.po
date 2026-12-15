@@ -12,147 +12,147 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Pristup odbijen od strane poslužitelja"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Zatvori sesiju"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Veza je zatvorena."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Greška u vezi"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Nije moguće učitati RDP klijent."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Nije moguće dosegnuti gateway"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Nije moguće pokrenuti RDP sesiju."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Odspoji"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Puni ekran"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Greška pri uspostavi veze s gatewayem"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Neispravni podaci za prijavu."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Nedostaje prozor preglednika"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Nedostaje platno sesije"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Nedostaje prikaz sesije"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Nedostaje dokument sesije"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Greška u mreži. Provjerite vezu i pokušajte ponovo."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Nema aktivne prijave. Otvorite ovu stranicu s ekrana za prijavu."
 
 msgid "Password"
-msgstr ""
+msgstr "Lozinka"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Paste"
 msgstr "Ubaci"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Greška pri pregovaranju o protokolu"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Ponovno spajanje"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Udaljena radna površina"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SJEĐNICA ZATVORENA"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Pošalji Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Pošalji tekst lokalne međuspremne memorije na radnu površinu"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Čuvanje sjeđnice nije dostupno."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Prijavite se"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Prijava nije uspjela."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Prijava trenutno nije dostupna."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Prijavljivanje…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Sačuvana prijava nije čitljiva. Prijavite se ponovo."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Poslužitelj je odbio prijavu"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Sjednica je završila prije nego što je počela."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "Ovaj preglednik blokira čuvanje sjeđnice; prijava ne može nastaviti."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Prebaci u puni ekran"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Sjednica"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Udaljena radna površina"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Ime korisničkog računa"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Ime korisničkog računa i lozinka su obavezni."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Pogrešno ime korisničkog računa ili lozinka"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "Vaš žeton je potrošen, pa povratak znači ponovnu prijavu."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "međuspremna memorija poslana u sjednicu"
 
 msgid "connected"
-msgstr ""
+msgstr "povezano"
 
 msgid "connecting"
-msgstr ""
+msgstr "povezivanje"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del je poslan"
 
 msgid "disconnected"
-msgstr ""
+msgstr "odspojeno"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "udaljeni međuspremnik je spreman — pritisnite Ctrl+C da ga zadržite"

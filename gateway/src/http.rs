@@ -620,7 +620,7 @@ async fn localized_pages_follow_each_client() {
         ("ar;q=0.9, en;q=0.5", "dir=\"rtl\""),
         ("zh-HK", "lang=\"zh-Hant-HK\""),
         ("sr-Latn-RS", "lang=\"sr-Latn\""),
-        ("en-GB", "lang=\"en-GB\""),
+        ("en-GB", "lang=\"en\""),
         ("ar;q=0, en;q=1.0", "Sign in"),
     ] {
         let mut headers = HeaderMap::new();

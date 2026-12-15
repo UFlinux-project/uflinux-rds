@@ -12,59 +12,61 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Acceso denegado polo servidor"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Pechar a sesión"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Conexión pechada."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Erro de conexión"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Non se puido cargar o cliente RDP."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Non se puido alcanzar o portal"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Non se puido iniciar a sesión RDP."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disconnect"
 msgstr "Desconectar"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Pantalla completa"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Fallou o intercambio inicial co portal"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Credenciais non válidas."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Falta a xanela do navegador"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Falta o lienzo da sesión"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Falta a pantalla da sesión"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Falta o documento da sesión"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Erro de rede. Comprobe a conexión e ténteo de novo."
 
 msgid "No active sign-in. Open this page from the login screen."
 msgstr ""
+"Non hai inicio de sesión activo. Abra esta páxina desde a pantalla de inicio"
+" de sesión."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -75,87 +77,89 @@ msgid "Paste"
 msgstr "Pegar"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Fallou a negociación do protocolo"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Vincular de novo"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "Escritorio remoto"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SESIÓN PECHADA"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Enviar Ctrl+Alt+Supr"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Enviar o texto do portapapeles local ao escritorio"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "O almacenamento de sesións non está dispoñible."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Iniciar sesión"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Fallou o inicio de sesión."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "O inicio de sesión non está dispoñible agora mesmo."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Iniciando sesión…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "O inicio de sesión almacenado non é lexible. Inicie sesión de novo."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "O servidor rexeitou o inicio de sesión"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "A sesión rematou antes de comezar."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Este navegador bloquea o almacenamento de sesións; non se pode continuar co "
+"inicio de sesión."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Activar pantalla completa"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Sesión"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Escritorio remoto"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Nome de usuario"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Requírense o nome de usuario e o contrasinal."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Nome de usuario ou contrasinal incorrecto"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "O seu token gastouse, polo que volver implica iniciar sesión de novo."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "portapapeles enviado á sesión"
 
 msgid "connected"
-msgstr ""
+msgstr "conectado"
 
 msgid "connecting"
-msgstr ""
+msgstr "conectando"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del enviado"
 
 msgid "disconnected"
-msgstr ""
+msgstr "desconectado"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "portapapeles remoto listo — prema Ctrl+C para mantelo"

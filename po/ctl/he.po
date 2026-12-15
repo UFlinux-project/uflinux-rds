@@ -29,82 +29,98 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"שימוש: uflinux-rdsctl [אפשרויות] <COMMAND>\n"
+"\n"
+"פקודות:\n"
+"  status               סיכום תצורה, מאזין ורשימה\n"
+"  sessions             שורה אחת לכל סשן פעיל\n"
+"  disconnect <id>      סיום סשן אחד\n"
+"  apply <file>         שליחת תצורה JSON לברוקר\n"
+"  enable               הוספת השירות לרמת הרצון ברירת המחדל\n"
+"  disable              הסרת השירות מרמת הרצון ברירת המחדל\n"
+"  start                הפעלת השירות כעת\n"
+"  stop                 עצירת השירות כעת\n"
+"\n"
+"אפשרויות:\n"
+"  --socket <path>      שקע בקרה (ברירת מחדל $UFLINUX_RDS_CONTROL_SOCKET או\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           הצגת עזרה זו\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket דורש נתיב"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "ניתוק דורש מזהה סשן"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply דורש קובץ תצורה"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "התצורה הופעלה"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "הברוקר לא החזיר מצב"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "הברוקר לא החזיר סשנים"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "שירות"
 
 msgid "enabled"
-msgstr ""
+msgstr "מופעל"
 
 msgid "disabled"
-msgstr ""
+msgstr "מנוטרל"
 
 msgid "running"
-msgstr ""
+msgstr "רץ"
 
 msgid "stopped"
-msgstr ""
+msgstr "עצור"
 
 msgid "listening"
-msgstr ""
+msgstr "מאזין"
 
 msgid "closed"
-msgstr ""
+msgstr "סגור"
 
 msgid "required"
-msgstr ""
+msgstr "נדרש"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "כבוי, TLS בלבד"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       מנוטרל"
 
 msgid "Codecs"
-msgstr ""
+msgstr "קודקים"
 
 msgid "on"
-msgstr ""
+msgstr "דלוק"
 
 msgid "off"
-msgstr ""
+msgstr "כבוי"
 
 msgid "Sessions"
-msgstr ""
+msgstr "סשנים"
 
 msgid "Fault"
-msgstr ""
+msgstr "תקלה"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "ה-broker סגר את החיבור"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "ניהול הגדרות וסשנים של שולחן עבודה מרוחק"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "נדרשת אימות מנהל כדי לנהל את שולחן העבודה המרוחק"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "התקנת תעודת ה-TLS של שולחן העבודה המרוחק"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "נדרש אימות כדי לשנות את תעודת שולחן העבודה המרוחק"

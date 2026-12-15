@@ -31,80 +31,84 @@ msgid ""
 msgstr ""
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket yo‘l talab qiladi"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect sessiya ID-si talab qiladi"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply konfiguratsiya fayli talab qiladi"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "konfiguratsiya qo‘llanildi"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker hech qanday holatni qaytarmadi"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker hech qanday sessiyani qaytarmadi"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Xizmat"
 
 msgid "enabled"
-msgstr ""
+msgstr "faollashtirilgan"
 
 msgid "disabled"
-msgstr ""
+msgstr "o‘chirilgan"
 
 msgid "running"
-msgstr ""
+msgstr "ishlayotgan"
 
 msgid "stopped"
-msgstr ""
+msgstr "to‘xtatilgan"
 
 msgid "listening"
-msgstr ""
+msgstr "tinglayotgan"
 
 msgid "closed"
-msgstr ""
+msgstr "yopilgan"
 
 msgid "required"
-msgstr ""
+msgstr "talab qilinadi"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "o‘chirilgan, faqat TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       o‘chirilgan"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kodeklar"
 
 msgid "on"
-msgstr ""
+msgstr "yoqilgan"
 
 msgid "off"
-msgstr ""
+msgstr "o‘chirilgan"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sessiyalar"
 
 msgid "Fault"
-msgstr ""
+msgstr "Nosozlik"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker aloqani yopdi"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Uzaktan ish stoli sozlamalari va sessiyalarini boshqarish"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Uzaktan ish stolini boshqarish uchun administrator autentifikatsiyasi talab "
+"qilinadi"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Uzaktan ish stoli TLS sertifikatini o‘rnatish"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Uzaktan ish stoli sertifikatini o‘zgartirish uchun autentifikatsiya talab "
+"qilinadi"

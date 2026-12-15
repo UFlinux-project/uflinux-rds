@@ -31,79 +31,80 @@ msgid ""
 msgstr ""
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket ба роҳ ниёз дорад"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect ба иди сессия ниёз дорад"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply ба файли конфигуратсия ниёз дорад"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "конфигуратсия татбиқ шуд"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker ҳолате барнагардонд"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker ҳеҷ сессияро барнагардонд"
 
 msgid "Service"
-msgstr ""
+msgstr "Сервис"
 
 msgid "enabled"
-msgstr ""
+msgstr "фаъол"
 
 msgid "disabled"
-msgstr ""
+msgstr "ғайрифаъол"
 
 msgid "running"
-msgstr ""
+msgstr "дар ҳоли кор"
 
 msgid "stopped"
-msgstr ""
+msgstr "қатъ шудааст"
 
 msgid "listening"
-msgstr ""
+msgstr "гӯш мекунад"
 
 msgid "closed"
-msgstr ""
+msgstr "пӯшида"
 
 msgid "required"
-msgstr ""
+msgstr "зарурӣ"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "хомӯш, танҳо TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Веб:       ғайрифаъол"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Кодекҳо"
 
 msgid "on"
-msgstr ""
+msgstr "фаъол"
 
 msgid "off"
-msgstr ""
+msgstr "хомӯш"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Сессияҳо"
 
 msgid "Fault"
-msgstr ""
+msgstr "Хато"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "брокер пайвасти ро пӯшид"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Идоракунии танзимот ва сессияҳои Ремот Десктоп"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "Барои идоракунии Ремот Десктоп аутентификатсияи мудир зарур аст"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Сертификати TLS-и Ремот Десктопро насб кунед"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Барои тағйир додани сертификати Ремот Десктоп аутентификатсия зарур аст"

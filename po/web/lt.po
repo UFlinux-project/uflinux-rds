@@ -12,58 +12,59 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=n % 10 == 1 && (n % 100 < 11 || n % 100 > 19) ? 0 : n % 10 >= 2 && n % 10 <= 9 && (n % 100 < 11 || n % 100 > 19) ? 1 : 2;\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Serveris atmetė prieigą"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Uždaryti sesiją"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Ryšys užbaigtas."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Ryšio klaida"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Nepavyko įkelti RDP kliento."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Nepavyko pasiekti vartų"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Nepavyko pradėti RDP sesijos."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Atsijungti"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Visas ekranas"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Nepavyko susitarti su vartais"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Neteisingi prisijungimo duomenys."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Trūksta naršyklės lango"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Trūksta sesijos drobės"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Trūksta sesijos rodinio"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Trūksta sesijos dokumento"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Tinklo klaida. Patikrinkite ryšį ir pabandykite dar kartą."
 
 msgid "No active sign-in. Open this page from the login screen."
 msgstr ""
+"Nėra aktyvaus prisijungimo. Atidarykite šį puslapį iš prisijungimo ekrano."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -74,87 +75,89 @@ msgid "Paste"
 msgstr "Įdėti"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Nepavyko susitarti dėl protokolo"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Perjungti"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "Nuotolinis darbalaukis"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SESUJA UŽDARYTA"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Siųsti Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Siųsti vietinio iškarpinės tekstą į darbalaukį"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Sesijos saugykla nepasiekiama."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Prisijungti"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Prisijungimas nepavyko."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Prisijungti šiuo metu negalima."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Prisijungiama…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Išsaugotas prisijungimas neperskaitomas. Prisijunkite dar kartą."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Serveris atmetė prisijungimą"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Sesija baigėsi, dar nepasiekusi pradžios."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "Šis naršyklės blokas sesijos saugyklą; prisijungimas negali tęstis."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Perjungti į visą ekraną"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Sesija"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Nuotolinis darbalaukis"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Naudotojo vardas"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Būtinas naudotojo vardas ir slaptažodis."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Neteisingas naudotojo vardas arba slaptažodis"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Jūsų žetonas buvo panaudotas, todėl grįžus reikės prisijungti dar kartą."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "iškarpinė išsiųsta į sesiją"
 
 msgid "connected"
-msgstr ""
+msgstr "prisijungta"
 
 msgid "connecting"
-msgstr ""
+msgstr "Jungiamasi"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Išsiųsta „Ctrl-Alt-Del“"
 
 msgid "disconnected"
-msgstr ""
+msgstr "Atsijungta"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
 msgstr ""
+"Nuotolinis iškarpinis paruoštas — paspauskite „Ctrl+C“, kad jį išlaikytumėte"

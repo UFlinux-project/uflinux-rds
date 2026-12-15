@@ -12,59 +12,60 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Accesso refusate per le server"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Closar le session"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Connection claudite."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Error de connection"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Non poteva cargar le cliente RDP."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Non poteva attinger le gateway"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Non poteva comenciar le session RDP."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disconnect"
 msgstr "Desconexer"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Pleto schermo"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Le handshake del gateway ha fallite"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Credentiales invalide."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Fenestra de navigator mancante"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Canvas de session mancante"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Display de session mancante"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Documento de session mancante"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Error de rete. Verifica le connection e tenta de novo."
 
 msgid "No active sign-in. Open this page from the login screen."
 msgstr ""
+"Nulle inscription active. Aperi iste pagina del schermo de inscription."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -75,87 +76,92 @@ msgid "Paste"
 msgstr "Collar"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Le negotiation de protocollo ha fallite"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Reconnectar"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "Lontan pupitre"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SESSION CLAUDITE"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Mandar Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Mandar le texto del portapapeles local al pupitre"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Le stoccage de session es non disponibile."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Iniciar session"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Le initio de session ha fallite."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Le initio de session es non disponibile ora."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Iniciante session…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
 msgstr ""
+"Le initio de session stoccate es non legibile. Inicia session de novo."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Le servitor refusava le insession"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Le session finiva ante que illo comenciava."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Iste navigator bloca le stoccage de session; le initio de session non pote "
+"continuar."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Cambiar a plen schermo"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Session"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Lontan pupitre"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Nómine de usator"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Le nómine de usator e le contrasigne es requirite."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Nómine de usator o contrasigne errate"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Vostre token era consumite, ita que retornar significa iniciar session de "
+"novo."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "portapapeles mandate al session"
 
 msgid "connected"
-msgstr ""
+msgstr "conectate"
 
 msgid "connecting"
-msgstr ""
+msgstr "connectente"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del inviate"
 
 msgid "disconnected"
-msgstr ""
+msgstr "disconectate"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "lontan portacopias preste — preme Ctrl+C pro lo retener"

@@ -29,81 +29,100 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Paggamit: uflinux-rdsctl [MGA OPSYON] <COMMAND>\n"
+"\n"
+"Mga Utos:\n"
+"  status               Buod ng konfigurasyon, listener, at roster\n"
+"  sessions             Isang linya bawat live na sesyon\n"
+"  disconnect <id>      Iwasan ang isang sesyon\n"
+"  apply <file>         Ipadala ang isang JSON na konfigurasyon sa broker\n"
+"  enable               Idagdag ang serbisyo sa default na runlevel\n"
+"  disable              Alisin ang serbisyo mula sa default na runlevel\n"
+"  start                I-start ang serbisyo ngayon\n"
+"  stop                 I-stop ang serbisyo ngayon\n"
+"\n"
+"Mga Opsyon:\n"
+"  --socket <path>      Kontrol na socket (default $UFLINUX_RDS_CONTROL_SOCKET o\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Ipakita ang tulong na ito\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "Kailangan ng --socket ng path"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "Kailangan ng disconnect ng session id"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "Kailangan ng apply ng file ng konfigurasyon"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "na-apply ang konfigurasyon"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "walang ibinalik na estado ang broker"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "walang ibinalik na sesyon ang broker"
 
 msgid "Service"
-msgstr ""
+msgstr "Serbisyo"
 
 msgid "enabled"
-msgstr ""
+msgstr "naka-enable"
 
 msgid "disabled"
-msgstr ""
+msgstr "naka-disable"
 
 msgid "running"
-msgstr ""
+msgstr "tumatakbo"
 
 msgid "stopped"
-msgstr ""
+msgstr "naka-stop"
 
 msgid "listening"
-msgstr ""
+msgstr "nag-listen"
 
 msgid "closed"
-msgstr ""
+msgstr "sarado"
 
 msgid "required"
-msgstr ""
+msgstr "kailangan"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "off, TLS lamang"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       naka-disable"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Mga Codec"
 
 msgid "on"
-msgstr ""
+msgstr "pinagana"
 
 msgid "off"
-msgstr ""
+msgstr "hindi pinagana"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Mga Sesyon"
 
 msgid "Fault"
-msgstr ""
+msgstr "Sala"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "isara ng broker ang koneksyon"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Pamahalaan ang mga setting at sesyon ng Remote Desktop"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Kailangan ng pagpapatunay ng tagapamahala upang pamahalaan ang Remote "
+"Desktop"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "I-install ang TLS certificate ng Remote Desktop"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Kailangan ng pagpapatunay upang baguhin ang certificate ng Remote Desktop"

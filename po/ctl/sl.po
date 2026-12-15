@@ -31,80 +31,82 @@ msgid ""
 msgstr ""
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket potrebuje pot"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect potrebuje session id"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply potrebuje konfiguracijski datotek"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "konfiguracija uporabljena"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker ni vrnil nobenega stanja"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker ni vrnil nobenih sej"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Storitev"
 
 msgid "enabled"
-msgstr ""
+msgstr "omogočeno"
 
 msgid "disabled"
-msgstr ""
+msgstr "onemogočeno"
 
 msgid "running"
-msgstr ""
+msgstr "deluje"
 
 msgid "stopped"
-msgstr ""
+msgstr "ustavljeno"
 
 msgid "listening"
-msgstr ""
+msgstr "posluša"
 
 msgid "closed"
-msgstr ""
+msgstr "zaprto"
 
 msgid "required"
-msgstr ""
+msgstr "zahtevano"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "izklopljeno, samo TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Spletno:       onemogočeno"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kodeki"
 
 msgid "on"
-msgstr ""
+msgstr "vklopljeno"
 
 msgid "off"
-msgstr ""
+msgstr "izklopljeno"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Seje"
 
 msgid "Fault"
-msgstr ""
+msgstr "Napaka"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "posrednik je zaprl povezavo"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Upravljaj nastavitve in seanse oddaljenega zaslona"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Za upravljanje oddaljenega zaslona je potrebna avtentikacija administratorja"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Namesti certifikat TLS za oddaljeni zaslon"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Za spremembo certifikata oddaljenega zaslona je potrebna avtentikacija"

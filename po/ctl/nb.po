@@ -29,82 +29,98 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Bruk: uflinux-rdsctl [VALG] <COMMAND>\n"
+"\n"
+"Kommandoer:\n"
+"  status               Oppsummering av konfigurasjon, lytter og rolleliste\n"
+"  sessions             Én linje per aktiv økt\n"
+"  disconnect <id>      Avslutter én økt\n"
+"  apply <file>         Sender en JSON-konfigurasjon til mellemlagret\n"
+"  enable               Legger til tjenesten i standard kjøringsnivå\n"
+"  disable              Fjerner tjenesten fra standard kjøringsnivå\n"
+"  start                Starter tjenesten nå\n"
+"  stop                 Stopper tjenesten nå\n"
+"\n"
+"Valg:\n"
+"  --socket <path>      Kontrolluttak (standard $UFLINUX_RDS_CONTROL_SOCKET eller\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Vis denne hjelpen\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket krever en sti"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect krever en økt-id"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply krever en konfigurasjonsfil"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "konfigurasjon ble anvendt"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "mellemlagret returnerte ingen tilstand"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "mellemlagret returnerte ingen økter"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Tjeneste"
 
 msgid "enabled"
-msgstr ""
+msgstr "aktivert"
 
 msgid "disabled"
-msgstr ""
+msgstr "deaktivert"
 
 msgid "running"
-msgstr ""
+msgstr "kjører"
 
 msgid "stopped"
-msgstr ""
+msgstr "stoppet"
 
 msgid "listening"
-msgstr ""
+msgstr "lytter"
 
 msgid "closed"
-msgstr ""
+msgstr "lukkede"
 
 msgid "required"
-msgstr ""
+msgstr "påkreves"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "av, kun TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Nett:       deaktivert"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kodek"
 
 msgid "on"
-msgstr ""
+msgstr "på"
 
 msgid "off"
-msgstr ""
+msgstr "av"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sesjoner"
 
 msgid "Fault"
-msgstr ""
+msgstr "Feil"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "brokeren lukket tilkoblingen"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Administrer innstillinger og sesjoner for fjerddatamaskin"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "Administratortilbekrefting kreves for å administrere fjerddatamaskin"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Installer TLS-sertifikatet for fjerddatamaskin"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Tilbekrefting kreves for å endre sertifikatet for fjerddatamaskin"

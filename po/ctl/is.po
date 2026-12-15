@@ -29,82 +29,98 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Notkun: uflinux-rdsctl [VALKOSTIR] <COMMAND>\n"
+"\n"
+"Skipulög:\n"
+"  status               Samantekt um stillingar, hlustun og lista\n"
+"  sessions             Eitt lína fyrir hvern virkan seð\n"
+"  disconnect <id>      Loka einum seð\n"
+"  apply <file>         Senda JSON stillingar til miðlara\n"
+"  enable               Bæta þjónustunni við sjálfgefið keyrslustig\n"
+"  disable              Fjarlægja þjónustuna úr sjálfgefinu keyrslustigi\n"
+"  start                Ræsa þjónustuna núna\n"
+"  stop                 Stöðva þjónustuna núna\n"
+"\n"
+"Valkostir:\n"
+"  --socket <path>      Stýrisgufa (sjálfgefið $UFLINUX_RDS_CONTROL_SOCKET eða\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Sýna þessa hjálp\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket þarf slóð"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect þarf auðkenni seðs"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply þarf stillingaskrá"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "stillingar beittar"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "miðlari skilaði engu ástandi"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "miðlari skilaði engum seðum"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Þjónusta"
 
 msgid "enabled"
-msgstr ""
+msgstr "virkt"
 
 msgid "disabled"
-msgstr ""
+msgstr "óvirkt"
 
 msgid "running"
-msgstr ""
+msgstr "keyrir"
 
 msgid "stopped"
-msgstr ""
+msgstr "stopt"
 
 msgid "listening"
-msgstr ""
+msgstr "hlustar"
 
 msgid "closed"
-msgstr ""
+msgstr "lokað"
 
 msgid "required"
-msgstr ""
+msgstr "kröfulegt"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "óvirkt, aðeins TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Vef:       óvirkt"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kóðar"
 
 msgid "on"
-msgstr ""
+msgstr "virkt"
 
 msgid "off"
-msgstr ""
+msgstr "óvirkt"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Seðir"
 
 msgid "Fault"
-msgstr ""
+msgstr "Villa"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "millistillinn lokaði tengingunni"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Stjórna stillingum og seðum fjarborðsborðs"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "Auðkenning stjórnanda er nauðsynleg til að stjórna fjarborðsborði"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Setja inn TLS-vottorð fjarborðsborðs"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Auðkenning er nauðsynleg til að breyta vottorði fjarborðsborðs"

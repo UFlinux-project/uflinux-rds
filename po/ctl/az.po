@@ -29,81 +29,98 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"İstifadə: uflinux-rdsctl [SEÇİMLƏR] <COMMAND>\n"
+"\n"
+"Əmrlər:\n"
+"  status               Konfiqurasiya, dinləyici və siyahı xülasəsi\n"
+"  sessions             Hər canlı sessiya üçün bir sətir\n"
+"  disconnect <id>      Bir sessiyanı bitir\n"
+"  apply <file>         JSON konfiqurasiyasını broker-ə ötür\n"
+"  enable               Xidməti standart işləmə səviyyəsinə əlavə et\n"
+"  disable              Xidməti standart işləmə səviyyəsindən çıxar\n"
+"  start                Xidməti indi başlat\n"
+"  stop                 Xidməti indi dayandır\n"
+"\n"
+"Seçimlər:\n"
+"  --socket <path>      İdarəetmə soketi (standart $UFLINUX_RDS_CONTROL_SOCKET və ya\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Bu köməkləri göstər\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket yol tələb edir"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect sessiya identifikatoru tələb edir"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply konfiqurasiya faylı tələb edir"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "konfiqurasiya tətbiq olundu"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker heç bir vəziyyət qaytarmadı"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker heç bir sessiya qaytarmadı"
 
 msgid "Service"
-msgstr ""
+msgstr "Xidmət"
 
 msgid "enabled"
-msgstr ""
+msgstr "aktivdir"
 
 msgid "disabled"
-msgstr ""
+msgstr "passivdir"
 
 msgid "running"
-msgstr ""
+msgstr "işləyir"
 
 msgid "stopped"
-msgstr ""
+msgstr "dayandırıldı"
 
 msgid "listening"
-msgstr ""
+msgstr "dinləyir"
 
 msgid "closed"
-msgstr ""
+msgstr "bağlanıb"
 
 msgid "required"
-msgstr ""
+msgstr "zəruridir"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "söndürülüb, yalnız TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       passivdir"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kodeklər"
 
 msgid "on"
-msgstr ""
+msgstr "açıqdır"
 
 msgid "off"
-msgstr ""
+msgstr "bağlıdır"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sessiyalar"
 
 msgid "Fault"
-msgstr ""
+msgstr "Xəta"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker bağlantını bağladı"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Uzaq Masaüstü parametrlərini və sessiyalarını idarə edin"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Uzaq Masaüstünü idarə etmək üçün administrator kimliyi təsdiqi tələb olunur"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Uzaq Masaüstü TLS sertifikatını quraşdırın"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Uzaq Masaüstü sertifikatını dəyişmək üçün kimlik təsdiqi tələb olunur"

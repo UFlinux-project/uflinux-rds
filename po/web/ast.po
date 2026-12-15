@@ -12,148 +12,152 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Denegáu l'accesu pol sirvidor"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Zarrar la sesión"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Conexón zarrada."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Connection error"
 msgstr "Fally de conexón"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Nun se pudo cargar el cliente RDP."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Nun se pudo llegar al pasarela"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Nun se pudo entamar la sesión RDP."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Desconectar"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Pantalla completa"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Falló l'intercambiu inicial cola pasarela"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Credenciales non válides."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Falta la ventana del navegador"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Falta la llingüeta de la sesión"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Falta la pantalla de la sesión"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Falta'l documentu de la sesión"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Fally de rede. Comprueba la conexón y vuelvi intentalo."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Nun hai sesión activa. Abre esta páxina dende la pantalla d'accesu."
 
 msgid "Password"
-msgstr ""
+msgstr "Contraseña"
 
 msgid "Paste"
-msgstr ""
+msgstr "Pegar"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Falló la negociación del protocolu"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Reconnect"
 msgstr "Reconeutar"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Escritoriu remotu"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SESIÓN ZARRADA"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Unviar Ctrl+Alt+Supr"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Unviar el testu del portapapeles llocal al escritoriu"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "L'almacenamientu de sesión nun ta disponible."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Aniciar sesión"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Falló l'aniciu de sesión."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "L'aniciu de sesión nun ta disponible agora."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Aniciando sesión…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "L'aniciu de sesión guardáu nun ye lleíble. Anicia sesión de nuevu."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "El sirvidor refugó l'aniciu de sesión"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "La sesión remató antes de que empezara."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Esti navegador bloquia l'almacenamientu de sesión; nun puede siguir l'aniciu"
+" de sesión."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Cambiar a pantalla completa"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Sesión"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Escritoriu remotu"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Nome d'usuariu/a"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "El nome d'usuariu/a y la contraseña son obligatorios."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Nome d'usuariu/a o contraseña incorrectos"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"El to ficheru de sesión gastóse, asina que volver significa aniciar sesión "
+"de nuevu."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "portapapeles unviáu a la sesión"
 
 msgid "connected"
-msgstr ""
+msgstr "conectáu"
 
 msgid "connecting"
-msgstr ""
+msgstr "conectando"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Enviáu ctrl-alt-del"
 
 msgid "disconnected"
-msgstr ""
+msgstr "desconectáu"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "portapapeles remotu llestu — calca Ctrl+C pa caltenelo"

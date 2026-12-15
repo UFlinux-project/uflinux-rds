@@ -29,82 +29,98 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Použitie: uflinux-rdsctl [MOŽNOSTI] <COMMAND>\n"
+"\n"
+"Príkazy:\n"
+"  status               Zhrnutie konfigurácie, počúvateľa a zoznamu\n"
+"  sessions             Jeden riadok pre každú aktívnu reláciu\n"
+"  disconnect <id>      Ukončiť jednu reláciu\n"
+"  apply <file>         Odoslať konfiguráciu JSON do sprostredkovateľa\n"
+"  enable               Pridať službu do predvolenej úrovne spustenia\n"
+"  disable              Odstrániť službu z predvolenej úrovne spustenia\n"
+"  start                Spustiť službu teraz\n"
+"  stop                 Zastaviť službu teraz\n"
+"\n"
+"Možnosti:\n"
+"  --socket <path>      Ovládacia zásuvka (predvolené $UFLINUX_RDS_CONTROL_SOCKET alebo\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Zobraziť túto pomoc\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket vyžaduje cestu"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect vyžaduje identifikátor relácie"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply vyžaduje konfiguračný súbor"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "konfigurácia bola aplikovaná"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "sprostredkovateľ nevrátil žiadny stav"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "sprostredkovateľ nevrátil žiadne relácie"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Služba"
 
 msgid "enabled"
-msgstr ""
+msgstr "povolené"
 
 msgid "disabled"
-msgstr ""
+msgstr "zakázané"
 
 msgid "running"
-msgstr ""
+msgstr "beží"
 
 msgid "stopped"
-msgstr ""
+msgstr "zastavené"
 
 msgid "listening"
-msgstr ""
+msgstr "počúva"
 
 msgid "closed"
-msgstr ""
+msgstr "uzatvorené"
 
 msgid "required"
-msgstr ""
+msgstr "povinné"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "vypnuté, iba TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       zakázané"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kodeky"
 
 msgid "on"
-msgstr ""
+msgstr "zapnuté"
 
 msgid "off"
-msgstr ""
+msgstr "vypnuté"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Relácie"
 
 msgid "Fault"
-msgstr ""
+msgstr "Porucha"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker uzavrel pripojenie"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Spravovanie nastavení a relácií vzdialenej plochy"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "Na správu vzdialenej plochy je potrebné overenie správcu"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Inštalácia TLS certifikátu vzdialenej plochy"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Na zmenu certifikátu vzdialenej plochy je potrebné overenie"

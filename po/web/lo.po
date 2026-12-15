@@ -33,7 +33,7 @@ msgid "Could not start the RDP session."
 msgstr ""
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disconnect"
@@ -81,7 +81,7 @@ msgid "Reconnect"
 msgstr ""
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "ເດັສທັອບທາງໄກ"
 
 msgid "SESSION CLOSED"
 msgstr ""

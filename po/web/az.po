@@ -12,59 +12,59 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Server tərəfindən giriş qadağan edildi"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Sessiyi bağla"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Bağlantı bağlandı."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Bağlantı xətası"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP istemçisi yüklənə bilmədi."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Şlüzə çatmaq mümkün olmadı"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP sessiyası başladıla bilmədi."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disconnect"
 msgstr "Bağlantını kəs"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Tam ekran"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Şlüz əl-salamlaşması uğursuz oldu"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Etibarsız kimlik məlumatları."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Brauzer pəncərəsi tapılmadı"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Sessiya kanvası tapılmadı"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Sessiya displeyi tapılmadı"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Sessiya sənədi tapılmadı"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Şəbəkə xətası. Bağlantını yoxlayın və yenidən cəhd edin."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Aktiv giriş yoxdur. Bu səhifəni giriş ekranından açın."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -75,87 +75,90 @@ msgid "Paste"
 msgstr "Əlavə et"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Protokol danışıqlaşması uğursuz oldu"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Yenidən bağlan"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "Uzaq Masaüstü"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SESSİYA BAĞLANDI"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del göndər"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Yerli buferdəki mətni masaüstünə göndər"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Sessiya yaddaşı mövcud deyil."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Daxil olun"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Daxil olma uğursuz oldu."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Daxil olma hazırda mövcud deyil."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Daxil olunur…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Yaddaqlanmış daxil olma oxuna bilmir. Yenidən daxil olun."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Server girişə icazə vermədi"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Sessiya başlamazdan əvvəl bitdi."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Bu brauzer sessiya yaddaşını bloklayır; daxil olma davam etdirilə bilməz."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Tam ekranı aç/bağla"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Sessiya"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Uzaq Masaüstü"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "İstifadəçi adı"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "İstifadəçi adı və şifrə tələb olunur."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Yanlış istifadəçi adı və ya şifrə"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Tokeniniz istifadə olunduğundan, geri qayıtmaq yenidən daxil olmağı tələb "
+"edir."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "bufer sessiyaya göndərildi"
 
 msgid "connected"
-msgstr ""
+msgstr "bağlandı"
 
 msgid "connecting"
-msgstr ""
+msgstr "bağlanır"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Ctrl-Alt-Del göndərildi"
 
 msgid "disconnected"
-msgstr ""
+msgstr "bağlantı kəsildi"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "uzaq bufer hazırdır — saxlamaq üçün Ctrl+C düyməsinə basın"

@@ -12,58 +12,58 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "サーバーによりアクセスが拒否されました"
 
 msgid "Close the session"
 msgstr "セッションを閉じる"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "接続が閉じられました。"
 
 msgid "Connection error"
-msgstr ""
+msgstr "接続エラー"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDPクライアントを読み込めませんでした。"
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "ゲートウェイに到達できませんでした"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDPセッションを開始できませんでした。"
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del"
 
 msgid "Disconnect"
 msgstr "切断"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "全画面表示"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "ゲートウェイのハンドシェイクに失敗しました"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "認証情報が無効です。"
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "ブラウザウィンドウがありません"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "セッションキャンバスがありません"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "セッションディスプレイがありません"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "セッションドキュメントがありません"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "ネットワークエラーです。接続を確認して再試行してください。"
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "アクティブなサインインがありません。ログイン画面からこのページを開いてください。"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -74,87 +74,87 @@ msgid "Paste"
 msgstr "貼り付け"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "プロトコルネゴシエーションに失敗しました"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "再接続"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "リモートデスクトップ"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "セッションが閉じられました"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del を送信"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "ローカルクリップボードのテキストをデスクトップに送信"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "セッションストレージが利用できません。"
 
 msgid "Sign in"
 msgstr "サインイン"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "サインインに失敗しました。"
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "現在、サインインは利用できません。"
 
 msgid "Signing in…"
-msgstr ""
+msgstr "サインイン中…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "保存されたサインイン情報が読み取れません。再度サインインしてください。"
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "サーバーがログオンを拒否しました"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "セッションは開始前に終了しました。"
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "このブラウザはセッションの保存をブロックしているため、サインインを続行できません。"
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "全画面表示の切り替え"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — セッション"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux リモートデスクトップ"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "ユーザー名"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "ユーザー名とパスワードが必要です。"
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "ユーザー名またはパスワードが違います"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "トークンが使用済みになったため、戻った場合は再度サインインする必要があります。"
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "クリップボードをセッションに送信しました"
 
 msgid "connected"
-msgstr ""
+msgstr "接続済み"
 
 msgid "connecting"
-msgstr ""
+msgstr "接続中"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Ctrl+Alt+Del を送信しました"
 
 msgid "disconnected"
-msgstr ""
+msgstr "切断されました"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "リモートクリップボードの準備ができました — 保持するには Ctrl+C を押してください"

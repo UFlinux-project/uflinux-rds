@@ -12,59 +12,61 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Serverrek atzaria ukatu du"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Itxi saioa"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Konexioa itxi da."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Konexio-akatsa"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Ezin izan da RDP bezeroa kargatu."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Ezin izan da ataria iristea"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Ezin izan da RDP saioa abiarazi."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disconnect"
 msgstr "Deskonektatu"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Pantaila osoa"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Atariaren eskuordaina huts egin du"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Baliozko ez diren kredentzialak."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Nabigatzailearen leihoa falta da"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Saioaren kanboa falta da"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Saioaren erakuslea falta da"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Saioaren dokumentua falta da"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Sare-akatsa. Egiaztatu konexioa eta saiatu berriro."
 
 msgid "No active sign-in. Open this page from the login screen."
 msgstr ""
+"Ez dago saioan sartzeko aktiborik. Ireki orri hau saioan sartzeko "
+"pantailatik."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -75,87 +77,90 @@ msgid "Paste"
 msgstr "Itsatsi"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Protokoloen negoziazioa huts egin du"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Berriro konektatu"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "Urruneko mahaigaina"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SAIOA ITXI DA"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Bidali Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Bidali mahaigaineko testu lokalaren arbel-ehunean"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Saio-biltegiratzea ez dago erabilgarri."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Saioa hasi"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Saioa hasteko saioak huts egin du."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Saioa hastea ez dago erabilgarri orain."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Saioa hasten…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Gordetako saioa ezin da irakurri. Saioa berriro hasi."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Zerbitzariak saioa hastea errefusatu du"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Saioa hasi baino lehen amaitu da."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Nabigatzaile honek saio-biltegiratzea blokeatzen du; saioa ezin da jarraitu."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Pantaila osoa txandakatu"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Saioa"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Urruneko mahaigaina"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Erabiltzaile-izena"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Erabiltzaile-izena eta pasahitza behar dira."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Erabiltzaile-izena edo pasahitza okerra"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Zure tokena gastatu da, beraz, itzultzen bazara, berriro saioa hasi beharko "
+"duzu."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "arbel-ehuna saiora bidalita"
 
 msgid "connected"
-msgstr ""
+msgstr "konektatuta"
 
 msgid "connecting"
-msgstr ""
+msgstr "Konektatzen"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Ctrl-Alt-Del bidalita"
 
 msgid "disconnected"
-msgstr ""
+msgstr "Deskonektatuta"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "Urruneko arbel prest — sakatu Ctrl+C mantentzeko"

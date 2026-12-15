@@ -33,10 +33,10 @@ msgid "Could not start the RDP session."
 msgstr ""
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "ਕੁਨੈਕਸ਼ਨ ਬੰਦ ਕਰੋ"
 
 msgid "Fullscreen"
 msgstr ""
@@ -129,7 +129,7 @@ msgid "UFlinux Remote Desktop"
 msgstr ""
 
 msgid "Username"
-msgstr ""
+msgstr "ਵਰਤੋਂਕਾਰ ਨਾਂ"
 
 msgid "Username and password are required."
 msgstr ""

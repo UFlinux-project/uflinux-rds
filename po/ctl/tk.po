@@ -79,7 +79,7 @@ msgid "Web:       disabled"
 msgstr ""
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kodekler"
 
 msgid "on"
 msgstr ""
@@ -88,7 +88,7 @@ msgid "off"
 msgstr ""
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sessiýalar"
 
 msgid "Fault"
 msgstr ""

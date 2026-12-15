@@ -29,81 +29,97 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"استخدام: uflinux-rdsctl [خيارات] <COMMAND>\n"
+"\n"
+"الأوامر:\n"
+"  status               ملخّص الإعدادات والاستماع والقائمة\n"
+"  sessions             سطر واحد لكل جلسة نشطة\n"
+"  disconnect <id>      إنهاء جلسة واحدة\n"
+"  apply <file>         دفع إعداد JSON إلى الوسيط\n"
+"  enable               إضافة الخدمة إلى مستوى التشغيل الافتراضي\n"
+"  disable              إزالة الخدمة من مستوى التشغيل الافتراضي\n"
+"  start                بدء الخدمة الآن\n"
+"  stop                 إيقاف الخدمة الآن\n"
+"\n"
+"الخيارات:\n"
+"  --socket <path>      جسر التحكم (الافتراضي $UFLINUX_RDS_CONTROL_SOCKET أو\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           عرض هذه المساعدة\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "يتطلب --socket مسارًا"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "يتطلب أمر قطع الاتصال معرّف الجلسة"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "يتطلب apply ملف إعداد"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "تم تطبيق الإعداد"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "لم يُرجِع الوسيط أي حالة"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "لم يُرجِع الوسيط أي جلسات"
 
 msgid "Service"
-msgstr ""
+msgstr "الخدمة"
 
 msgid "enabled"
-msgstr ""
+msgstr "مُفعَّلة"
 
 msgid "disabled"
-msgstr ""
+msgstr "معطَّلة"
 
 msgid "running"
-msgstr ""
+msgstr "قيد التشغيل"
 
 msgid "stopped"
-msgstr ""
+msgstr "موقوفة"
 
 msgid "listening"
-msgstr ""
+msgstr "تستمع"
 
 msgid "closed"
-msgstr ""
+msgstr "مغلقة"
 
 msgid "required"
-msgstr ""
+msgstr "مطلوبة"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "غير مفعّل، TLS فقط"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "الويب:       معطَّل"
 
 msgid "Codecs"
-msgstr ""
+msgstr "المُرمِّزات"
 
 msgid "on"
-msgstr ""
+msgstr "مفعّل"
 
 msgid "off"
-msgstr ""
+msgstr "معطَّل"
 
 msgid "Sessions"
-msgstr ""
+msgstr "الجلسات"
 
 msgid "Fault"
-msgstr ""
+msgstr "عطل"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "أغلق الوسيط الاتصال"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "إدارة إعدادات وجلسات سطح المكتب عن بُعد"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "يتطلب المصادقة كمسؤول لإدارة سطح المكتب عن بُعد"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "تثبيت شهادة TLS لسطح المكتب عن بُعد"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "يتطلب المصادقة لتغيير شهادة سطح المكتب عن بُعد"

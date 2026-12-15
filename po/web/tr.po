@@ -12,59 +12,59 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Sunucu tarafından erişim engellendi"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Oturumu kapat"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Bağlantı kapatıldı."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Bağlantı hatası"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP istemcisi yüklenemedi."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Erişim noktasına ulaşılamadı"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP oturumu başlatılamadı."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disconnect"
 msgstr "Bağlantıyı Kes"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Tam ekran"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Erişim noktası el sıkışması başarısız oldu"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Geçersiz kimlik bilgileri."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Tarayıcı penceresi eksik"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Oturum tuvali eksik"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Oturum ekranı eksik"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Oturum belgesi eksik"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Ağ hatası. Bağlantıyı kontrol edin ve tekrar deneyin."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Aktif oturum açma yok. Bu sayfayı oturum açma ekranından açın."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -75,87 +75,90 @@ msgid "Paste"
 msgstr "Yapıştır"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Protokol müzakeresi başarısız oldu"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Yeniden bağlan"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "Uzak Masaüstü"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "OTURUM KAPATILDI"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del Gönder"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Yerel panodaki metni masaüstüne gönder"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Oturum depolama alanı kullanılamıyor."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Oturum aç"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Oturum açma başarısız oldu."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Oturum açma şu anda kullanılamıyor."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Oturum açılıyor…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Kayıtlı oturum bilgileri okunamıyor. Tekrar oturum açın."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Sunucu oturum açmayı reddetti"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Oturum başlamadan sona erdi."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Bu tarayıcı oturum depolama alanını engelliyor; oturum açma devam edemiyor."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Tam ekranı aç/kapat"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Oturum"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Uzak Masaüstü"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Kullanıcı Adı"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Kullanıcı adı ve parola gereklidir."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Yanlış kullanıcı adı veya parola"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Belirteciniz kullanıldığından, geri dönmek için tekrar oturum açmanız "
+"gerekir."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "pano oturuma gönderildi"
 
 msgid "connected"
-msgstr ""
+msgstr "Bağlı"
 
 msgid "connecting"
-msgstr ""
+msgstr "Bağlanıyor"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Ctrl+Alt+Del gönderildi"
 
 msgid "disconnected"
-msgstr ""
+msgstr "Bağlantı kesildi"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "Uzak panoya hazır — korumak için Ctrl+C'ye basın"

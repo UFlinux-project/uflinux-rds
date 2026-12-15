@@ -31,80 +31,80 @@ msgid ""
 msgstr ""
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket ต้องการพาธ"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect ต้องการ session id"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply ต้องการไฟล์กำหนดค่า"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "กำหนดค่าถูกนำไปใช้แล้ว"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker ส่งคืนสถานะไม่มี"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker ส่งคืนเซสชันไม่มี"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "บริการ"
 
 msgid "enabled"
-msgstr ""
+msgstr "เปิดใช้งาน"
 
 msgid "disabled"
-msgstr ""
+msgstr "ปิดใช้งาน"
 
 msgid "running"
-msgstr ""
+msgstr "กำลังทำงาน"
 
 msgid "stopped"
-msgstr ""
+msgstr "หยุดทำงาน"
 
 msgid "listening"
-msgstr ""
+msgstr "กำลังรอฟัง"
 
 msgid "closed"
-msgstr ""
+msgstr "ปิดแล้ว"
 
 msgid "required"
-msgstr ""
+msgstr "จำเป็น"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "ปิด เฉพาะ TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "เว็บ:       ปิดใช้งาน"
 
 msgid "Codecs"
-msgstr ""
+msgstr "โค้ด"
 
 msgid "on"
-msgstr ""
+msgstr "เปิด"
 
 msgid "off"
-msgstr ""
+msgstr "ปิด"
 
 msgid "Sessions"
-msgstr ""
+msgstr "เซสชัน"
 
 msgid "Fault"
-msgstr ""
+msgstr "ข้อผิดพลาด"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "บรอกเกอร์ปิดการเชื่อมต่อ"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "จัดการการตั้งค่าและเซสชัน Remote Desktop"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "จำเป็นต้องมีการยืนยันตัวตนของผู้ดูแลระบบในการจัดการ Remote Desktop"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "ติดตั้งใบรับรอง TLS ของ Remote Desktop"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "จำเป็นต้องมีการยืนยันตัวตนในการเปลี่ยนใบรับรอง Remote Desktop"

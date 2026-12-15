@@ -12,58 +12,58 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n % 10 != 1 || n % 100 == 11);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Aðgangur hafnaður af vefþjóni"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Lokaðu seinni"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Tenging lokuð."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Tengingarvilla"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Gat ekki hlaðið inn RDP-vafra."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Gat ekki náð í gátt"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Gat ekki rætt RDP-seinni."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Aftengjast"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Fullskjár"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Gáttarsamskipti mistókst"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Ógildir innskráningarupplýsingar."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Vantar vafraaugl"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Vantar seinni-ritflöt"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Vantar seinni-sýningu"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Vantar seinni-skjal"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Netvilla. Athugaðu tengingu og reyndu aftur."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Engin virk innskráning. Opnaðu þessa síðu frá innskráningarskjánum."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -74,87 +74,88 @@ msgid "Paste"
 msgstr "Líma"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Samskiptaviðræður mistókst"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Endurtengjast"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "Fjartengt skjáborð"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SEINNI LOKUÐ"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Senda Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Senda texta úr klippisviði á skjáborðið"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Geymsla seðs er ekki tiltæk."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Innskráning"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Innskráning mistókst."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Innskráning er ekki tiltæk í þessu skapi."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Innskrá í gangi…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Geymd innskráning er ólesanleg. Skráðu þig inn aftur."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Netfangið hafnaði innskráningu"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Seðinn lauk áður en hann hafnaði."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Vafillinn þinn hindrar geymslu seðs; innskráning getur ekki haldið áfram."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Skipta um heilskjá"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Seðill"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Fjartengt skjáborð"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Notandanafn"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Notandanafn og lykilorð eru nauðsynleg."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Rangt notandanafn eða lykilorð"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "Tóknið þitt var notað, svo að koma aftur þýðir að skrá sig inn aftur."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "klippisvið sent í seð"
 
 msgid "connected"
-msgstr ""
+msgstr "tengd"
 
 msgid "connecting"
-msgstr ""
+msgstr "tengir"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Ctrl-Alt-Del sent"
 
 msgid "disconnected"
-msgstr ""
+msgstr "aftengd"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "fjarritklippa klárbúin — ýttu á Ctrl+C til að halda henni"

@@ -29,82 +29,98 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"使用法: uflinux-rdsctl [オプション] <COMMAND>\n"
+"\n"
+"コマンド:\n"
+"  status               設定、リスナー、名簿の概要\n"
+"  sessions             実行中のセッションを1行ずつ表示\n"
+"  disconnect <id>      1つのセッションを終了する\n"
+"  apply <file>         JSON 設定をブローカーに適用する\n"
+"  enable               サービスをデフォルトのランレベルに追加する\n"
+"  disable              サービスをデフォルトのランレベルから削除する\n"
+"  start                サービスを今すぐ開始する\n"
+"  stop                 サービスを今すぐ停止する\n"
+"\n"
+"オプション:\n"
+"  --socket <path>      制御ソケット (デフォルトは $UFLINUX_RDS_CONTROL_SOCKET または\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           このヘルプを表示する\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket にはパスが必要です"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "切断するにはセッション ID が必要です"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply には設定ファイルが必要です"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "設定が適用されました"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "ブローカーから状態が返されませんでした"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "ブローカーからセッションが返されませんでした"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "サービス"
 
 msgid "enabled"
-msgstr ""
+msgstr "有効"
 
 msgid "disabled"
-msgstr ""
+msgstr "無効"
 
 msgid "running"
-msgstr ""
+msgstr "実行中"
 
 msgid "stopped"
-msgstr ""
+msgstr "停止中"
 
 msgid "listening"
-msgstr ""
+msgstr "リスニング中"
 
 msgid "closed"
-msgstr ""
+msgstr "閉じられました"
 
 msgid "required"
-msgstr ""
+msgstr "必須"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "オフ（TLS のみ）"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       無効"
 
 msgid "Codecs"
-msgstr ""
+msgstr "コーデック"
 
 msgid "on"
-msgstr ""
+msgstr "オン"
 
 msgid "off"
-msgstr ""
+msgstr "オフ"
 
 msgid "Sessions"
-msgstr ""
+msgstr "セッション"
 
 msgid "Fault"
-msgstr ""
+msgstr "障害"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "ブローカーが接続を閉じました"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "リモートデスクトップの設定とセッションを管理します"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "リモートデスクトップを管理するには管理者の認証が必要です"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "リモートデスクトップの TLS 証明書をインストールします"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "リモートデスクトップ証明書の変更には認証が必要です"

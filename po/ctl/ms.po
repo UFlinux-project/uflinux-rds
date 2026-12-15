@@ -29,81 +29,97 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Guna: uflinux-rdsctl [PILIHAN] <COMMAND>\n"
+"\n"
+"Perintah:\n"
+"  status               Ringkasan konfigurasi, pendengar dan senarai\n"
+"  sessions             Satu baris bagi setiap sesi langsung\n"
+"  disconnect <id>      Akhiri satu sesi\n"
+"  apply <file>         Dorong konfigurasi JSON ke broker\n"
+"  enable               Tambah perkhidmatan ke tahap lalai\n"
+"  disable              Buang perkhidmatan daripada tahap lalai\n"
+"  start                Mula perkhidmatan sekarang\n"
+"  stop                 Berhenti perkhidmatan sekarang\n"
+"\n"
+"Pilihan:\n"
+"  --socket <path>      Soket kawalan (lalai $UFLINUX_RDS_CONTROL_SOCKET atau\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Paparkan bantuan ini\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket memerlukan laluan"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect memerlukan id sesi"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply memerlukan fail konfigurasi"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "konfigurasi digunakan"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker tidak mengembalikan keadaan"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker tidak mengembalikan sesi"
 
 msgid "Service"
-msgstr ""
+msgstr "Perkhidmatan"
 
 msgid "enabled"
-msgstr ""
+msgstr "dibolehkan"
 
 msgid "disabled"
-msgstr ""
+msgstr "dilumpuhkan"
 
 msgid "running"
-msgstr ""
+msgstr "berjalan"
 
 msgid "stopped"
-msgstr ""
+msgstr "berhenti"
 
 msgid "listening"
-msgstr ""
+msgstr "mendengar"
 
 msgid "closed"
-msgstr ""
+msgstr "ditutup"
 
 msgid "required"
-msgstr ""
+msgstr "diperlukan"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "tutup, TLS sahaja"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       dilumpuhkan"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Penyahkod"
 
 msgid "on"
-msgstr ""
+msgstr "hidup"
 
 msgid "off"
-msgstr ""
+msgstr "tutup"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sesi"
 
 msgid "Fault"
-msgstr ""
+msgstr "Kerosakan"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker telah menutup sambungan"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Urus tetapan dan sesi Meja Jauh"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "Pengesahan pentadbir diperlukan untuk mengurus Meja Jauh"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Pasang sijil TLS Meja Jauh"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Pengesahan diperlukan untuk mengubah sijil Meja Jauh"

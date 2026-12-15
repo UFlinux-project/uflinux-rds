@@ -29,82 +29,101 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Vykarystannie: uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"Kamandy:\n"
+"  status               Zvodka kanfihuracyi, słuchača i spisu\n"
+"  sessions             Adzin radok na kožnuju aktyŭnuju siesiju\n"
+"  disconnect <id>      Zavieršyć adnu siesiju\n"
+"  apply <file>         Adpravić kanfihuracyju JSON u brokier\n"
+"  enable               Dadać servis u zychodny ŭzrovień zapusku\n"
+"  disable              Vydalić servis sa zychodnaha ŭzroŭniu zapusku\n"
+"  start                Zapuscić servis zaraz\n"
+"  stop                 Spynić servis zaraz\n"
+"\n"
+"Paramietry:\n"
+"  --socket <path>      Sokiet kiravannia (pa zmaŭčanni $UFLINUX_RDS_CONTROL_SOCKET abo\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Pakazać hetuju dapamohu\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket patrabuje šlach"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect patrabuje identyfikatar siesii"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply patrabuje fajł kanfihuracyi"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "kanfihuracyja prymieniena"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "brokier nie viarnuŭ stan"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "brokier nie viarnuŭ siesij"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Servis"
 
 msgid "enabled"
-msgstr ""
+msgstr "uklučany"
 
 msgid "disabled"
-msgstr ""
+msgstr "vyklučany"
 
 msgid "running"
-msgstr ""
+msgstr "zapuščany"
 
 msgid "stopped"
-msgstr ""
+msgstr "spynieny"
 
 msgid "listening"
-msgstr ""
+msgstr "słuchaje"
 
 msgid "closed"
-msgstr ""
+msgstr "zakryty"
 
 msgid "required"
-msgstr ""
+msgstr "abaviazkovy"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "vykł., tolki TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       vyklučany"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kadaki"
 
 msgid "on"
-msgstr ""
+msgstr "uklučany"
 
 msgid "off"
-msgstr ""
+msgstr "vyklučany"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Siesii"
 
 msgid "Fault"
-msgstr ""
+msgstr "Zboj"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "brokier zakryŭ złučennie"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Kiravannie naładami i siesijami addalenaha pracoŭnaha stała"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Kab kiravać addalenym pracoŭnym stałom, treba pacvierdzić asobu "
+"administratara"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Ustalavać TLS-siertyfikat addalenaha pracoŭnaha stała"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Kab zmianić siertyfikat addalenaha pracoŭnaha stała, treba pacvierdzić asobu"

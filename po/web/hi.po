@@ -12,58 +12,58 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "सर्वर द्वारा एक्सेस अस्वीकृत किया गया"
 
 msgid "Close the session"
-msgstr ""
+msgstr "सत्र बंद करें"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "कनेक्शन बंद कर दिया गया।"
 
 msgid "Connection error"
-msgstr ""
+msgstr "कनेक्शन त्रुटि"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP क्लाइंट लोड नहीं किया जा सका।"
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "गेटवे तक नहीं पहुंचा जा सका"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP सत्र शुरू नहीं किया जा सका।"
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "डिस्कनेक्ट करें"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "फुलस्क्रीन"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "गेटवे हैंडशेक विफल रहा"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "अमान्य क्रेडेंशियल।"
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "ब्राउज़र विंडो अनुपस्थित"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "सत्र कैनवास अनुपस्थित"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "सत्र डिस्प्ले अनुपस्थित"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "सत्र दस्तावेज़ अनुपस्थित"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "नेटवर्क त्रुटि। कनेक्शन की जांच करें और पुनः प्रयास करें।"
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "कोई सक्रिय साइन-इन नहीं है। लॉगिन स्क्रीन से यह पेज खोलें।"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -74,85 +74,87 @@ msgid "Paste"
 msgstr "चिपकाएं"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "प्रोटोकॉल वार्ता विफल रही"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "पुनः कनेक्ट करें"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "रिमोट डेस्कटॉप"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "सत्र बंद कर दिया गया"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del भेजें"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "लोकल क्लिपबोर्ड टेक्स्ट को डेस्कटॉप पर भेजें"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "सत्र भंडारण उपलब्ध नहीं है।"
 
 msgid "Sign in"
-msgstr ""
+msgstr "साइन इन करें"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "साइन इन विफल रहा।"
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "साइन इन अभी उपलब्ध नहीं है।"
 
 msgid "Signing in…"
-msgstr ""
+msgstr "साइन इन हो रहा है…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "सहेजा गया साइन इन पठनीय नहीं है। पुनः साइन इन करें।"
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "सर्वर ने लॉगिन अस्वीकार कर दिया"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "सत्र शुरू होने से पहले समाप्त हो गया।"
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"यह ब्राउज़र सत्र भंडारण को ब्लॉक करता है; साइन इन जारी नहीं रखा जा सकता।"
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "फुलस्क्रीन टॉगल करें"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — सत्र"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux रिमोट डेस्कटॉप"
 
 msgid "Username"
-msgstr ""
+msgstr "उपयोक्तानाम"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "उपयोक्तानाम और पासवर्ड आवश्यक हैं।"
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "गलत उपयोक्तानाम या पासवर्ड"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"आपका टोकन खर्च हो गया है, इसलिए वापस आने का मतलब पुनः साइन इन करना है।"
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "क्लिपबोर्ड सत्र को भेजा गया"
 
 msgid "connected"
-msgstr ""
+msgstr "कनेक्टेड"
 
 msgid "connecting"
-msgstr ""
+msgstr "जोड़ रहे हैं"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Ctrl+Alt+Del भेज दिया गया"
 
 msgid "disconnected"
-msgstr ""
+msgstr "डिस्कनेक्ट हो गया"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "रिमोट क्लिपबोर्ड तैयार है — इसे रखने के लिए Ctrl+C दबाएं"

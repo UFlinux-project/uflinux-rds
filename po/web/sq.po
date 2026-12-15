@@ -12,145 +12,145 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Hyrja u refuzua nga shërbyesi"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Mbyll seancën"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Lidhja u mbyll."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Gabim lidhjeje"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Nuk u ngarkua klienti RDP."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Nuk u arrit portali"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Nuk u fillua seanca RDP."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Shkëput"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Ekran i plotë"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Dështim në ndërrimin e portit"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Të dhëna të pavlefshme."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Mungon dritarja e shfletuesit"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Mungon kanvasi i seancës"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Mungon shfaqja e seancës"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Mungon dokumenti i seancës"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Gabim rrjeti. Kontrolloni lidhjen dhe provoni përsëri."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Nuk ka hyrje aktive. Hapni këtë faqe nga ekrani i hyrjes."
 
 msgid "Password"
-msgstr ""
+msgstr "Fjalëkalimi"
 
 msgid "Paste"
-msgstr ""
+msgstr "Ngjite"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Dështim në negociimin e protokollit"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Rilidhu"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Desktopi i largët"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SEANCA U MBYLL"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Dërgo Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Dërgo tekstin e clipboard-it lokal te desktopi"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Ruajtja e seancës nuk është e disponueshme."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Hyru"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Hyra dështoi."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Hyra nuk është e disponueshme tani."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Duke hyrë…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Hyra e ruajtur nuk lexohet. Hyri përsëri."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Shërbyesi refuzoi hyrjen"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Seanca përfundoi para se të fillonte."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "Ky shfletues bllokon ruajtjen e seancës; hyra nuk mund të vazhdojë."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Ndrysho në ekran të plotë"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Seanca"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Desktopi i largët"
 
 msgid "Username"
-msgstr ""
+msgstr "Emri përdorues"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Emri përdorues dhe fjalëkalimi janë të detyrueshëm."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Emër përdoruesi ose fjalëkalim i gabuar"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "Tokeni juaj u përdor, kështu që kthimi do të thotë hyrje përsëri."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "Klipbordi u dërgua në seancë"
 
 msgid "connected"
-msgstr ""
+msgstr "i lidhur"
 
 msgid "connecting"
-msgstr ""
+msgstr "po lidhet"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del u dërgua"
 
 msgid "disconnected"
-msgstr ""
+msgstr "i shkëputur"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "Klipbordi i largët është gati — shtypni Ctrl+C për ta ruajtur"

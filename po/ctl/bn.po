@@ -29,82 +29,98 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"ব্যবহার: uflinux-rdsctl [বিকল্পসমূহ] <COMMAND>\n"
+"\n"
+"কমান্ডসমূহ:\n"
+"  status               কনফিগারেশন, লিসেনার এবং রোস্টার সারাংশ\n"
+"  sessions             প্রতিটি লাইভ সেশনের জন্য একটি লাইন\n"
+"  disconnect <id>      একটি সেশন সমাপ্ত করুন\n"
+"  apply <file>         ব্রোকারে একটি JSON কনফিগারেশন পাঠান\n"
+"  enable               ডিফল্ট রানলেভেলে সেবা যোগ করুন\n"
+"  disable              ডিফল্ট রানলেভেল থেকে সেবা সরান\n"
+"  start                এখনই সেবা শুরু করুন\n"
+"  stop                 এখনই সেবা থামান\n"
+"\n"
+"বিকল্পসমূহ:\n"
+"  --socket <path>      কন্ট্রোল সকেট (ডিফল্ট $UFLINUX_RDS_CONTROL_SOCKET অথবা\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           এই সহায়তা দেখান\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket-এর জন্য একটি পথ প্রয়োজন"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect-এর জন্য একটি সেশন আইডি প্রয়োজন"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply-এর জন্য একটি কনফিগারেশন ফাইল প্রয়োজন"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "কনফিগারেশন প্রয়োগ করা হয়েছে"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "ব্রোকার কোনো অবস্থা ফেরত দেয়নি"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "ব্রোকার কোনো সেশন ফেরত দেয়নি"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "সেবা"
 
 msgid "enabled"
-msgstr ""
+msgstr "সক্রিয়"
 
 msgid "disabled"
-msgstr ""
+msgstr "নিষ্ক্রিয়"
 
 msgid "running"
-msgstr ""
+msgstr "চলমান"
 
 msgid "stopped"
-msgstr ""
+msgstr "থামানো হয়েছে"
 
 msgid "listening"
-msgstr ""
+msgstr "শুনছে"
 
 msgid "closed"
-msgstr ""
+msgstr "বন্ধ"
 
 msgid "required"
-msgstr ""
+msgstr "প্রয়োজনীয়"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "বন্ধ, শুধুমাত্র TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "ওয়েব:       নিষ্ক্রিয়"
 
 msgid "Codecs"
-msgstr ""
+msgstr "কোডেক"
 
 msgid "on"
-msgstr ""
+msgstr "চালু"
 
 msgid "off"
-msgstr ""
+msgstr "বন্ধ"
 
 msgid "Sessions"
-msgstr ""
+msgstr "সেশনসমূহ"
 
 msgid "Fault"
-msgstr ""
+msgstr "দোষ"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "ব্রোকার সংযোগটি বন্ধ করেছে"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "রিমোট ডেস্কটপ সেটিংস এবং সেশন পরিচালনা করুন"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "রিমোট ডেস্কটপ পরিচালনা করতে অ্যাডমিনিস্ট্রেটর প্রমাণীকরণ প্রয়োজন"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "রিমোট ডেস্কটপ TLS সার্টিফিকেট ইনস্টল করুন"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "রিমোট ডেস্কটপ সার্টিফিকেট পরিবর্তন করতে প্রমাণীকরণ প্রয়োজন"

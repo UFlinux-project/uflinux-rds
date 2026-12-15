@@ -29,81 +29,97 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Kasutus: uflinux-rdsctl [VALIKUD] <COMMAND>\n"
+"\n"
+"Käsud:\n"
+"  status               Seadistuste, kuulaja ja nimekirja kokkuvõte\n"
+"  sessions             Üks rida igale aktiivsele sessioonile\n"
+"  disconnect <id>      Lõpetab ühe sessiooni\n"
+"  apply <file>         Edastab JSON seadistuse brouserile\n"
+"  enable               Lisab teenuse vaikimisi käivitustasemele\n"
+"  disable              Eemaldab teenuse vaikimisi käivitustasemelt\n"
+"  start                Käivitab teenuse kohe\n"
+"  stop                 Peatab teenuse kohe\n"
+"\n"
+"Valikud:\n"
+"  --socket <path>      Juhtimissokkel (vaikimisi $UFLINUX_RDS_CONTROL_SOCKET või\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Näitab seda abi\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket vajab teekonda"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect vajab sessiooni id-d"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply vajab seadistust faili"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "seadistus rakendatud"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "brouser tagastas olekuta"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "brouser tagastas sessioonideta"
 
 msgid "Service"
-msgstr ""
+msgstr "Teenus"
 
 msgid "enabled"
-msgstr ""
+msgstr "lubatud"
 
 msgid "disabled"
-msgstr ""
+msgstr "keelatud"
 
 msgid "running"
-msgstr ""
+msgstr "käib"
 
 msgid "stopped"
-msgstr ""
+msgstr "peatatud"
 
 msgid "listening"
-msgstr ""
+msgstr "kuulab"
 
 msgid "closed"
-msgstr ""
+msgstr "suletud"
 
 msgid "required"
-msgstr ""
+msgstr "nõutav"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "väljas, ainult TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Veeb:       keelatud"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kodekid"
 
 msgid "on"
-msgstr ""
+msgstr "sees"
 
 msgid "off"
-msgstr ""
+msgstr "väljas"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sessioonid"
 
 msgid "Fault"
-msgstr ""
+msgstr "Rike"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker sulges ühenduse"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Haldage kauglaua seadeid ja sessioone"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "Kauglaua haldamiseks on vajalik administraatori autentimine"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Paigaldage kauglaua TLS-sertifikaat"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Kauglaua sertifikaadi muutmiseks on vajalik autentimine"

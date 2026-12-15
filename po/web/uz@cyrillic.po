@@ -12,7 +12,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Сервер tomonidan kirish taqiqlandi"
 
 msgid "Close the session"
 msgstr ""
@@ -33,10 +33,10 @@ msgid "Could not start the RDP session."
 msgstr ""
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Алоқани узиш"
 
 msgid "Fullscreen"
 msgstr ""
@@ -80,7 +80,7 @@ msgid "Reconnect"
 msgstr ""
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Узоқдан иш юритадиган иш юритувчи"
 
 msgid "SESSION CLOSED"
 msgstr ""
@@ -128,7 +128,7 @@ msgid "UFlinux Remote Desktop"
 msgstr ""
 
 msgid "Username"
-msgstr ""
+msgstr "Фойдаланувчи номи"
 
 msgid "Username and password are required."
 msgstr ""

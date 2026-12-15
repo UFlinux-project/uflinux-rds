@@ -29,82 +29,102 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Χρήση: uflinux-rdsctl [ΕΠΙΛΟΓΕΣ] <COMMAND>\n"
+"\n"
+"Εντολές:\n"
+"  status               Σύνοψη ρυθμίσεων, ακροατή και καταλόγου\n"
+"  sessions             Μία γραμμή ανά ενεργή συνεδρία\n"
+"  disconnect <id>      Τερματισμός μιας συνεδρίας\n"
+"  apply <file>         Αποστολή μιας ρύθμισης JSON στον μεσάζοντα\n"
+"  enable               Προσθήκη της Υπηρεσίας στο προεπιλεγμένο επίπεδο εκτέλεσης\n"
+"  disable              Αφαίρεση της Υπηρεσίας από το προεπιλεγμένο επίπεδο εκτέλεσης\n"
+"  start                Εκκίνηση της Υπηρεσίας τώρα\n"
+"  stop                 Διακοπή της Υπηρεσίας τώρα\n"
+"\n"
+"Επιλογές:\n"
+"  --socket <path>      Μοχλός ελέγχου (προεπιλογή $UFLINUX_RDS_CONTROL_SOCKET ή\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Εμφάνιση αυτής της βοήθειας\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "Το --socket απαιτεί διαδρομή"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "Η εντολή disconnect απαιτεί αναγνωριστικό συνεδρίας"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "Η εντολή apply απαιτεί αρχείο ρυθμίσεων"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "Εφαρμόστηκαν οι ρυθμίσεις"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "Ο μεσάζοντας δεν επέστρεψε κατάσταση"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "Ο μεσάζοντας δεν επέστρεψε συνεδρίες"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Υπηρεσία"
 
 msgid "enabled"
-msgstr ""
+msgstr "ενεργοποιημένη"
 
 msgid "disabled"
-msgstr ""
+msgstr "απενεργοποιημένη"
 
 msgid "running"
-msgstr ""
+msgstr "σε εκτέλεση"
 
 msgid "stopped"
-msgstr ""
+msgstr "σταματημένη"
 
 msgid "listening"
-msgstr ""
+msgstr "σε ακρόαση"
 
 msgid "closed"
-msgstr ""
+msgstr "κλειστή"
 
 msgid "required"
-msgstr ""
+msgstr "απαιτούμενη"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "απενεργοποιημένη, μόνο TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       απενεργοποιημένη"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Κωδικοποιητές"
 
 msgid "on"
-msgstr ""
+msgstr "ενεργό"
 
 msgid "off"
-msgstr ""
+msgstr "ανενεργό"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Συνεδρίες"
 
 msgid "Fault"
-msgstr ""
+msgstr "Ασφάλεια"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "Ο μεσάζων έκλεισε τη σύνδεση"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Διαχείριση ρυθμίσεων και συνεδριών Απομακρυσμένου Επιτραπέζιου"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Απαιτείται πιστοποίηση διαχειριστή για τη διαχείριση του Απομακρυσμένου "
+"Επιτραπέζιου"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Εγκατάσταση του πιστοποιητικού TLS του Απομακρυσμένου Επιτραπέζιου"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Απαιτείται πιστοποίηση για την αλλαγή του πιστοποιητικού του Απομακρυσμένου "
+"Επιτραπέζιου"

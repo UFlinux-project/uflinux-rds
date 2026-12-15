@@ -29,81 +29,97 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Notg: uflinux-rdsctl [VALKOR] <COMMAND>\n"
+"\n"
+"Skipanir:\n"
+"  status               Samanseting, lyttari og listi yvir luttakara\n"
+"  sessions             Ein lína fyri hvønn livandi sess\n"
+"  disconnect <id>      Avloysa ein sess\n"
+"  apply <file>         Senda JSON samanseting til miðlaran\n"
+"  enable               Leggja tænastuna til sjálvgildaðan keyrslustig\n"
+"  disable              Fjarlægja tænastuna frá sjálvgildaða keyrslustigi\n"
+"  start                Rætta tænastuna nú\n"
+"  stop                 Støðga tænastuna nú\n"
+"\n"
+"Val:\n"
+"  --socket <path>      Stýringssokk (sjálvgildið $UFLINUX_RDS_CONTROL_SOCKET ella\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Vís hesa hjálp\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket krevur eina slóð"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect krevur eina sess-ID"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply krevur eina samansetingarfílu"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "samanseting givin"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "miðlarin gav einki stand"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "miðlarin gav ongar sessir"
 
 msgid "Service"
-msgstr ""
+msgstr "Tænasta"
 
 msgid "enabled"
-msgstr ""
+msgstr "virkin"
 
 msgid "disabled"
-msgstr ""
+msgstr "óvirkin"
 
 msgid "running"
-msgstr ""
+msgstr "keyrir"
 
 msgid "stopped"
-msgstr ""
+msgstr "støðgað"
 
 msgid "listening"
-msgstr ""
+msgstr "lyttar"
 
 msgid "closed"
-msgstr ""
+msgstr "tøkt"
 
 msgid "required"
-msgstr ""
+msgstr "kravd"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "av, bert TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Net:       óvirkin"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kodekarar"
 
 msgid "on"
-msgstr ""
+msgstr "á"
 
 msgid "off"
-msgstr ""
+msgstr "av"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sessiónir"
 
 msgid "Fault"
-msgstr ""
+msgstr "Vanlukka"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "millumannið luttók sambandið"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Stjórna stillingum og sessiónum fyri fjartskrivstovu"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "Stjóriin skal staðfesta atgongd fyri at stjórna fjartskrivstovu"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Setja TLS-vitjan fyri fjartskrivstovu"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Atgongdarskrá er neyðug fyri at broyta vitjan fyri fjartskrivstovu"

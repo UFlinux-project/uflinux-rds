@@ -12,145 +12,146 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "سرور کی جانب سے رسائی ممنوع کر دی گئی ہے"
 
 msgid "Close the session"
-msgstr ""
+msgstr "سیشن بند کریں"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "کنکشن بند ہو گیا۔"
 
 msgid "Connection error"
-msgstr ""
+msgstr "کنکشن کی خرابی"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP کلائنٹ لوڈ نہیں ہو سکا۔"
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "گیٹ وے تک رسائی حاصل نہیں ہو سکی"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP سیشن شروع نہیں کیا جا سکا۔"
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "ڈس کنیکٹ"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "فل اسکرین"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "گیٹ وے ہینڈ شیک ناکام ہو گیا"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "غیر معتبر کریڈنشلز۔"
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "براؤزر ونڈو غائب ہے"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "سیشن کینوس غائب ہے"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "سیشن ڈسپلے غائب ہے"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "سیشن دستاویز غائب ہے"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "نیٹ ورک خرابی۔ کنکشن چیک کریں اور دوبارہ کوشش کریں۔"
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "کوئی فعال سائن اِن نہیں ہے۔ اس صفحے کو لاگ اِن اسکرین سے کھولیں۔"
 
 msgid "Password"
-msgstr ""
+msgstr "پاس ورڈ"
 
 msgid "Paste"
-msgstr ""
+msgstr "پیسٹ کریں"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "پروٹوکول مذاکرات ناکام ہو گئے"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "دوبارہ جڑیں"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "ریموٹ ڈیسک ٹاپ"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "سیشن بند ہو گیا"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del بھیجیں"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "مقامی کلپ بورڈ کا متن ڈیسک ٹاپ پر بھیجیں"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "سیشن اسٹوریج دستیاب نہیں ہے۔"
 
 msgid "Sign in"
-msgstr ""
+msgstr "سائن اِن کریں"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "سائن اِن ناکام ہو گیا۔"
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "اس وقت سائن اِن دستیاب نہیں ہے۔"
 
 msgid "Signing in…"
-msgstr ""
+msgstr "سائن اِن ہو رہا ہے…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "محفوظ شدہ سائن اِن پڑھا نہیں جا سکتا۔ دوبارہ سائن اِن کریں۔"
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "سرور نے لاگ آن مسترد کر دیا۔"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "سیشن شروع ہونے سے پہلے ہی ختم ہو گیا۔"
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "یہ براؤزر سیشن اسٹوریج کو روکتا ہے؛ سائن اِن جاری نہیں رکھا جا سکتا۔"
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "فل اسکرین آن/آف کریں"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux آر ڈی ایس — سیشن"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux ریموٹ ڈیسک ٹاپ"
 
 msgid "Username"
-msgstr ""
+msgstr "صارف نام"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "یوزر نیم اور پاس ورڈ درکار ہیں۔"
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "غلط یوزر نیم یا پاس ورڈ"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"آپ کا ٹوکن ختم ہو گیا، اس لیے واپس آنے کا مطلب دوبارہ سائن اِن کرنا ہے۔"
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "کلپ بورڈ سیشن کو بھیج دیا گیا"
 
 msgid "connected"
-msgstr ""
+msgstr "منسلک"
 
 msgid "connecting"
-msgstr ""
+msgstr "منسلک ہو رہا ہے"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del بھیج دیا گیا"
 
 msgid "disconnected"
-msgstr ""
+msgstr "منقطع"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "ریموٹ کلپ بورڈ تیار — اسے برقرار رکھنے کے لیے Ctrl+C دبائیں"

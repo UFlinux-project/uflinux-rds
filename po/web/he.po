@@ -12,148 +12,148 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n == 2 ? 1 : 2);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "הגישה נדחתה על ידי השרת"
 
 msgid "Close the session"
-msgstr ""
+msgstr "סגירת ההתחברות"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "החיבור נסגר."
 
 msgid "Connection error"
-msgstr ""
+msgstr "שגיאת חיבור"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "לא ניתן לטעון את לקוח RDP."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "לא ניתן להגיע לשער"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "לא ניתן להפעיל את התחברות RDP."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "התנתקות"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "מסך מלא"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "המסירה הראשונית עם השער נכשלה"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "פרטי הזיהוי אינם תקינים."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "חלון הדפדפן חסר"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "שטח העבודה של ההתחברות חסר"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "תצוגת ההתחברות חסרה"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "מסמך ההתחברות חסר"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "שגיאת רשת. בדוק את החיבור ונסה שוב."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "אין התחברות פעילה. פתח את הדף הזה ממסך ההתחברות."
 
 msgid "Password"
-msgstr ""
+msgstr "ססמה"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Paste"
 msgstr "הדבקה"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "המיקוח הפרוטוקול נכשל"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "חיבור מחדש"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "שולחן עבודה מרוחק"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "האסייה נסגרה"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "שליחת Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "שליחת טקסט מהלוח הגזירים המקומי לשולחן העבודה"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "אחסון האסיה אינו זמין."
 
 msgid "Sign in"
-msgstr ""
+msgstr "כניסה"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "הכניסה נכשלה."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "הכניסה אינה זמינה כעת."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "מתחבר…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "הכניסה השמורה אינה קריאה. יש להתחבר שוב."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "השרת דחה את ההתחברות"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "האסיה הסתיימה לפני שהתחילה."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "דפדפן זה חוסם את אחסון האסיה; לא ניתן להמשיך בכניסה."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "החלפה למסך מלא"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — התחברות"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux שולחן עבודה מרוחק"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "שם משתמש"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "שם המשתמש והססמה נדרשים."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "שם משתמש או ססמה שגויים"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "האסימון שלך נצרך, ולכן חזרה תדרוש כניסה מחדש."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "הלוח הגזירים נשלח לאסיה"
 
 msgid "connected"
-msgstr ""
+msgstr "מחובר"
 
 msgid "connecting"
-msgstr ""
+msgstr "מחבר"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "נשלח Ctrl+Alt+Del"
 
 msgid "disconnected"
-msgstr ""
+msgstr "מתנתק"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "לוח הגזירים המרוחק מוכן — לחץ על Ctrl+C כדי לשמור אותו"

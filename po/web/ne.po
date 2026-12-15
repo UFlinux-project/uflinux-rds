@@ -12,59 +12,59 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "सेर्वरद्वारा पहुँच अस्वीकृत गरियो"
 
 msgid "Close the session"
-msgstr ""
+msgstr "सत्र बन्द गर्नुहोस्"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "जडान बन्द गरियो।"
 
 msgid "Connection error"
-msgstr ""
+msgstr "जडान त्रुटि"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP क्लिन्ट लोड गर्न सकिएन।"
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "गेटवेसम्म पुग्न सकिएन"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP सत्र सुरु गर्न सकिएन।"
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "विच्छेदन गर्नुहोस्"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Fullscreen"
 msgstr "पूरा पर्दा"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "गेटवे ह्यान्डसेक असफल भयो"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "अमान्य प्रमाणीकरण।"
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "ब्राउजर विन्डो छैन"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "सत्र क्यानभास छैन"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "सत्र प्रदर्शन छैन"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "सत्र दस्तावेज छैन"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "नेटवर्क त्रुटि। जडान जाँच गर्नुहोस् र पुनः प्रयास गर्नुहोस्।"
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "कुनै सक्रिय साइन-इन छैन। लगइन स्क्रिनबाट यो पृष्ठ खोल्नुहोस्।"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -75,86 +75,86 @@ msgid "Paste"
 msgstr "टाँस्नुहोस्"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "प्रोटोकल वार्ता असफल भयो"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "पुनःजडान"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "टाढाको डेस्कटप"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "सत्र बन्द गरियो"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del पठाउनुहोस्"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "स्थानीय क्लिपबोर्ड पाठ डेस्कटपमा पठाउनुहोस्"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "सत्र भण्डारण उपलब्ध छैन।"
 
 msgid "Sign in"
-msgstr ""
+msgstr "साइन इन गर्नुहोस्"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "साइन इन असफल भयो।"
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "हाल साइन इन उपलब्ध छैन।"
 
 msgid "Signing in…"
-msgstr ""
+msgstr "साइन इन हुँदैछ…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "भण्डारण गरिएको साइन इन पढ्न सकिँदैन। पुनः साइन इन गर्नुहोस्।"
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "सर्वरले लगइन अस्वीकार गर्‍यो"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "सत्र सुरु हुनुअघि नै समाप्त भयो।"
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "यो ब्राउजरले सत्र भण्डारणलाई रोक्छ; साइन इन जारी राख्न सकिँदैन।"
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "पूरा पर्दा टगल गर्नुहोस्"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — सत्र"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux टाढाको डेस्कटप"
 
 msgid "Username"
-msgstr ""
+msgstr "प्रयोगकर्ता नाम"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "प्रयोगकर्ता नाम र पासवर्ड आवश्यक छ।"
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "गलत प्रयोगकर्ता नाम वा पासवर्ड"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "तपाईंको टोकन खर्च भयो, त्यसैले फर्कनु भनेको पुनः साइन इन गर्नु हो।"
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "क्लिपबोर्ड सत्रमा पठाइयो"
 
 msgid "connected"
-msgstr ""
+msgstr "जुडिएको"
 
 msgid "connecting"
-msgstr ""
+msgstr "जुडिँदैछ"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Ctrl+Alt+Del पठाइयो"
 
 msgid "disconnected"
-msgstr ""
+msgstr "विच्छेदन गरियो"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "टाढाको क्लिपबोर्ड तयार छ — राख्न Ctrl+C थिच्नुहोस्"

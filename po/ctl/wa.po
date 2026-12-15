@@ -31,79 +31,83 @@ msgid ""
 msgstr ""
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket a besoin d'un chemin"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect a besoin d'un id de session"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply a besoin d'un fichier de configuration"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "configuration appliquée"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "le broker n'a retourné aucun état"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "le broker n'a retourné aucune session"
 
 msgid "Service"
 msgstr ""
 
 msgid "enabled"
-msgstr ""
+msgstr "activé"
 
 msgid "disabled"
-msgstr ""
+msgstr "désactivé"
 
 msgid "running"
-msgstr ""
+msgstr "en cours d'exécution"
 
 msgid "stopped"
-msgstr ""
+msgstr "arrêté"
 
 msgid "listening"
-msgstr ""
+msgstr "à l'écoute"
 
 msgid "closed"
-msgstr ""
+msgstr "fermé"
 
 msgid "required"
-msgstr ""
+msgstr "obligatoire"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "désactivé, TLS uniquement"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       désactivé"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Codecs"
 
 msgid "on"
-msgstr ""
+msgstr "activé"
 
 msgid "off"
-msgstr ""
+msgstr "désactivé"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sesséns"
 
 msgid "Fault"
-msgstr ""
+msgstr "Erreur"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "le broker a fermé la connexion"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Gérer les paramètres et les sessions de Bureau à distance"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"L'authentification d'administrateur est obligatoire pour gérer le Bureau à "
+"distance"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Installer le certificat TLS du Bureau à distance"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"L'authentification est obligatoire pour modifier le certificat du Bureau à "
+"distance"

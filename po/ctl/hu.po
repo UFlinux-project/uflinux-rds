@@ -29,82 +29,98 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Használat: uflinux-rdsctl [OPCIÓK] <COMMAND>\n"
+"\n"
+"Parancsok:\n"
+"  status               Konfiguráció, figyelő és névjegylista összefoglaló\n"
+"  sessions             Egy sor minden aktív munkamenetre\n"
+"  disconnect <id>      Egy munkamenet lezárása\n"
+"  apply <file>         Egy JSON konfiguráció továbbítása a közvetítőhöz\n"
+"  enable               A szolgáltatás hozzáadása az alapértelmezett futási szinthez\n"
+"  disable              A szolgáltatás eltávolítása az alapértelmezett futási szinthez\n"
+"  start                A szolgáltatás azonnali elindítása\n"
+"  stop                 A szolgáltatás azonnali leállítása\n"
+"\n"
+"Opciók:\n"
+"  --socket <path>      Vezérlő foglalat (alapértelmezés: $UFLINUX_RDS_CONTROL_SOCKET vagy\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Ezen súgó megjelenítése\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket egy útvonalat igényel"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "A disconnect parancshoz munkamenet-azonosító szükséges"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "Az apply parancshoz konfigurációs fájl szükséges"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "A konfiguráció alkalmazva lett"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "A közvetítő nem adott vissza állapotot"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "A közvetítő nem adott vissza munkameneteket"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Szolgáltatás"
 
 msgid "enabled"
-msgstr ""
+msgstr "engedélyezve"
 
 msgid "disabled"
-msgstr ""
+msgstr "letiltva"
 
 msgid "running"
-msgstr ""
+msgstr "fut"
 
 msgid "stopped"
-msgstr ""
+msgstr "leállítva"
 
 msgid "listening"
-msgstr ""
+msgstr "figyel"
 
 msgid "closed"
-msgstr ""
+msgstr "lezárva"
 
 msgid "required"
-msgstr ""
+msgstr "kötelező"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "ki, csak TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       letiltva"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kódolók"
 
 msgid "on"
-msgstr ""
+msgstr "be"
 
 msgid "off"
-msgstr ""
+msgstr "ki"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Munkamenetek"
 
 msgid "Fault"
-msgstr ""
+msgstr "Hiba"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "A közvetítő bezárta a kapcsolatot"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Távoli asztal beállításainak és munkameneteinek kezelése"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "A távoli asztal kezeléséhez rendszergazda-hitelesítés szükséges"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "A távoli asztal TLS-tanúsítványának telepítése"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "A távoli asztal tanúsítványának módosításához hitelesítés szükséges"

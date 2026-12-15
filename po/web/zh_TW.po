@@ -12,149 +12,145 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "伺服器拒絕存取"
 
 msgid "Close the session"
 msgstr "關閉工作階段"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "連線已關閉。"
 
 msgid "Connection error"
-msgstr ""
+msgstr "連線錯誤"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "無法載入 RDP 用戶端。"
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "無法連線到閘道器"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "無法啟動 RDP 工作階段。"
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del"
 
 msgid "Disconnect"
 msgstr "中斷連線"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "全螢幕"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "閘道器握手失敗"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "驗證資料無效。"
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "缺少瀏覽器視窗"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "缺少工作階段的畫布"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "缺少工作階段的顯示區域"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "缺少工作階段的文件"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "網路錯誤。請檢查連線並重試。"
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "目前尚未登入。請從登入畫面開啟此頁面。"
 
-# Matched against installed GNOME translation catalogs.
 msgid "Password"
 msgstr "密碼"
 
-# Matched against installed GNOME translation catalogs.
 msgid "Paste"
 msgstr "貼上"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "通訊協定交涉失敗"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "重新連線"
 
-# Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "遠端桌面"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "工作階段已關閉"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "傳送 Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "將本機剪貼簿中的文字傳送到遠端桌面"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "無法使用工作階段儲存空間。"
 
 msgid "Sign in"
 msgstr "登入"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "登入失敗。"
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "目前無法登入。"
 
 msgid "Signing in…"
-msgstr ""
+msgstr "登入中…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "無法讀取儲存的登入資訊。請重新登入。"
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "伺服器拒絕登入"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "工作階段尚未啟動就已結束。"
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "此瀏覽器封鎖了工作階段儲存空間，無法繼續登入。"
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "切換全螢幕"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — 工作階段"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux 遠端桌面"
 
-# Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "使用者名稱"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "請輸入使用者名稱和密碼。"
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "使用者名稱或密碼錯誤"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "您的權杖已使用，再次造訪此頁面時須重新登入。"
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "已將剪貼簿內容傳送到工作階段"
 
 msgid "connected"
-msgstr ""
+msgstr "已連線"
 
 msgid "connecting"
-msgstr ""
+msgstr "正在連線"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "已傳送 Ctrl+Alt+Del"
 
 msgid "disconnected"
-msgstr ""
+msgstr "已中斷連線"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "遠端剪貼簿已就緒，按 Ctrl+C 複製內容"

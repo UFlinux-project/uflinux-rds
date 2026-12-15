@@ -12,59 +12,59 @@ msgstr ""
 "Plural-Forms: nplurals=6; plural=(n == 0 ? 0 : n == 1 ? 1 : n == 2 ? 2 : n % 100 >= 3 && n % 100 <= 10 ? 3 : n % 100 >= 11 && n % 100 <= 99 ? 4 : 5);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "تم رفض الوصول من قبل الخادم"
 
 msgid "Close the session"
 msgstr "أغلق الجلسة"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "تم إغلاق الاتصال."
 
 msgid "Connection error"
-msgstr ""
+msgstr "خطأ في الاتصال"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "تعذر تحميل عميل RDP."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "تعذر الوصول إلى البوابة"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "تعذر بدء جلسة RDP."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disconnect"
 msgstr "اقطع الاتصال"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "ملء الشاشة"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "فشل مصافحة البوابة"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "بيانات اعتماد غير صالحة."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "نافذة المتصفح مفقودة"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "لوحة الجلسة مفقودة"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "شاشة الجلسة مفقودة"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "مستند الجلسة مفقود"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "خطأ في الشبكة. تحقق من الاتصال وحاول مرة أخرى."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "لا يوجد تسجيل دخول نشط. افتح هذه الصفحة من شاشة تسجيل الدخول."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -75,87 +75,87 @@ msgid "Paste"
 msgstr "ألصق"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "فشل التفاوض على البروتوكول"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "إعادة الاتصال"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "سطح المكتب عن بعد"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "تم إغلاق الجلسة"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "إرسال Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "إرسال نص الحافظة المحلية إلى سطح المكتب"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "تخزين الجلسة غير متاح."
 
 msgid "Sign in"
 msgstr "تسجيل الدخول"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "فشل تسجيل الدخول."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "تسجيل الدخول غير متاح حاليًا."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "جارٍ تسجيل الدخول…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "تعذّرت قراءة بيانات تسجيل الدخول المحفوظة. سجّل الدخول مرة أخرى."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "رفض الخادم تسجيل الدخول"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "انتهت الجلسة قبل أن تبدأ."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "يمنع هذا المتصفح تخزين الجلسة؛ لا يمكن المتابعة بتسجيل الدخول."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "تبديل ملء الشاشة"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — الجلسة"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux سطح المكتب عن بعد"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "اسم المستخدم"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "اسم المستخدم وكلمة السر مطلوبان."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "اسم مستخدم أو كلمة سر خاطئة"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "تم استهلاك رمزك، لذا فإن العودة تعني تسجيل الدخول مرة أخرى."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "تم إرسال الحافظة إلى الجلسة"
 
 msgid "connected"
-msgstr ""
+msgstr "متصل"
 
 msgid "connecting"
-msgstr ""
+msgstr "جارٍ الاتصال"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "أُرسل Ctrl+Alt+Del"
 
 msgid "disconnected"
-msgstr ""
+msgstr "غير متصل"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "الحافظة عن بعد جاهزة — اضغط Ctrl+C للاحتفاظ بها"

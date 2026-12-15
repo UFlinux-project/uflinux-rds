@@ -29,82 +29,98 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Bruk: uflinux-rdsctl [VALG] <COMMAND>\n"
+"\n"
+"Kommandoar:\n"
+"  status               Oppsett, lyttar og listeoppsummering\n"
+"  sessions             Éin linje per aktiv sesjon\n"
+"  disconnect <id>      Avslutt éin sesjon\n"
+"  apply <file>         Send ein JSON-oppsett til mellombrokkaren\n"
+"  enable               Legg tenesta til standard oppstartsnivå\n"
+"  disable              Fjern tenesta frå standard oppstartsnivå\n"
+"  start                Start tenesta no\n"
+"  stop                 Stopp tenesta no\n"
+"\n"
+"Val:\n"
+"  --socket <path>      Styringsuttak (standard $UFLINUX_RDS_CONTROL_SOCKET eller\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Vis denne hjelpa\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket krev ein sti"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect krev eit sesjons-id"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply krev ein oppsettsfil"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "oppsettet er lagt til grunn"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "mellombrokkaren returnerte ingen tilstand"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "mellombrokkaren returnerte ingen sesjonar"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Teneste"
 
 msgid "enabled"
-msgstr ""
+msgstr "aktivert"
 
 msgid "disabled"
-msgstr ""
+msgstr "deaktivert"
 
 msgid "running"
-msgstr ""
+msgstr "kjører"
 
 msgid "stopped"
-msgstr ""
+msgstr "stoppa"
 
 msgid "listening"
-msgstr ""
+msgstr "lyttar"
 
 msgid "closed"
-msgstr ""
+msgstr "stengd"
 
 msgid "required"
-msgstr ""
+msgstr "krevd"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "av, berre TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Nett:       deaktivert"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kodekar"
 
 msgid "on"
-msgstr ""
+msgstr "på"
 
 msgid "off"
-msgstr ""
+msgstr "av"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sesjonar"
 
 msgid "Fault"
-msgstr ""
+msgstr "Feil"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "mellemmannen lukka tilknytinga"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Handsam innstillingar og øktar for fjernskrivbord"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "Administratortilgang krevst for å handsame fjernskrivbord"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Installer TLS-sertifikatet for fjernskrivbord"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Tilgang krevst for å endre sertifikatet for fjernskrivbord"

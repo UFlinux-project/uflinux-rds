@@ -12,59 +12,61 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Accés denegat pel servidor"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Tanca la sessió"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Connexió tancada."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Error de connexió"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "No s'ha pogut carregar el client RDP."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "No s'ha pogut arribar a la passarel·la"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "No s'ha pogut iniciar la sessió RDP."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Supr"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disconnect"
 msgstr "Desconnecta"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Pantalla completa"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "El protocol de la passarel·la ha fallat"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Credencials no vàlides."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Falta la finestra del navegador"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Falta el llenç de la sessió"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Falta la pantalla de la sessió"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Falta el document de la sessió"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Error de xarxa. Comprova la connexió i torna-ho a provar."
 
 msgid "No active sign-in. Open this page from the login screen."
 msgstr ""
+"No hi ha cap inici de sessió actiu. Obre aquesta pàgina des de la pantalla "
+"d'inici de sessió."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -75,87 +77,92 @@ msgid "Paste"
 msgstr "Enganxa"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "La negociació del protocol ha fallat"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Torna a connectar"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "Escriptori remot"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SESSIÓ TANCADA"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Envia Ctrl+Alt+Supr"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Envia el text del porta-retalls local a l'escriptori"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "L'emmagatzematge de la sessió no està disponible."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Inicia la sessió"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "L'inici de sessió ha fallat."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "L'inici de sessió no està disponible ara mateix."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "S'està iniciant la sessió…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
 msgstr ""
+"L'inici de sessió emmagatzemat no és llegible. Inicia la sessió de nou."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "El servidor ha rebutjat l'inici de sessió"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "La sessió ha finalitzat abans de començar."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Aquest navegador bloqueja l'emmagatzematge de la sessió; no es pot continuar"
+" amb l'inici de sessió."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Alterna la pantalla completa"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Sessió"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Escriptori remot"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Nom d'usuari"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "El nom d'usuari i la contrasenya són obligatoris."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Nom d'usuari o contrasenya incorrectes"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"El teu testimoni s'ha gastat, per tant, tornar implica iniciar la sessió de "
+"nou."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "porta-retalls enviat a la sessió"
 
 msgid "connected"
-msgstr ""
+msgstr "connectat"
 
 msgid "connecting"
-msgstr ""
+msgstr "connectant"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "s'ha enviat ctrl-alt-del"
 
 msgid "disconnected"
-msgstr ""
+msgstr "desconnectat"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "el porta-retalls remot està llest — premeu Ctrl+C per mantenir-lo"

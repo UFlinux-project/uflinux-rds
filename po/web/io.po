@@ -12,145 +12,146 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Servero ne permisis la aksesajo"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Fermar la sesiono"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Konekto fermesis."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Konekto-eraro"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Ne povis chargar la RDP-kliento."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Ne povis atingar la portalo"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Ne povis komencar la RDP-sesiono."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Dekonektar"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Plena ekrano"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Portala saluto falis"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Nevalida kredenciali."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Mankanta navigilo-fenestro"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Mankanta sesiona kanvaso"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Mankanta sesiona monitoro"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Mankanta sesiona dokumento"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Reto-eraro. Kontrolar la konekto e provar denove."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Nula aktiva enskribo. Aperturar ca pagina de la enskribo-ekrano."
 
 msgid "Password"
-msgstr ""
+msgstr "Pasvorto"
 
 msgid "Paste"
-msgstr ""
+msgstr "Inglutar"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Protokolo-negociado falis"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Rekonektar"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Remota deskto"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SESIO FERMITA"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Sendu Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Sendu la teksto de la loka klipbordo al la desktopejo"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "La stokado de sesio ne estas disponebla."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Ensalutu"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "La ensaluto malsukcesis."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "La ensaluto ne estas disponebla nuntempe."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Ensaliĝante…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "La ensaluto stokita ne estas legebla. Ensalu denove."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "La servilo rifuzis la logon"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "La sesio finiĝis antaŭ ol ĝi komenciĝis."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Ĉi tiu retumilo blokas la stokadon de sesio; la ensaluto ne povas daŭri."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Ŝaltu/ŝaltu malferman ekranon"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Sesio"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Fora Desktablo"
 
 msgid "Username"
-msgstr ""
+msgstr "Uzernomo"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Nomo de uzanto kaj pasvorto estas necesaj."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Malĝusta nomo de uzanto aŭ pasvorto"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "Via tokeno estis eluzita, do reveni signifas ensaluti denove."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "Kliptablo sendita al sesio"
 
 msgid "connected"
-msgstr ""
+msgstr "konektita"
 
 msgid "connecting"
-msgstr ""
+msgstr "konektiĝanta"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del sendita"
 
 msgid "disconnected"
-msgstr ""
+msgstr "malkonektita"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "fora kliptablo preta — premu Ctrl+C por konservi ĝin"

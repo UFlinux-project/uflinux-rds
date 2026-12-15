@@ -29,82 +29,100 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Usu: uflinux-rdsctl [OPCIONES] <COMMAND>\n"
+"\n"
+"Comandos:\n"
+"  status               Resumu de la configuración, l'oyente y la llista\n"
+"  sessions             Una llinia por sesión activa\n"
+"  disconnect <id>      Terminar una sesión\n"
+"  apply <file>         Unviar una configuración JSON al intermediariu\n"
+"  enable               Amestar el serviciu al nivel d'execución predetermináu\n"
+"  disable              Quitar el serviciu del nivel d'execución predetermináu\n"
+"  start                Arrancar el serviciu agora\n"
+"  stop                 Detener el serviciu agora\n"
+"\n"
+"Opciones:\n"
+"  --socket <path>      Socket de control (predetermináu $UFLINUX_RDS_CONTROL_SOCKET o\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Amosar esta ayuda\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket necesita una ruta"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect necesita un identificador de sesión"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply necesita un ficheru de configuración"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "configuración aplicada"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "el intermediariu nun devolvió estáu"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "el intermediariu nun devolvió sesiones"
 
 msgid "Service"
-msgstr ""
+msgstr "Serviciu"
 
 msgid "enabled"
-msgstr ""
+msgstr "habilitada"
 
 # Matched against installed GNOME translation catalogs.
 msgid "disabled"
 msgstr "desactivada"
 
 msgid "running"
-msgstr ""
+msgstr "en marcha"
 
 msgid "stopped"
-msgstr ""
+msgstr "detenida"
 
 msgid "listening"
-msgstr ""
+msgstr "oyendo"
 
 msgid "closed"
-msgstr ""
+msgstr "zarrada"
 
 msgid "required"
-msgstr ""
+msgstr "obligatoria"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "desactivada, namái TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       desactivada"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Códecs"
 
 msgid "on"
-msgstr ""
+msgstr "activada"
 
 msgid "off"
-msgstr ""
+msgstr "desactivada"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sesiones"
 
 msgid "Fault"
-msgstr ""
+msgstr "Fallo"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "el intermediariu zarró la conexón"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Xestionar los axustes y sesiones del Escritoriu Remotu"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Requísese autenticación d'administrador pa xestionar el Escritoriu Remotu"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Instalar el certificáu TLS del Escritoriu Remotu"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Requísese autenticación pa camudar el certificáu del Escritoriu Remotu"

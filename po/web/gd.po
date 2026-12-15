@@ -33,7 +33,7 @@ msgid "Could not start the RDP session."
 msgstr ""
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disconnect"
@@ -67,7 +67,7 @@ msgid "No active sign-in. Open this page from the login screen."
 msgstr ""
 
 msgid "Password"
-msgstr ""
+msgstr "Facal-faire"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Paste"

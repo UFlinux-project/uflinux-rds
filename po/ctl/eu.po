@@ -29,82 +29,99 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Erabilera: uflinux-rdsctl [AUKERAK] <COMMAND>\n"
+"\n"
+"Komandoak:\n"
+"  status               Konfigurazioa, entzulea eta zerrendaren laburpena\n"
+"  sessions             Lerro bat bizi dagoen saio bakoitzeko\n"
+"  disconnect <id>      Amaitu saio bat\n"
+"  apply <file>         Bidali JSON konfigurazioa brokerari\n"
+"  enable               Gehitu zerbitzua lehenetsitako runlevelera\n"
+"  disable              Kendu zerbitzua lehenetsitako runleveletik\n"
+"  start                Abiarazi zerbitzua orain\n"
+"  stop                 Gelditu zerbitzua orain\n"
+"\n"
+"Aukerak:\n"
+"  --socket <path>      Kontrol socket-a (lehenetsia $UFLINUX_RDS_CONTROL_SOCKET edo\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Erakutsi laguntza hau\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket bidebidea behar du"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect saio-id bat behar du"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply konfigurazio-fitxategi bat behar du"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "konfigurazioa aplikatu da"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "brokerak ez du egoerarik itzuli"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "brokerak ez du saiorik itzuli"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Zerbitzua"
 
 msgid "enabled"
-msgstr ""
+msgstr "gaituta"
 
 msgid "disabled"
-msgstr ""
+msgstr "dezaktibatuta"
 
 msgid "running"
-msgstr ""
+msgstr "abiarazita"
 
 msgid "stopped"
-msgstr ""
+msgstr "geldituta"
 
 msgid "listening"
-msgstr ""
+msgstr "entzuten"
 
 msgid "closed"
-msgstr ""
+msgstr "itxita"
 
 msgid "required"
-msgstr ""
+msgstr "beharrezkoa"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "itzita, TLS soilik"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       dezaktibatuta"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kodekak"
 
 msgid "on"
-msgstr ""
+msgstr "piztuta"
 
 msgid "off"
-msgstr ""
+msgstr "itzita"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Saioak"
 
 msgid "Fault"
-msgstr ""
+msgstr "Akatsa"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker-ak konexioa itxi du"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Kudeatu Mahaigain Urruneko ezarpenak eta saioak"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Administratzailearen autentifikazioa behar da Mahaigain Urruna kudeatzeko"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Mahaigain Urruneko TLS ziurtagiria instalatu"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Autentifikazioa behar da Mahaigain Urruneko ziurtagiria aldatzeko"

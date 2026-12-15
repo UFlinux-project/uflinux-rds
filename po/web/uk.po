@@ -12,58 +12,58 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Доступ заборонено сервером"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Закрити сесію"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "З'єднання закрито."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Помилка з'єднання"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Не вдалося завантажити клієнт RDP."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Не вдалося встановити з'єднання з шлюзом"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Не вдалося запустити сесію RDP."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Роз'єднатися"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "На весь екран"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Помилка обміну даними зі шлюзом"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Некоректні облікові дані."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Відсутнє вікно браузера"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Відсутній полотно сесії"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Відсутній дисплей сесії"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Відсутній документ сесії"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Помилка мережі. Перевірте з'єднання та спробуйте ще раз."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Немає активного входу. Відкрийте цю сторінку з екрана входу."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -74,87 +74,87 @@ msgid "Paste"
 msgstr "Вставити"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Помилка узгодження протоколу"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Підключитися знову"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "Віддалена стільниця"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "СЕСІЮ ЗАКРИТО"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Надіслати Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Надіслати текст локального буфера обміну на стільницю"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Сховище сесії недоступне."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Увійти"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Не вдалося увійти."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Увійти зараз неможливо."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Вхід…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Збережений вхід нечитабельний. Увійдіть знову."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Сервер відхилив вхід"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Сесію завершено до її початку."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "Цей браузер блокує зберігання сесій; вхід неможливий."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Перемкнути повноекранний режим"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Сесія"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Віддалена стільниця"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Користувач"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Потрібні ім'я користувача та пароль."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Невірне ім'я користувача або пароль"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "Ваш токен використано, тому повернення означає повторний вхід."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "буфер обміну надіслано до сесії"
 
 msgid "connected"
-msgstr ""
+msgstr "підключено"
 
 msgid "connecting"
-msgstr ""
+msgstr "підключення"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Комбінацію Ctrl+Alt+Del надіслано"
 
 msgid "disconnected"
-msgstr ""
+msgstr "відключено"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "віддалений буфер обміну готовий — натисніть Ctrl+C, щоб зберегти його"

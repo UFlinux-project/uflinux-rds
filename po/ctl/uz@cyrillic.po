@@ -55,7 +55,7 @@ msgid "enabled"
 msgstr ""
 
 msgid "disabled"
-msgstr ""
+msgstr "ўчирилган"
 
 msgid "running"
 msgstr ""
@@ -79,7 +79,7 @@ msgid "Web:       disabled"
 msgstr ""
 
 msgid "Codecs"
-msgstr ""
+msgstr "Кодеклар"
 
 msgid "on"
 msgstr ""
@@ -88,7 +88,7 @@ msgid "off"
 msgstr ""
 
 msgid "Sessions"
-msgstr ""
+msgstr "Сессиялар"
 
 msgid "Fault"
 msgstr ""

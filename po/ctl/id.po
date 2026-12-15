@@ -29,82 +29,99 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Penggunaan: uflinux-rdsctl [OPSI] <COMMAND>\n"
+"\n"
+"Perintah:\n"
+"  status               Ringkasan konfigurasi, listener, dan daftar\n"
+"  sessions             Satu baris per sesi aktif\n"
+"  disconnect <id>      Mengakhiri satu sesi\n"
+"  apply <file>         Menerapkan konfigurasi JSON ke broker\n"
+"  enable               Menambahkan layanan ke runlevel default\n"
+"  disable              Menghapus layanan dari runlevel default\n"
+"  start                Mulai layanan sekarang\n"
+"  stop                 Hentikan layanan sekarang\n"
+"\n"
+"Opsi:\n"
+"  --socket <path>      Socket kontrol (default $UFLINUX_RDS_CONTROL_SOCKET atau\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Tampilkan bantuan ini\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket membutuhkan path"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect membutuhkan id sesi"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply membutuhkan file konfigurasi"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "konfigurasi diterapkan"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker tidak mengembalikan state"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker tidak mengembalikan sesi"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Layanan"
 
 msgid "enabled"
-msgstr ""
+msgstr "diaktifkan"
 
 msgid "disabled"
-msgstr ""
+msgstr "dinonaktifkan"
 
 msgid "running"
-msgstr ""
+msgstr "berjalan"
 
 msgid "stopped"
-msgstr ""
+msgstr "berhenti"
 
 msgid "listening"
-msgstr ""
+msgstr "mendengarkan"
 
 msgid "closed"
-msgstr ""
+msgstr "ditutup"
 
 msgid "required"
-msgstr ""
+msgstr "wajib"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "off, hanya TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       dinonaktifkan"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Codec"
 
 msgid "on"
-msgstr ""
+msgstr "aktif"
 
 msgid "off"
-msgstr ""
+msgstr "nonaktif"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sesi"
 
 msgid "Fault"
-msgstr ""
+msgstr "Kegagalan"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker menutup koneksi"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Kelola pengaturan dan sesi Desktop Jarak Jauh"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Autentikasi Administrator diperlukan untuk mengelola Desktop Jarak Jauh"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Instal sertifikat TLS Desktop Jarak Jauh"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Autentikasi diperlukan untuk mengubah sertifikat Desktop Jarak Jauh"

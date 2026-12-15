@@ -29,82 +29,99 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Kullanım: uflinux-rdsctl [SEÇENEKLER] <COMMAND>\n"
+"\n"
+"Komutlar:\n"
+"  status               Yapılandırma, dinleyici ve katılım özeti\n"
+"  sessions             Her canlı oturum için bir satır\n"
+"  disconnect <id>      Bir oturumu sonlandır\n"
+"  apply <file>         Bir JSON yapılandırmasını aracıya gönder\n"
+"  enable               Hizmeti varsayılan çalıştırma düzeyine ekle\n"
+"  disable              Hizmeti varsayılan çalıştırma düzeyinden kaldır\n"
+"  start                Hizmeti şimdi başlat\n"
+"  stop                 Hizmeti şimdi durdur\n"
+"\n"
+"Seçenekler:\n"
+"  --socket <path>      Denetim soketi (varsayılan $UFLINUX_RDS_CONTROL_SOCKET veya\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Bu yardımı göster\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket bir yol gerektirir"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect bir oturum kimliği gerektirir"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply bir yapılandırma dosyası gerektirir"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "yapılandırma uygulandı"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "aracı durum döndürmedi"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "aracı oturum döndürmedi"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Hizmet"
 
 msgid "enabled"
-msgstr ""
+msgstr "etkin"
 
 msgid "disabled"
-msgstr ""
+msgstr "devre dışı"
 
 msgid "running"
-msgstr ""
+msgstr "çalışıyor"
 
 msgid "stopped"
-msgstr ""
+msgstr "durduruldu"
 
 msgid "listening"
-msgstr ""
+msgstr "dinleniyor"
 
 msgid "closed"
-msgstr ""
+msgstr "kapalı"
 
 msgid "required"
-msgstr ""
+msgstr "zorunlu"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "kapalı, yalnızca TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       devre dışı"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kodlayıcılar"
 
 msgid "on"
-msgstr ""
+msgstr "açık"
 
 msgid "off"
-msgstr ""
+msgstr "kapalı"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Oturumlar"
 
 msgid "Fault"
-msgstr ""
+msgstr "Arıza"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker bağlantıyı kapattı"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Uzak Masaüstü ayarlarını ve oturumlarını yönetin"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "Uzak Masaüstü'nü yönetmek için yönetici kimlik doğrulaması gereklidir"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Uzak Masaüstü TLS sertifikasını yükleyin"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Uzak Masaüstü sertifikasını değiştirmek için kimlik doğrulaması gereklidir"

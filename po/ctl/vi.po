@@ -29,82 +29,98 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Cách dùng: uflinux-rdsctl [TÙY CHỌN] <COMMAND>\n"
+"\n"
+"Lệnh:\n"
+"  status               Tóm tắt cấu hình, trình nghe và danh sách\n"
+"  sessions             Mỗi dòng cho một phiên đang hoạt động\n"
+"  disconnect <id>      Kết thúc một phiên\n"
+"  apply <file>         Đẩy cấu hình JSON đến broker\n"
+"  enable               Thêm dịch vụ vào mức chạy mặc định\n"
+"  disable              Xóa dịch vụ khỏi mức chạy mặc định\n"
+"  start                Khởi động dịch vụ ngay bây giờ\n"
+"  stop                 Dừng dịch vụ ngay bây giờ\n"
+"\n"
+"Tùy chọn:\n"
+"  --socket <path>      Socket điều khiển (mặc định $UFLINUX_RDS_CONTROL_SOCKET hoặc\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Hiển thị trợ giúp này\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket cần một đường dẫn"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect cần một id phiên"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply cần một tệp cấu hình"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "đã áp dụng cấu hình"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker không trả về trạng thái"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker không trả về phiên"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Dịch vụ"
 
 msgid "enabled"
-msgstr ""
+msgstr "đã bật"
 
 msgid "disabled"
-msgstr ""
+msgstr "đã tắt"
 
 msgid "running"
-msgstr ""
+msgstr "đang chạy"
 
 msgid "stopped"
-msgstr ""
+msgstr "đã dừng"
 
 msgid "listening"
-msgstr ""
+msgstr "đang nghe"
 
 msgid "closed"
-msgstr ""
+msgstr "đã đóng"
 
 msgid "required"
-msgstr ""
+msgstr "bắt buộc"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "tắt, chỉ TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       đã tắt"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Bộ mã hóa"
 
 msgid "on"
-msgstr ""
+msgstr "bật"
 
 msgid "off"
-msgstr ""
+msgstr "tắt"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Phiên làm việc"
 
 msgid "Fault"
-msgstr ""
+msgstr "Lỗi"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker đã đóng kết nối"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Quản lý cài đặt và phiên làm việc của Máy tính để bàn từ xa"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "Cần xác thực quản trị viên để quản lý Máy tính để bàn từ xa"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Cài đặt chứng chỉ TLS cho Máy tính để bàn từ xa"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Cần xác thực để thay đổi chứng chỉ Máy tính để bàn từ xa"

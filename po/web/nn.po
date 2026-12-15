@@ -12,58 +12,58 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Tilgang nektet av tenaren"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Lukk ørkeset"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Tilkoplinga vart lukka."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Tilkoplingsfeil"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Klarte ikkje laste RDP-klienten."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Klarte ikkje nå porten"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Klarte ikkje starte RDP-økt."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Kople frå"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Fullskjerm"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Porthandslag feila"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Ugyldige påloggingsopplysningar."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Manglar nettlesarvindu"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Manglar økt-kanvas"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Manglar økt-skjerm"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Manglar økt-dokument"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Nettverksfeil. Kontroller tilkoplinga og prøv igjen."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Ingen aktiv pålogging. Opne denne sida frå påloggingsskjermen."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -74,87 +74,89 @@ msgid "Paste"
 msgstr "Lim inn"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Protokollforhandling feila"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Kople på nytt"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "Fjernskrivebord"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "ØKT LUKKA"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Send Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Send lokal utklippstavletekst til skrivebordet"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Lagring av økt er utilgjengeleg."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Logg inn"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Innlogging feila."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Innlogging er ikkje tilgjengeleg akkurat no."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Logger inn…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Lagra innlogging kan ikkje lesast. Logg inn att."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Tjeneren avviste innlogginga"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Økten enda før han starta."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Denne nettlesaren blokkerer lagring av økt; innlogging kan ikkje halde fram."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Byt til fullskjerm"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Økt"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Fjernskrivebord"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Brukarnamn"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Brukarnamn og passord er påkrevd."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Feil brukarnamn eller passord"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Tokenet ditt er brukt opp, så å kome attende betyr at du må logge inn att."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "utklippstavle sendt til økt"
 
 msgid "connected"
-msgstr ""
+msgstr "kopla til"
 
 msgid "connecting"
-msgstr ""
+msgstr "koplar til"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Ctrl-Alt-Del sendt"
 
 msgid "disconnected"
-msgstr ""
+msgstr "kopla frå"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "fjernklippemappa er klar — trykk Ctrl+C for å halde den"

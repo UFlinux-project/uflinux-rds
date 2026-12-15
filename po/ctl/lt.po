@@ -29,82 +29,102 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Naudota: uflinux-rdsctl [PARINKTYS] <COMMAND>\n"
+"\n"
+"Komandos:\n"
+"  status               Konfigūracijos, klausytojo ir sąrašo santrauka\n"
+"  sessions             Po vieną eilutę kiekvienai aktyviai sesijai\n"
+"  disconnect <id>      Baigti vieną sesiją\n"
+"  apply <file>         Siųsti JSON konfigūraciją tarpininkui\n"
+"  enable               Pridėti tarnybą į numatytąjį paleidimo lygmenį\n"
+"  disable              Pašalinti tarnybą iš numatytojo paleidimo lygmens\n"
+"  start                Paleisti tarnybą dabar\n"
+"  stop                  Sustabdyti tarnybą dabar\n"
+"\n"
+"Parinktys:\n"
+"  --socket <path>      Valdymo lizdas (numatytoji $UFLINUX_RDS_CONTROL_SOCKET arba\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Rodyti šią pagalbą\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket reikalauja kelio"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect reikalauja sesijos identifikatoriaus"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply reikalauja konfigūracijos failo"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "konfigūracija taikyta"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "tarpininkas grąžino būsenos"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "tarpininkas grąžino sesijų"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Tarnyba"
 
 msgid "enabled"
-msgstr ""
+msgstr "įgalinta"
 
 msgid "disabled"
-msgstr ""
+msgstr "išjungta"
 
 msgid "running"
-msgstr ""
+msgstr "veikia"
 
 msgid "stopped"
-msgstr ""
+msgstr "sustabdyta"
 
 msgid "listening"
-msgstr ""
+msgstr "klausosi"
 
 msgid "closed"
-msgstr ""
+msgstr "uždaryta"
 
 msgid "required"
-msgstr ""
+msgstr "būtina"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "išjungta, tik TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       išjungta"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kodekai"
 
 msgid "on"
-msgstr ""
+msgstr "įjungta"
 
 msgid "off"
-msgstr ""
+msgstr "išjungta"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sesijos"
 
 msgid "Fault"
-msgstr ""
+msgstr "Klaida"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker uždarė ryšį"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Tvarkyti nuotolinio darbalaukio nustatymus ir sesijas"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Tvarkant nuotolinį darbalaukį reikalingas administratoriaus tapatybės "
+"patvirtinimas"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Įdiegti nuotolinio darbalaukio TLS sertifikatą"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Keičiant nuotolinio darbalaukio sertifikatą reikalingas tapatybės "
+"patvirtinimas"

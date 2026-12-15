@@ -29,82 +29,98 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"استفاده: uflinux-rdsctl [گزینه‌ها] <COMMAND>\n"
+"\n"
+"دستورات:\n"
+"  status               خلاصه پیکربندی، شنونده و فهرست\n"
+"  sessions             یک خط برای هر نشست فعال\n"
+"  disconnect <id>      پایان دادن به یک نشست\n"
+"  apply <file>         ارسال یک پیکربندی JSON به بکر\n"
+"  enable               افزودن خدمت به سطح اجرای پیش‌فرض\n"
+"  disable              حذف خدمت از سطح اجرای پیش‌فرض\n"
+"  start                شروع خدمت اکنون\n"
+"  stop                 توقف خدمت اکنون\n"
+"\n"
+"گزینه‌ها:\n"
+"  --socket <path>      سوکت کنترل (پیش‌فرض $UFLINUX_RDS_CONTROL_SOCKET یا\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           نمایش این راهنما\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket به یک مسیر نیاز دارد"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect به شناسه نشست نیاز دارد"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply به یک فایل پیکربندی نیاز دارد"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "پیکربندی اعمال شد"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "بکر هیچ وضعیتی برنگرداند"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "بکر هیچ نشستی برنگرداند"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "خدمت"
 
 msgid "enabled"
-msgstr ""
+msgstr "فعال"
 
 msgid "disabled"
-msgstr ""
+msgstr "غیرفعال"
 
 msgid "running"
-msgstr ""
+msgstr "در حال اجرا"
 
 msgid "stopped"
-msgstr ""
+msgstr "متوقف"
 
 msgid "listening"
-msgstr ""
+msgstr "در حال شنود"
 
 msgid "closed"
-msgstr ""
+msgstr "بسته"
 
 msgid "required"
-msgstr ""
+msgstr "الزامی"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "خاموش، فقط TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "وب:       غیرفعال"
 
 msgid "Codecs"
-msgstr ""
+msgstr "کدک‌ها"
 
 msgid "on"
-msgstr ""
+msgstr "روشن"
 
 msgid "off"
-msgstr ""
+msgstr "خاموش"
 
 msgid "Sessions"
-msgstr ""
+msgstr "نشست‌ها"
 
 msgid "Fault"
-msgstr ""
+msgstr "خطا"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "بروکر اتصال را بست"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "مدیریت تنظیمات و نشست‌های دسکتاپ از راه دور"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "برای مدیریت دسکتاپ از راه دور، احراز هویت مدیر لازم است"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "نصب گواهی TLS دسکتاپ از راه دور"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "برای تغییر گواهی دسکتاپ از راه دور، احراز هویت لازم است"

@@ -33,10 +33,10 @@ msgid "Could not start the RDP session."
 msgstr ""
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "بێ پەیوەندیە"
 
 msgid "Fullscreen"
 msgstr ""

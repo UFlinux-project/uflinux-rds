@@ -31,80 +31,83 @@ msgid ""
 msgstr ""
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket treba put"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect treba identifikator sesije"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply treba datoteku konfiguracije"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "konfiguracija primenjena"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker nije vratio stanje"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker nije vratio sesije"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Usluga"
 
 msgid "enabled"
-msgstr ""
+msgstr "omogućeno"
 
 msgid "disabled"
-msgstr ""
+msgstr "onemogućeno"
 
 msgid "running"
-msgstr ""
+msgstr "u pokretu"
 
 msgid "stopped"
-msgstr ""
+msgstr "zaustavljeno"
 
 msgid "listening"
-msgstr ""
+msgstr "sluša"
 
 msgid "closed"
-msgstr ""
+msgstr "zatvoreno"
 
 msgid "required"
-msgstr ""
+msgstr "obavezno"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "isključeno, samo TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Veb:       onemogućeno"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kodeci"
 
 msgid "on"
-msgstr ""
+msgstr "uključeno"
 
 msgid "off"
-msgstr ""
+msgstr "isključeno"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sesije"
 
 msgid "Fault"
-msgstr ""
+msgstr "Greška"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker je zatvorio vezu"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Upravljanje podešavanjima i sesijama Udaljenog radnog stola"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Potrebna je autentifikacija administratora za upravljanje Udaljenim radnim "
+"stolom"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Instalirajte sertifikat TLS-a za Udaljeni radni sto"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Potrebna je autentifikacija za promenu sertifikata Udaljenog radnog stola"

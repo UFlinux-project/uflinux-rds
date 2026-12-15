@@ -12,58 +12,58 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Tagong troch de tsjinner"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Slute de sesje"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Ferbining sletten."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Ferbiningsflater"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "De RDP-klient koe net laden wurde."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "De gateway koe net berikt wurde"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "De RDP-sesje koe net starte wurde."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Ferbinen losmeitsje"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Folslein skerm"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Gateway-handshake mislearre"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Unjildige ynloggegevens."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Brûkersfinster mist"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Sesjekanvas mist"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Sesjedisplay mist"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Sesjedokumint mist"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Netwurkflater. Kontrolearje de ferbining en besykje it op 'e nij."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Gjin aktive ynskriving. Iepenje dizze side fan it ynlogskaam."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -74,86 +74,87 @@ msgid "Paste"
 msgstr "Plakke"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Protokolonderhanneling mislearre"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Op 'e nij ferbine"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Buroblêd op ôfstân"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SESJE SLETEN"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Stjoer Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Stjoer lokale clipboarttekst nei it buroblêd"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Sesjebewaringsplak is net beskikber."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Ynlogge"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Ynlogge mislearre."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Ynlogge is no net beskikber."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Ynlogge…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Bewarre ynlogge is net lêsbear. Logge wer yn."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "De tsjinner wiisde de oanmelde ôf"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "De sesje einige foardat't er begûn."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Dizze browser blokkearret sesjebewaringsplak; ynlogge kin net trochgean."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Folslein skerm wikselje"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Sesje"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Buroblêd op ôfstân"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Brûkersnamme"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Brûkersnamme en wachtwurd binne fereaske."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Falske brûkersnamme of wachtwurd"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "Jo token is opbrûkt, dus weromkommen betsjut wer ynlogge."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "clipboart stjoerd nei sesje"
 
 msgid "connected"
-msgstr ""
+msgstr "ferbûn"
 
 msgid "connecting"
-msgstr ""
+msgstr "ferbine"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Ctrl-Alt-Del ferstjoerd"
 
 msgid "disconnected"
-msgstr ""
+msgstr "ferbining losmakke"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "ferwideren op ôfstân klear — druk op Ctrl+C om it te behâlden"

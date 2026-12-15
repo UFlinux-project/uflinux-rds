@@ -1,20 +1,8 @@
 {
-  "ab": {
-    "tag": "ab",
-    "name": "Аԥсшәа",
-    "locale": "ab_GE.UTF-8",
-    "dir": "ltr"
-  },
   "af": {
     "tag": "af",
     "name": "Afrikaans",
     "locale": "af_ZA.UTF-8",
-    "dir": "ltr"
-  },
-  "ak": {
-    "tag": "ak",
-    "name": "Akan",
-    "locale": "ak_GH.UTF-8",
     "dir": "ltr"
   },
   "am": {
@@ -27,12 +15,6 @@
     "tag": "an",
     "name": "aragonés",
     "locale": "an_ES.UTF-8",
-    "dir": "ltr"
-  },
-  "ang": {
-    "tag": "ang",
-    "name": "Old English",
-    "locale": "ang_GB.UTF-8",
     "dir": "ltr"
   },
   "ar": {
@@ -59,18 +41,6 @@
     "locale": "az_AZ.UTF-8",
     "dir": "ltr"
   },
-  "az_IR": {
-    "tag": "az-Arab-IR",
-    "name": "آذربایجان تۆرکجه‌سی (عربجه)",
-    "locale": "az_IR.UTF-8",
-    "dir": "rtl"
-  },
-  "bal": {
-    "tag": "bal",
-    "name": "بلۆچی",
-    "locale": "bal_PK.UTF-8",
-    "dir": "rtl"
-  },
   "be": {
     "tag": "be",
     "name": "беларуская",
@@ -79,14 +49,8 @@
   },
   "be@latin": {
     "tag": "be-Latn",
-    "name": "беларуская",
+    "name": "biełaruskaja (łacinka)",
     "locale": "be_BY.UTF-8@latin",
-    "dir": "ltr"
-  },
-  "bem": {
-    "tag": "bem",
-    "name": "Ichibemba",
-    "locale": "bem_ZM.UTF-8",
     "dir": "ltr"
   },
   "bg": {
@@ -113,18 +77,6 @@
     "locale": "bo_CN.UTF-8",
     "dir": "ltr"
   },
-  "br": {
-    "tag": "br",
-    "name": "brezhoneg",
-    "locale": "br_FR.UTF-8",
-    "dir": "ltr"
-  },
-  "brx": {
-    "tag": "brx",
-    "name": "बर’",
-    "locale": "brx_IN.UTF-8",
-    "dir": "ltr"
-  },
   "bs": {
     "tag": "bs",
     "name": "bosanski",
@@ -148,12 +100,6 @@
     "name": "کوردیی ناوەندی",
     "locale": "ckb_IQ.UTF-8",
     "dir": "rtl"
-  },
-  "crh": {
-    "tag": "crh",
-    "name": "Crimean Tatar",
-    "locale": "crh_UA.UTF-8",
-    "dir": "ltr"
   },
   "cs": {
     "tag": "cs",
@@ -185,18 +131,6 @@
     "locale": "de_CH.UTF-8",
     "dir": "ltr"
   },
-  "dv": {
-    "tag": "dv",
-    "name": "ދިވެހިބަސް",
-    "locale": "dv_MV.UTF-8",
-    "dir": "rtl"
-  },
-  "dz": {
-    "tag": "dz",
-    "name": "རྫོང་ཁ",
-    "locale": "dz_BT.UTF-8",
-    "dir": "ltr"
-  },
   "el": {
     "tag": "el",
     "name": "Ελληνικά",
@@ -207,30 +141,6 @@
     "tag": "en",
     "name": "English",
     "locale": "en_US.UTF-8",
-    "dir": "ltr"
-  },
-  "en@shaw": {
-    "tag": "en-Shaw",
-    "name": "𐑦𐑙𐑜𐑤𐑦𐑖",
-    "locale": "en_US.UTF-8@shaw",
-    "dir": "ltr"
-  },
-  "en_AU": {
-    "tag": "en-AU",
-    "name": "English (Australia)",
-    "locale": "en_AU.UTF-8",
-    "dir": "ltr"
-  },
-  "en_CA": {
-    "tag": "en-CA",
-    "name": "English (Canada)",
-    "locale": "en_CA.UTF-8",
-    "dir": "ltr"
-  },
-  "en_GB": {
-    "tag": "en-GB",
-    "name": "English (United Kingdom)",
-    "locale": "en_GB.UTF-8",
     "dir": "ltr"
   },
   "eo": {
@@ -268,12 +178,6 @@
     "name": "فارسی",
     "locale": "fa_IR.UTF-8",
     "dir": "rtl"
-  },
-  "ff": {
-    "tag": "ff",
-    "name": "Pulaar",
-    "locale": "ff_SN.UTF-8",
-    "dir": "ltr"
   },
   "fi": {
     "tag": "fi",
@@ -329,34 +233,10 @@
     "locale": "gl_ES.UTF-8",
     "dir": "ltr"
   },
-  "gn": {
-    "tag": "gn",
-    "name": "avañe’ẽ",
-    "locale": "gn_PY.UTF-8",
-    "dir": "ltr"
-  },
   "gu": {
     "tag": "gu",
     "name": "ગુજરાતી",
     "locale": "gu_IN.UTF-8",
-    "dir": "ltr"
-  },
-  "guc": {
-    "tag": "guc",
-    "name": "Wayuu",
-    "locale": "guc_CO.UTF-8",
-    "dir": "ltr"
-  },
-  "gv": {
-    "tag": "gv",
-    "name": "Gaelg",
-    "locale": "gv_IM.UTF-8",
-    "dir": "ltr"
-  },
-  "ha": {
-    "tag": "ha",
-    "name": "Hausa",
-    "locale": "ha_NG.UTF-8",
     "dir": "ltr"
   },
   "he": {
@@ -449,22 +329,10 @@
     "locale": "kab_DZ.UTF-8",
     "dir": "ltr"
   },
-  "kg": {
-    "tag": "kg",
-    "name": "Kikongo",
-    "locale": "kg_CD.UTF-8",
-    "dir": "ltr"
-  },
   "kk": {
     "tag": "kk",
     "name": "қазақ тілі",
     "locale": "kk_KZ.UTF-8",
-    "dir": "ltr"
-  },
-  "kk@latin": {
-    "tag": "kk-Latn",
-    "name": "қазақ тілі (кирилл жазуы)",
-    "locale": "kk_KZ.UTF-8@latin",
     "dir": "ltr"
   },
   "km": {
@@ -485,52 +353,16 @@
     "locale": "ko_KR.UTF-8",
     "dir": "ltr"
   },
-  "ks": {
-    "tag": "ks",
-    "name": "کٲشُر",
-    "locale": "ks_IN.UTF-8",
-    "dir": "rtl"
-  },
   "ku": {
     "tag": "ku",
     "name": "kurdî (kurmancî)",
     "locale": "ku_TR.UTF-8",
     "dir": "ltr"
   },
-  "kw": {
-    "tag": "kw",
-    "name": "kernewek",
-    "locale": "kw_GB.UTF-8",
-    "dir": "ltr"
-  },
   "ky": {
     "tag": "ky",
     "name": "кыргызча",
     "locale": "ky_KG.UTF-8",
-    "dir": "ltr"
-  },
-  "la": {
-    "tag": "la",
-    "name": "Latina",
-    "locale": "la_VA.UTF-8",
-    "dir": "ltr"
-  },
-  "lg": {
-    "tag": "lg",
-    "name": "Luganda",
-    "locale": "lg_UG.UTF-8",
-    "dir": "ltr"
-  },
-  "li": {
-    "tag": "li",
-    "name": "Limburgian",
-    "locale": "li_NL.UTF-8",
-    "dir": "ltr"
-  },
-  "ln": {
-    "tag": "ln",
-    "name": "lingála",
-    "locale": "ln_CD.UTF-8",
     "dir": "ltr"
   },
   "lo": {
@@ -551,28 +383,10 @@
     "locale": "lv_LV.UTF-8",
     "dir": "ltr"
   },
-  "mai": {
-    "tag": "mai",
-    "name": "मैथिली",
-    "locale": "mai_IN.UTF-8",
-    "dir": "ltr"
-  },
   "mg": {
     "tag": "mg",
     "name": "Malagasy",
     "locale": "mg_MG.UTF-8",
-    "dir": "ltr"
-  },
-  "mi": {
-    "tag": "mi",
-    "name": "Māori",
-    "locale": "mi_NZ.UTF-8",
-    "dir": "ltr"
-  },
-  "mjw": {
-    "tag": "mjw",
-    "name": "Karbi",
-    "locale": "mjw_IN.UTF-8",
     "dir": "ltr"
   },
   "mk": {
@@ -617,22 +431,10 @@
     "locale": "nb_NO.UTF-8",
     "dir": "ltr"
   },
-  "nds": {
-    "tag": "nds",
-    "name": "Neddersass’sch",
-    "locale": "nds_DE.UTF-8",
-    "dir": "ltr"
-  },
   "ne": {
     "tag": "ne",
     "name": "नेपाली",
     "locale": "ne_NP.UTF-8",
-    "dir": "ltr"
-  },
-  "nhn": {
-    "tag": "nhn",
-    "name": "Central Nahuatl",
-    "locale": "nhn_MX.UTF-8",
     "dir": "ltr"
   },
   "nl": {
@@ -647,12 +449,6 @@
     "locale": "nn_NO.UTF-8",
     "dir": "ltr"
   },
-  "nso": {
-    "tag": "nso",
-    "name": "Sesotho sa Leboa",
-    "locale": "nso_ZA.UTF-8",
-    "dir": "ltr"
-  },
   "oc": {
     "tag": "oc",
     "name": "occitan",
@@ -663,12 +459,6 @@
     "tag": "or",
     "name": "ଓଡ଼ିଆ",
     "locale": "or_IN.UTF-8",
-    "dir": "ltr"
-  },
-  "os": {
-    "tag": "os",
-    "name": "ирон",
-    "locale": "os_GE.UTF-8",
     "dir": "ltr"
   },
   "pa": {
@@ -701,12 +491,6 @@
     "locale": "pt_BR.UTF-8",
     "dir": "ltr"
   },
-  "quz": {
-    "tag": "quz",
-    "name": "Runasimi (Perú)",
-    "locale": "quz.UTF-8",
-    "dir": "ltr"
-  },
   "ro": {
     "tag": "ro",
     "name": "română",
@@ -717,18 +501,6 @@
     "tag": "ru",
     "name": "русский",
     "locale": "ru_RU.UTF-8",
-    "dir": "ltr"
-  },
-  "rw": {
-    "tag": "rw",
-    "name": "Ikinyarwanda",
-    "locale": "rw_RW.UTF-8",
-    "dir": "ltr"
-  },
-  "sat": {
-    "tag": "sat",
-    "name": "ᱥᱟᱱᱛᱟᱲᱤ",
-    "locale": "sat_IN.UTF-8",
     "dir": "ltr"
   },
   "si": {
@@ -769,7 +541,7 @@
   },
   "sr@ije": {
     "tag": "sr-Cyrl-ijekavsk",
-    "name": "Serbian Jekavian",
+    "name": "српски (ијекавица)",
     "locale": "sr_RS.UTF-8@ije",
     "dir": "ltr"
   },
@@ -839,12 +611,6 @@
     "locale": "tr_TR.UTF-8",
     "dir": "ltr"
   },
-  "ts": {
-    "tag": "ts",
-    "name": "Xitsonga",
-    "locale": "ts_ZA.UTF-8",
-    "dir": "ltr"
-  },
   "tt": {
     "tag": "tt",
     "name": "татар",
@@ -893,23 +659,11 @@
     "locale": "wa_BE.UTF-8",
     "dir": "ltr"
   },
-  "xh": {
-    "tag": "xh",
-    "name": "IsiXhosa",
-    "locale": "xh_ZA.UTF-8",
-    "dir": "ltr"
-  },
   "yi": {
     "tag": "yi",
     "name": "ייִדיש",
     "locale": "yi_UA.UTF-8",
     "dir": "rtl"
-  },
-  "yo": {
-    "tag": "yo",
-    "name": "Èdè Yorùbá",
-    "locale": "yo_NG.UTF-8",
-    "dir": "ltr"
   },
   "zh_CN": {
     "tag": "zh-Hans-CN",
@@ -927,12 +681,6 @@
     "tag": "zh-Hant-TW",
     "name": "中文 (繁體, 台灣)",
     "locale": "zh_TW.UTF-8",
-    "dir": "ltr"
-  },
-  "zu": {
-    "tag": "zu",
-    "name": "isiZulu",
-    "locale": "zu_ZA.UTF-8",
     "dir": "ltr"
   }
 }

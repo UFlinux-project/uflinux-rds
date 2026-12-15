@@ -12,147 +12,148 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "دسترسی توسط سرور رد شد"
 
 msgid "Close the session"
-msgstr ""
+msgstr "بستن نشست"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "اتصال بسته شد."
 
 msgid "Connection error"
-msgstr ""
+msgstr "خطای اتصال"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "امکان بارگذاری کلاینت RDP وجود ندارد."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "امکان دسترسی به دروازه وجود ندارد"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "امکان شروع نشست RDP وجود ندارد."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "قطع ارتباط"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "تمام‌صفحه"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "دست‌به‌دست دادن دروازه ناموفق بود"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "اعتبارنامه‌ها نامعتبر است."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "پنجره مرورگر یافت نشد"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "بوم نشست یافت نشد"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "نمایش نشست یافت نشد"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "سند نشست یافت نشد"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "خطای شبکه. اتصال را بررسی کرده و دوباره تلاش کنید."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "ورود فعالی وجود ندارد. این صفحه را از صفحه ورود باز کنید."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
 msgstr "گذرواژه"
 
 msgid "Paste"
-msgstr ""
+msgstr "چسباندن"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "مذاکره پروتکل ناموفق بود"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "اتصال مجدد"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "میزکار دوردست"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "جلسه بسته شد"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "ارسال Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "ارسال متن کلیپ‌بورد محلی به میزکار"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "ذخیره‌سازی جلسه در دسترس نیست."
 
 msgid "Sign in"
-msgstr ""
+msgstr "ورود"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "ورود ناموفق بود."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "ورود در حال حاضر در دسترس نیست."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "در حال ورود…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "ورود ذخیره‌شده قابل خواندن نیست. دوباره وارد شوید."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "سرور ورود را رد کرد"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "جلسه پیش از شروع به پایان رسید."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"این مرورگر ذخیره‌سازی جلسه را مسدود می‌کند؛ ورود نمی‌تواند ادامه یابد."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "تغییر حالت تمام‌صفحه"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — نشست"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux میزکار دوردست"
 
 msgid "Username"
-msgstr ""
+msgstr "نام‌کاربری"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "نام‌کاربری و گذرواژه الزامی است."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "نام‌کاربری یا گذرواژه اشتباه است"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "توکن شما مصرف شده است، بنابراین بازگشت به معنای ورود مجدد است."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "کلیپ‌بورد به جلسه ارسال شد"
 
 msgid "connected"
-msgstr ""
+msgstr "اتصال برقرار شد"
 
 msgid "connecting"
-msgstr ""
+msgstr "در حال اتصال"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Ctrl+Alt+Del ارسال شد"
 
 msgid "disconnected"
-msgstr ""
+msgstr "قطع ارتباط"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "بریده‌ی دوردست آماده است — برای حفظ آن Ctrl+C را فشار دهید"

@@ -29,82 +29,102 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Gebruik: uflinux-rdsctl [OPTIES] <COMMAND>\n"
+"\n"
+"Commando's:\n"
+"  status               Samenvatting van configuratie, luisterstatus en register\n"
+"  sessions             Eén regel per actieve sessie\n"
+"  disconnect <id>      Eén sessie beëindigen\n"
+"  apply <file>         Een JSON-configuratie naar de broker sturen\n"
+"  enable               De dienst toevoegen aan het standaard runlevel\n"
+"  disable              De dienst verwijderen uit het standaard runlevel\n"
+"  start                De dienst nu starten\n"
+"  stop                 De dienst nu stoppen\n"
+"\n"
+"Opties:\n"
+"  --socket <path>      Besturingssocket (standaard $UFLINUX_RDS_CONTROL_SOCKET of\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Deze hulp tonen\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket heeft een pad nodig"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect heeft een sessie-id nodig"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply heeft een configuratiebestand nodig"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "configuratie toegepast"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker gaf geen status terug"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker gaf geen sessies terug"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Dienst"
 
 msgid "enabled"
-msgstr ""
+msgstr "ingeschakeld"
 
 msgid "disabled"
-msgstr ""
+msgstr "uitgeschakeld"
 
 msgid "running"
-msgstr ""
+msgstr "draait"
 
 msgid "stopped"
-msgstr ""
+msgstr "gestopt"
 
 msgid "listening"
-msgstr ""
+msgstr "luistert"
 
 msgid "closed"
-msgstr ""
+msgstr "gesloten"
 
 msgid "required"
-msgstr ""
+msgstr "verplicht"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "uit, alleen TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       uitgeschakeld"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Codecs"
 
 msgid "on"
-msgstr ""
+msgstr "aan"
 
 msgid "off"
-msgstr ""
+msgstr "uit"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sessies"
 
 msgid "Fault"
-msgstr ""
+msgstr "Storing"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker heeft de verbinding gesloten"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Beheer instellingen en sessies voor de externe bureaubladverbinding"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Voor het beheren van de externe bureaubladverbinding is "
+"beheerdersverificatie vereist"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Installeer het TLS-certificaat voor de externe bureaubladverbinding"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Voor het wijzigen van het certificaat voor de externe bureaubladverbinding "
+"is verificatie vereist"

@@ -29,81 +29,98 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Gebruik: uflinux-rdsctl [OPSIES] <COMMAND>\n"
+"\n"
+"Opdragte:\n"
+"  status               Opsomming van konfigurasie, luisteraar en lys\n"
+"  sessions             Een lyn per aktiewe sessie\n"
+"  disconnect <id>      Beëindig een sessie\n"
+"  apply <file>         Stuur 'n JSON konfigurasie na die makelaar\n"
+"  enable               Voeg die diens by die verstek-uitlegvlak\n"
+"  disable              Verwyder die diens van die verstek-uitlegvlak\n"
+"  start                Begin die diens nou\n"
+"  stop                 Stop die diens nou\n"
+"\n"
+"Opsies:\n"
+"  --socket <path>      Beheersokkel (verstek $UFLINUX_RDS_CONTROL_SOCKET of\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Vertoon hierdie hulp\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket benodig 'n pad"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect benodig 'n sessie-id"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply benodig 'n konfigurasie-lêer"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "konfigurasie toegepas"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "makelaar het geen toestand teruggegee nie"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "makelaar het geen sessies teruggegee nie"
 
 msgid "Service"
-msgstr ""
+msgstr "Diens"
 
 msgid "enabled"
-msgstr ""
+msgstr "geaktiveer"
 
 msgid "disabled"
-msgstr ""
+msgstr "gedeaktiveer"
 
 msgid "running"
-msgstr ""
+msgstr "loop"
 
 msgid "stopped"
-msgstr ""
+msgstr "gestop"
 
 msgid "listening"
-msgstr ""
+msgstr "luister"
 
 msgid "closed"
-msgstr ""
+msgstr "gesluit"
 
 msgid "required"
-msgstr ""
+msgstr "verpligtend"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "af, slegs TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       gedeaktiveer"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kodeks"
 
 msgid "on"
-msgstr ""
+msgstr "aan"
 
 msgid "off"
-msgstr ""
+msgstr "af"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sessies"
 
 msgid "Fault"
-msgstr ""
+msgstr "Fout"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "die makelaar het die verbinding gesluit"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Bestuur Afstandsbeskerming-instellings en -sessies"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "Beheerderverifikasie is nodig om Afstandsbeskerming te bestuur"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Installeer die Afstandsbeskerming-TLS-sertifikaat"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Verifikasie is nodig om die Afstandsbeskerming-sertifikaat te verander"

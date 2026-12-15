@@ -12,59 +12,59 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "სერვერმა წვდომა აკრძალა"
 
 msgid "Close the session"
-msgstr ""
+msgstr "სესიის დახურვა"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "კავშირი დაიხურა."
 
 msgid "Connection error"
-msgstr ""
+msgstr "კავშირის შეცდომა"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP კლიენტის ჩატვირთვა ვერ მოხერხდა."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "შეუძლებელია გეიტვეისთან კავშირის დამყარება"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP სესიის გაშვება ვერ მოხერხდა."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disconnect"
 msgstr "გათიშვა"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "მთლიანი ეკრანი"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "გეიტვეის ხელის მოკვრა ვერ მოხერხდა"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "არასწორი ავთენტიფიკაციის მონაცემები."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "ბრაუზერის ფანჯრის არარსებობა"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "სესიის კანვასის არარსებობა"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "სესიის დისპლეის არარსებობა"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "სესიის დოკუმენტის არარსებობა"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "სისტემის შეცდომა. შეამოწმეთ კავშირი და სცადეთ ხელახლა."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "აქტიური შესვლა არ არსებობს. გახსენით ეს გვერდი შესვლის ეკრანიდან."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -75,86 +75,86 @@ msgid "Paste"
 msgstr "ჩასმა"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "პროტოკოლის მოლაპარაკება ვერ მოხერხდა"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "კავშირის აღდგენა"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "დაშორებული სამუშაო მაგიდა"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "სესია დაიხურა"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del-ის გაგზავნა"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "ლოკალური ბუფერის ტექსტის გაგზავნა სამუშაო მაგიდაზე"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "სესიის შენახვა მიუწვდომელია."
 
 msgid "Sign in"
-msgstr ""
+msgstr "შესვლა"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "შესვლა ვერ მოხერხდა."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "შესვლა ამჟამად მიუწვდომელია."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "შესვლა…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "შენახული შესვლა წილადი არ არის. ხელახლა შეხვიდეთ."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "სერვერმა ლოგინი უარყო"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "სესია დასრულდა, სანამ დაიწყებოდა."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "ეს ბრაუზერი სესიის შენახვას ბლოკავს; შესვლა ვერ გაგრძელდება."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "მთლიანი ეკრანის ჩართვა/გამორთვა"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — სესია"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux დაშორებული სამუშაო მაგიდა"
 
 msgid "Username"
-msgstr ""
+msgstr "მომხმარებლის სახელი"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "მომხმარებლის სახელი და პაროლი აუცილებელია."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "არასწორი მომხმარებლის სახელი ან პაროლი"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "თქვენი ტოკენი გამოიყენა, ამიტომ დაბრუნება ნიშნავს ხელახლა შესვლას."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "ბუფერი სესიაში გაიგზავნა"
 
 msgid "connected"
-msgstr ""
+msgstr "დაკავშირებულია"
 
 msgid "connecting"
-msgstr ""
+msgstr "მიერთება"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Ctrl+Alt+Del გაიგზავნა"
 
 msgid "disconnected"
-msgstr ""
+msgstr "გათიშულია"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "დაშორებული ბუფერი მზადაა — დააჭირეთ Ctrl+C-ს, რომ შეინარჩუნოთ"

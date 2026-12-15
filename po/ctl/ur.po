@@ -31,79 +31,79 @@ msgid ""
 msgstr ""
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket کو ایک راستہ درکار ہے"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "ڈس کنیکٹ کو سیشن آئی ڈی درکار ہے"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "اپلائی کو کنفیگریشن فائل درکار ہے"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "کنفیگریشن لاگو ہو گئی"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "بروکر نے کوئی اسٹیٹ واپس نہیں کیا"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "بروکر نے کوئی سیشنز واپس نہیں کیے"
 
 msgid "Service"
-msgstr ""
+msgstr "سروس"
 
 msgid "enabled"
-msgstr ""
+msgstr "فعال"
 
 msgid "disabled"
-msgstr ""
+msgstr "غیر فعال"
 
 msgid "running"
-msgstr ""
+msgstr "چل رہا ہے"
 
 msgid "stopped"
-msgstr ""
+msgstr "رک گیا"
 
 msgid "listening"
-msgstr ""
+msgstr "سن رہا ہے"
 
 msgid "closed"
-msgstr ""
+msgstr "بند"
 
 msgid "required"
-msgstr ""
+msgstr "ضروری"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "بند، صرف TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "ویب:       غیر فعال"
 
 msgid "Codecs"
-msgstr ""
+msgstr "کوڈیکس"
 
 msgid "on"
-msgstr ""
+msgstr "چالو"
 
 msgid "off"
-msgstr ""
+msgstr "بند"
 
 msgid "Sessions"
-msgstr ""
+msgstr "سیشنز"
 
 msgid "Fault"
-msgstr ""
+msgstr "خرابی"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "بروکر نے کنکشن بند کر دیا"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "ریموٹ ڈیسک ٹاپ کی ترتیبات اور سیشنز کا انتظام کریں"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "ریموٹ ڈیسک ٹاپ کا انتظام کرنے کے لیے ایڈمنسٹریٹر کی توثیق ضروری ہے"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "ریموٹ ڈیسک ٹاپ TLS سرٹیفکیٹ انسٹال کریں"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "ریموٹ ڈیسک ٹاپ سرٹیفکیٹ تبدیل کرنے کے لیے توثیق ضروری ہے"

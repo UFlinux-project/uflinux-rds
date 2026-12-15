@@ -12,28 +12,28 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= 19 ? 0 : n % 10 == 1 && n % 100 != 11 ? 1 : 2);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Serveris atteica piekļuvi"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Aizvērt sesiju"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Savienojums aizvērts."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Savienojuma kļūda"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Neizdevās ielādēt RDP klientu."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Neizdevās izveidot savienojumu ar vārtiem"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Neizdevās sākt RDP sesiju."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disconnect"
@@ -44,28 +44,28 @@ msgid "Fullscreen"
 msgstr "Pilnekrāns"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Neizdevās veikt vārtu saskaņošanu"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Nederīgi pieteikšanās dati."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Nav pārlūka loga"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Nav sesijas platnes"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Nav sesijas displeja"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Nav sesijas dokumenta"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Tīkla kļūda. Pārbaudiet savienojumu un mēģiniet vēlreiz."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Nav aktīvas pieteikšanās. Atveriet šo lapu no pieteikšanās ekrāna."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -76,87 +76,88 @@ msgid "Paste"
 msgstr "Ielīmēt"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Neizdevās veikt protokola saskaņošanu"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Atjaunot savienojumu"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "Attālā darbvirsma"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SESIJA AIZVĒRTA"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Sūtīt Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Sūtīt lokālā starpliktuves tekstu uz darbvirsnu"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Sesijas uzglabāšana nav pieejama."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Pieteikties"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Pieteikšanās neizdevās."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Pieteikšanās šobrīd nav pieejama."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Notiek pieteikšanās…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Saglabātais pieteikšanās dati nav lasāmi. Pieteikties vēlreiz."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Serveris atteica pieteikšanos"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Sesija beidzās pirms tā sākās."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "Šis pārlūks bloķē sesijas uzglabāšanu; pieteikšanos nevar turpināt."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Pārslēgt pilnekrānu"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Sesija"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Attālā darbvirsma"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Lietotājvārds"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Lietotājvārds un parole ir obligāti."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Nepareizs lietotājvārds vai parole"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Jūsu žetons tika izmantots, tāpēc, lai atgrieztos, ir jāpiesakās vēlreiz."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "starpliktuve nosūtīta uz sesiju"
 
 msgid "connected"
-msgstr ""
+msgstr "savienots"
 
 msgid "connecting"
-msgstr ""
+msgstr "savieno"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Nosūtīts Ctrl+Alt+Del"
 
 msgid "disconnected"
-msgstr ""
+msgstr "atvienots"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "attālā starpliktuve ir gatava — nospiediet Ctrl+C, lai to saglabātu"

@@ -12,59 +12,59 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Akses ditolak oleh server"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Tutup sesi"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Koneksi ditutup."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Kesalahan koneksi"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Tidak dapat memuat klien RDP."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Tidak dapat mencapai gateway"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Tidak dapat memulai sesi RDP."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disconnect"
 msgstr "Putuskan"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Layar Penuh"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Gagal melakukan handshake gateway"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Kredensial tidak valid."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Jendela browser tidak ada"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Kanvas sesi tidak ada"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Tampilan sesi tidak ada"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Dokumen sesi tidak ada"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Kesalahan jaringan. Periksa koneksi dan coba lagi."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Tidak ada masuk aktif. Buka halaman ini dari layar login."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -75,86 +75,87 @@ msgid "Paste"
 msgstr "Tempel"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Gagal negosiasi protokol"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Hubungkan Ulang"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "Destop Jauh"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SESI DITUTUP"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Kirim Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Kirim teks papan klip lokal ke destop"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Penyimpanan sesi tidak tersedia."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Masuk"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Gagal masuk."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Masuk tidak tersedia saat ini."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Sedang masuk…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Data masuk yang disimpan tidak dapat dibaca. Masuk lagi."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Server menolak login"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Sesi berakhir sebelum dimulai."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Peramban ini memblokir penyimpanan sesi; masuk tidak dapat dilanjutkan."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Beralih ke layar penuh"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Sesi"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Destop Jauh"
 
 msgid "Username"
-msgstr ""
+msgstr "Nama Pengguna"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Nama pengguna dan kata sandi wajib diisi."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Nama pengguna atau kata sandi salah"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "Token Anda telah digunakan, jadi kembali berarti harus masuk lagi."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "papan klip dikirim ke sesi"
 
 msgid "connected"
-msgstr ""
+msgstr "Terhubung"
 
 msgid "connecting"
-msgstr ""
+msgstr "Menghubungkan"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del dikirim"
 
 msgid "disconnected"
-msgstr ""
+msgstr "Terputus"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "Papan klip jarak jauh siap — tekan Ctrl+C untuk menyimpannya"

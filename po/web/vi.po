@@ -12,58 +12,58 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Bị từ chối truy cập bởi máy chủ"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Đóng phiên"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Đã đóng kết nối."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Lỗi kết nối"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Không thể tải client RDP."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Không thể kết nối đến cổng"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Không thể khởi động phiên RDP."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Ngắt kết nối"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Toàn màn hình"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Thất bại trong bắt tay cổng"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Thông tin xác thực không hợp lệ."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Thiếu cửa sổ trình duyệt"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Thiếu canvas phiên"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Thiếu màn hình hiển thị phiên"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Thiếu tài liệu phiên"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Lỗi mạng. Kiểm tra kết nối và thử lại."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Không có đăng nhập hoạt động. Mở trang này từ màn hình đăng nhập."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -74,86 +74,88 @@ msgid "Paste"
 msgstr "Dán"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Thất bại trong đàm phán giao thức"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Kết nối lại"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "Điều khiển Desktop từ xa"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "PHIÊN ĐÃ ĐÓNG"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Gửi Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Gửi văn bản từ bảng nhớ tạm cục bộ đến desktop"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Bộ nhớ lưu trữ phiên không khả dụng."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Đăng nhập"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Đăng nhập thất bại."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Đăng nhập hiện không khả dụng."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Đang đăng nhập…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Dữ liệu đăng nhập đã lưu không thể đọc được. Hãy đăng nhập lại."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Máy chủ từ chối đăng nhập"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Phiên đã kết thúc trước khi bắt đầu."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Trình duyệt này chặn bộ nhớ lưu trữ phiên; không thể tiếp tục đăng nhập."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Chuyển sang toàn màn hình"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Phiên"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Điều khiển Desktop từ xa"
 
 msgid "Username"
-msgstr ""
+msgstr "Tên người dùng"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Tên người dùng và mật khẩu là bắt buộc."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Tên người dùng hoặc mật khẩu sai"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Token của bạn đã được sử dụng, do đó quay lại sẽ yêu cầu đăng nhập lại."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "bảng nhớ tạm đã gửi đến phiên"
 
 msgid "connected"
-msgstr ""
+msgstr "Đã kết nối"
 
 msgid "connecting"
-msgstr ""
+msgstr "Đang kết nối"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Đã gửi ctrl-alt-del"
 
 msgid "disconnected"
-msgstr ""
+msgstr "Đã ngắt kết nối"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "Bộ nhớ tạm từ xa sẵn sàng — nhấn Ctrl+C để giữ lại"

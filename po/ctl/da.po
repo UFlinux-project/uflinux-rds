@@ -29,82 +29,99 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Brug: uflinux-rdsctl [VALG] <COMMAND>\n"
+"\n"
+"Kommandoer:\n"
+"  status               Konfiguration, lytter og rollelisteopsummering\n"
+"  sessions             Én linje pr. aktiv session\n"
+"  disconnect <id>      Afslut én session\n"
+"  apply <file>         Udpus en JSON-konfiguration til brokeren\n"
+"  enable               Tilføj tjenesten til det forudvalgte kørselsniveau\n"
+"  disable              Fjern tjenesten fra det forudvalgte kørselsniveau\n"
+"  start                Start tjenesten nu\n"
+"  stop                 Stop tjenesten nu\n"
+"\n"
+"Valg:\n"
+"  --socket <path>      Kontrolsocket (standard $UFLINUX_RDS_CONTROL_SOCKET eller\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Vis denne hjælp\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket kræver en sti"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect kræver en sessions-id"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply kræver en konfigurationsfil"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "konfiguration anvendt"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "brokeren returnerede ingen tilstand"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "brokeren returnerede ingen sessioner"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Tjeneste"
 
 msgid "enabled"
-msgstr ""
+msgstr "aktiveret"
 
 msgid "disabled"
-msgstr ""
+msgstr "deaktiveret"
 
 msgid "running"
-msgstr ""
+msgstr "kører"
 
 msgid "stopped"
-msgstr ""
+msgstr "stoppet"
 
 msgid "listening"
-msgstr ""
+msgstr "lytter"
 
 msgid "closed"
-msgstr ""
+msgstr "lukket"
 
 msgid "required"
-msgstr ""
+msgstr "krævet"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "fra, kun TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       deaktiveret"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Codecs"
 
 msgid "on"
-msgstr ""
+msgstr "til"
 
 msgid "off"
-msgstr ""
+msgstr "fra"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sessioner"
 
 msgid "Fault"
-msgstr ""
+msgstr "Fejl"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker lukkede forbindelsen"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Administrer indstillinger og sessioner for fjernskærm"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Administratorautentificering er påkrævet for at administrere fjernskærm"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Installer TLS-certifikatet til fjernskærm"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Autentificering er påkrævet for at ændre certifikatet til fjernskærm"

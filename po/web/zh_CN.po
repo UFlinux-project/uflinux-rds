@@ -12,59 +12,59 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "服务器拒绝访问"
 
 msgid "Close the session"
 msgstr "关闭会话"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "连接已关闭。"
 
 msgid "Connection error"
-msgstr ""
+msgstr "连接错误"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "无法加载 RDP 客户端。"
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "无法连接到网关"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "无法启动 RDP 会话。"
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disconnect"
 msgstr "断开连接"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "全屏"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "网关握手失败"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "凭据无效。"
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "缺少浏览器窗口"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "缺少会话画布"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "缺少会话显示"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "缺少会话文档"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "网络错误。请检查连接并重试。"
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "没有活动的登录。请从登录屏幕打开此页面。"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -75,87 +75,87 @@ msgid "Paste"
 msgstr "粘贴"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "协议协商失败"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "重新连接"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "远程桌面"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "会话已关闭"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "发送 Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "将本地剪贴板文本发送到桌面"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "会话存储不可用。"
 
 msgid "Sign in"
 msgstr "登录"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "登录失败。"
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "当前无法登录。"
 
 msgid "Signing in…"
-msgstr ""
+msgstr "正在登录…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "已保存的登录信息无法读取。请重新登录。"
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "服务器拒绝了登录请求"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "会话在启动前已结束。"
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "此浏览器阻止会话存储；无法继续登录。"
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "切换全屏"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — 会话"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux 远程桌面"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "用户名"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "必须提供用户名和密码。"
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "用户名或密码错误"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "您的令牌已使用，返回时需重新登录。"
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "剪贴板已发送至会话"
 
 msgid "connected"
-msgstr ""
+msgstr "已连接"
 
 msgid "connecting"
-msgstr ""
+msgstr "正在连接"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "已发送 Ctrl+Alt+Del"
 
 msgid "disconnected"
-msgstr ""
+msgstr "已断开连接"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "远程剪贴板已就绪 — 按 Ctrl+C 保留"

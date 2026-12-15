@@ -12,59 +12,59 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "সার্ভার দ্বারা অ্যাক্সেস প্রত্যাখ্যাত"
 
 msgid "Close the session"
-msgstr ""
+msgstr "সেশন বন্ধ করুন"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "সংযোগ বন্ধ হয়েছে।"
 
 msgid "Connection error"
-msgstr ""
+msgstr "সংযোগ ত্রুটি"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP ক্লায়েন্ট লোড করা যায়নি।"
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "গেটওয়েতে পৌঁছানো যায়নি"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP সেশন শুরু করা যায়নি।"
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disconnect"
 msgstr "সংযোগ বিচ্ছিন্ন করুন"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "ফুলস্ক্রিন"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "গেটওয়ে হ্যান্ডশেক ব্যর্থ হয়েছে"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "অবৈধ ক্রেডেনশিয়াল।"
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "ব্রাউজার উইন্ডো অনুপস্থিত"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "সেশন ক্যানভাস অনুপস্থিত"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "সেশন ডিসপ্লে অনুপস্থিত"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "সেশন ডকুমেন্ট অনুপস্থিত"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "নেটওয়ার্ক ত্রুটি। সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।"
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "কোনো সক্রিয় সাইন-ইন নেই। লগইন স্ক্রিন থেকে এই পেজটি খুলুন।"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -75,86 +75,86 @@ msgid "Paste"
 msgstr "প্রতিলেপন"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "প্রোটোকল নেগোসিয়েশন ব্যর্থ হয়েছে"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "পুনরায় সংযোগ করুন"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "রিমোট ডেস্কটপ"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "সেশন বন্ধ হয়েছে"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del পাঠান"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "লোকাল ক্লিপবোর্ডের টেক্সট ডেস্কটপে পাঠান"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "সেশন স্টোরেজ উপলব্ধ নয়।"
 
 msgid "Sign in"
-msgstr ""
+msgstr "সাইন ইন করুন"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "সাইন-ইন ব্যর্থ হয়েছে।"
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "এই মুহূর্তে সাইন-ইন উপলব্ধ নয়।"
 
 msgid "Signing in…"
-msgstr ""
+msgstr "সাইন ইন করা হচ্ছে…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "সংরক্ষিত সাইন-ইন পড়া যাচ্ছে না। আবার সাইন ইন করুন।"
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "সার্ভার লগইন প্রত্যাখ্যান করেছে"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "সেশন শুরু হওয়ার আগেই শেষ হয়ে গেছে।"
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "এই ব্রাউজার সেশন স্টোরেজ ব্লক করে; সাইন-ইন চালিয়ে যাওয়া সম্ভব নয়।"
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "ফুলস্ক্রিন টগল করুন"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — সেশন"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux রিমোট ডেস্কটপ"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "ব্যবহারকারীর নাম"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "ব্যবহারকারীর নাম এবং পাসওয়ার্ড আবশ্যক।"
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "ভুল ব্যবহারকারীর নাম বা পাসওয়ার্ড"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "আপনার টোকেন ব্যবহৃত হয়ে গেছে, তাই ফিরে আসার অর্থ আবার সাইন ইন করা।"
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "ক্লিপবোর্ড সেশনে পাঠানো হয়েছে"
 
 msgid "connected"
-msgstr ""
+msgstr "সংযুক্ত"
 
 msgid "connecting"
-msgstr ""
+msgstr "সংযোগ স্থাপন হচ্ছে"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Ctrl+Alt+Del পাঠানো হয়েছে"
 
 msgid "disconnected"
-msgstr ""
+msgstr "সংযোগ বিচ্ছিন্ন হয়েছে"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "রিমোট ক্লিপবোর্ড প্রস্তুত — এটি রাখতে Ctrl+C চাপুন"

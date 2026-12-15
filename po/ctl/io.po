@@ -29,81 +29,99 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Uzulo: uflinux-rdsctl [OPCI] <COMMAND>\n"
+"\n"
+"Komandi:\n"
+"  status               Sumaro di konfiguro, auskultilo e rostro\n"
+"  sessions             Un lineo por vivo-sesio\n"
+"  disconnect <id>      Finar un sesio\n"
+"  apply <file>         Pushar JSON konfiguro a la broker\n"
+"  enable               Adosar la servajo a la defalta exekto-nivo\n"
+"  disable              Forar la servajo de la defalta exekto-nivo\n"
+"  start                Komencar la servajo nun\n"
+"  stop                 Haltar la servajo nun\n"
+"\n"
+"Opci:\n"
+"  --socket <path>      Kontrola soklo (defalte $UFLINUX_RDS_CONTROL_SOCKET o\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Montrar ca helpo\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket bezonas voyo"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect bezonas sesio-id"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply bezonas konfiguro-dosiero"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "konfiguro aplikata"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker ne retornis stato"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker ne retornis sesii"
 
 msgid "Service"
-msgstr ""
+msgstr "Servajo"
 
 msgid "enabled"
-msgstr ""
+msgstr "aktiva"
 
 msgid "disabled"
-msgstr ""
+msgstr "neaktiva"
 
 msgid "running"
-msgstr ""
+msgstr "exektesanta"
 
 msgid "stopped"
-msgstr ""
+msgstr "haltata"
 
 msgid "listening"
-msgstr ""
+msgstr "auskultanta"
 
 msgid "closed"
-msgstr ""
+msgstr "fermata"
 
 msgid "required"
-msgstr ""
+msgstr "necesita"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "extera, nur TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       neaktiva"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kodeki"
 
 msgid "on"
-msgstr ""
+msgstr "en"
 
 msgid "off"
-msgstr ""
+msgstr "extera"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sesioni"
 
 msgid "Fault"
-msgstr ""
+msgstr "Falo"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "la broker fermezis la konekto"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Administrar la setagi e sesioni di la Remote Desktop"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Administradoro-identifikado esas necesa por administrar la Remote Desktop"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Instalar la TLS-certifikato di la Remote Desktop"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Identifikado esas necesa por chanjar la certifikato di la Remote Desktop"

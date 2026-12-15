@@ -29,82 +29,102 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Използване: uflinux-rdsctl [ОПЦИИ] <COMMAND>\n"
+"\n"
+"Команди:\n"
+"  status               Обобщение на конфигурацията, слушателя и списъка\n"
+"  sessions             По един ред за всяка активна сесия\n"
+"  disconnect <id>      Приключване на една сесия\n"
+"  apply <file>         Изпращане на JSON конфигурация към брокера\n"
+"  enable               Добавяне на услугата в нивото по подразбиране\n"
+"  disable              Премахване на услугата от нивото по подразбиране\n"
+"  start                Стартиране на услугата сега\n"
+"  stop                 Спиране на услугата сега\n"
+"\n"
+"Опции:\n"
+"  --socket <path>      Контролен сокет (по подразбиране $UFLINUX_RDS_CONTROL_SOCKET или\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Показване на тази помощ\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket изисква път"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect изисква идентификатор на сесия"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply изисква файл с конфигурация"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "конфигурацията е приложена"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "брокерът не върна състояние"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "брокерът не върна сесии"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Услуга"
 
 msgid "enabled"
-msgstr ""
+msgstr "активирана"
 
 msgid "disabled"
-msgstr ""
+msgstr "деактивирана"
 
 msgid "running"
-msgstr ""
+msgstr "работеща"
 
 msgid "stopped"
-msgstr ""
+msgstr "спряна"
 
 msgid "listening"
-msgstr ""
+msgstr "слуша"
 
 msgid "closed"
-msgstr ""
+msgstr "затворена"
 
 msgid "required"
-msgstr ""
+msgstr "изисквана"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "изключена, само TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Уеб:       деактивиран"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Кодеци"
 
 msgid "on"
-msgstr ""
+msgstr "включена"
 
 msgid "off"
-msgstr ""
+msgstr "изключена"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Сесии"
 
 msgid "Fault"
-msgstr ""
+msgstr "Състояние на неизправност"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "брокерът затвори връзката"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Управление на настройките и сесиите на отдалечената работна среда"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"За управление на отдалечената работна среда е необходима автентикация на "
+"администратор"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Инсталиране на TLS сертификата за отдалечената работна среда"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"За промяна на сертификата за отдалечената работна среда е необходима "
+"автентикация"

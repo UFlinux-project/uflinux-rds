@@ -12,59 +12,61 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n == 0 || n != 1 && n % 100 >= 1 && n % 100 <= 19 ? 1 : 2);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Acces refuzat de server"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Închide sesiunea"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Conexiune închisă."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Eroare de conexiune"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Nu s-a putut încărca clientul RDP."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Nu s-a putut atinge poarta de acces"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Nu s-a putut porni sesiunea RDP."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disconnect"
 msgstr "Deconectează"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Ecran complet"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Negocierea poartei de acces a eșuat"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Credențiale nevalide."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Fereastră de browser lipsă"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Canvas de sesiune lipsă"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Afișaj de sesiune lipsă"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Document de sesiune lipsă"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Eroare de rețea. Verificați conexiunea și încercați din nou."
 
 msgid "No active sign-in. Open this page from the login screen."
 msgstr ""
+"Nicio autentificare activă. Deschideți această pagină din ecranul de "
+"autentificare."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -75,86 +77,88 @@ msgid "Paste"
 msgstr "Lipește"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Negocierea protocolului a eșuat"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Reconectare"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Calculator la distanță"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "ȘEDINȚĂ ÎNCHISĂ"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Trimite Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Trimite textul din clipboard local către calculatorul la distanță"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Stocarea sesiunii nu este disponibilă."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Autentificare"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Autentificarea a eșuat."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Autentificarea nu este disponibilă în acest moment."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Se autentifică…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Autentificarea stocată nu poate fi citită. Autentificați-vă din nou."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Serverul a refuzat autentificarea"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Sesiunea s-a încheiat înainte de a începe."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Acest browser blochează stocarea sesiunii; autentificarea nu poate continua."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Comută pe ecran complet"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Sesiune"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Calculator la distanță"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Nume de utilizator"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Numele de utilizator și parola sunt obligatorii."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Nume de utilizator sau parolă incorectă"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Tokenul dvs. a fost consumat, deci revenirea implică o nouă autentificare."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "clipboard trimis către sesiune"
 
 msgid "connected"
-msgstr ""
+msgstr "conectat"
 
 msgid "connecting"
-msgstr ""
+msgstr "se conectează"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del trimis"
 
 msgid "disconnected"
-msgstr ""
+msgstr "deconectat"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "clipboard la distanță pregătit — apăsați Ctrl+C pentru a-l păstra"

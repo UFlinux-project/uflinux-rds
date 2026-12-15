@@ -12,148 +12,149 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Akses ditolak oleh pelayan"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Tutup sesi"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Sambungan ditutup."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Ralat sambungan"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Gagal memuatkan klien RDP."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Gagal mencapai gerbang"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Gagal memulakan sesi RDP."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disconnect"
 msgstr "Putuskan"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Skrin penuh"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Gagal pertukaran gerbang"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Kredensial tidak sah."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Tetingkap pelayar hilang"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Kanvas sesi hilang"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Paparan sesi hilang"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Dokumen sesi hilang"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Ralat rangkaian. Semak sambungan dan cuba lagi."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Tiada log masuk aktif. Buka halaman ini daripada skrin log masuk."
 
 msgid "Password"
-msgstr ""
+msgstr "Kata laluan"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Paste"
 msgstr "Tampal"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Gagal rundingan protokol"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Sambung semula"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Meja Kerja Jauh"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SESI DITUTUP"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Hantar Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Hantar teks papan keratan tempatan ke meja kerja"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Storan sesi tidak tersedia."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Log masuk"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Log masuk gagal."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Log masuk tidak tersedia buat masa ini."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Sedang log masuk…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Log masuk tersimpan tidak boleh dibaca. Log masuk sekali lagi."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Pelayan menolak log masuk"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Sesi berakhir sebelum ia bermula."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "Pelayar ini menyekat storan sesi; log masuk tidak dapat diteruskan."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Togol skrin penuh"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Sesi"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Meja Kerja Jauh"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Namapengguna"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Namapengguna dan kata laluan diperlukan."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Namapengguna atau kata laluan salah"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Token anda telah digunakan, jadi kembali bermakna log masuk sekali lagi."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "papan keratan dihantar ke sesi"
 
 msgid "connected"
-msgstr ""
+msgstr "disambungkan"
 
 msgid "connecting"
-msgstr ""
+msgstr "menyambung"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del dihantar"
 
 msgid "disconnected"
-msgstr ""
+msgstr "terputus"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "papan keratan jauh sedia — tekan Ctrl+C untuk menyimpannya"

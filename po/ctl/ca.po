@@ -29,82 +29,100 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Ús: uflinux-rdsctl [OPCIONS] <COMMAND>\n"
+"\n"
+"Ordres:\n"
+"  status               Resum de la configuració, l'escolta i la llista\n"
+"  sessions             Una línia per a cada sessió activa\n"
+"  disconnect <id>      Finalitza una sessió\n"
+"  apply <file>         Empenta una configuració JSON al broker\n"
+"  enable               Afegeix el servei al nivell d'execució predeterminat\n"
+"  disable              Elimina el servei del nivell d'execució predeterminat\n"
+"  start                Inicia el servei ara\n"
+"  stop                 Atura el servei ara\n"
+"\n"
+"Opcions:\n"
+"  --socket <path>      Socket de control (predeterminat $UFLINUX_RDS_CONTROL_SOCKET o\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Mostra aquesta ajuda\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket necessita una ruta"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect necessita un identificador de sessió"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply necessita un fitxer de configuració"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "configuració aplicada"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "el broker no ha retornat cap estat"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "el broker no ha retornat cap sessió"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Servei"
 
 msgid "enabled"
-msgstr ""
+msgstr "habilitat"
 
 msgid "disabled"
-msgstr ""
+msgstr "deshabilitat"
 
 msgid "running"
-msgstr ""
+msgstr "en execució"
 
 msgid "stopped"
-msgstr ""
+msgstr "aturat"
 
 msgid "listening"
-msgstr ""
+msgstr "escoltant"
 
 msgid "closed"
-msgstr ""
+msgstr "tancat"
 
 msgid "required"
-msgstr ""
+msgstr "obligatori"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "desactivat, només TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       deshabilitat"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Còdecs"
 
 msgid "on"
-msgstr ""
+msgstr "activat"
 
 msgid "off"
-msgstr ""
+msgstr "desactivat"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sessions"
 
 msgid "Fault"
-msgstr ""
+msgstr "Avaria"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "el broker ha tancat la connexió"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Gestiona la configuració i les sessions d'escriptori remot"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Es requereix autenticació d'administrador per gestionar l'escriptori remot"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Instal·la el certificat TLS de l'escriptori remot"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Es requereix autenticació per canviar el certificat de l'escriptori remot"

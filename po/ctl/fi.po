@@ -29,82 +29,98 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Käyttö: uflinux-rdsctl [VALINNAT] <COMMAND>\n"
+"\n"
+"Komennot:\n"
+"  status               Asetusten, kuuntelijan ja luettelon yhteenveto\n"
+"  sessions             Yksi rivi per aktiivinen istunto\n"
+"  disconnect <id>      Päättää yhden istunnon\n"
+"  apply <file>         Lähetä JSON-asetukset välittäjälle\n"
+"  enable               Lisää palvelun oletusajantasolle\n"
+"  disable              Poista palvelu oletusajantasolta\n"
+"  start                Käynnistä palvelu nyt\n"
+"  stop                 Pysäytä palvelu nyt\n"
+"\n"
+"Valinnat:\n"
+"  --socket <path>      Ohjauslohkot (oletus $UFLINUX_RDS_CONTROL_SOCKET tai\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Näytä tämä ohje\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket vaatii polun"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect vaatii istunnon tunnisteen"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply vaatii asetustiedoston"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "asetukset sovellettu"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "välittäjä ei palauttanut tilaa"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "välittäjä ei palauttanut istuntoja"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Palvelu"
 
 msgid "enabled"
-msgstr ""
+msgstr "käytössä"
 
 msgid "disabled"
-msgstr ""
+msgstr "pois käytöstä"
 
 msgid "running"
-msgstr ""
+msgstr "ajossa"
 
 msgid "stopped"
-msgstr ""
+msgstr "pysäytetty"
 
 msgid "listening"
-msgstr ""
+msgstr "kuuntelee"
 
 msgid "closed"
-msgstr ""
+msgstr "suljettu"
 
 msgid "required"
-msgstr ""
+msgstr "pakollinen"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "pois, vain TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       pois käytöstä"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Koodikot"
 
 msgid "on"
-msgstr ""
+msgstr "päällä"
 
 msgid "off"
-msgstr ""
+msgstr "pois"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Istunnot"
 
 msgid "Fault"
-msgstr ""
+msgstr "Vika"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "välittäjä sulki yhteyden"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Hallitse etätyöpöydän asetuksia ja istuntoja"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "Etätyöpöydän hallintaan tarvitaan järjestelmänvalvojan todennus"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Asenna etätyöpöydän TLS-sertifikaatti"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Etätyöpöydän sertifikaatin vaihtamiseen tarvitaan todennus"

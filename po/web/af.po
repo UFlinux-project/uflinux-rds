@@ -12,59 +12,61 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Toegang geweier deur die bediener"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Sluit die sessie"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Verbinding gesluit."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Verbindingsfout"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Kon nie die RDP-kliënt laai nie."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Kon nie die poort bereik nie"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Kon nie die RDP-sessie begin nie."
 
 msgid "Ctrl Alt Del"
-msgstr ""
+msgstr "Ctrl Alt Del"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Disconnect"
 msgstr "Ontkoppel"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Volledige skerm"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Poort-handdruk het misluk"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Ongeldige inlogdata."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Blaaiervenster ontbreek"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Sessiekanvas ontbreek"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Sessievertoning ontbreek"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Sessiedokument ontbreek"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Netwerkfout. Kontroleer die verbinding en probeer weer."
 
 msgid "No active sign-in. Open this page from the login screen."
 msgstr ""
+"Geen aktiewe aanmelding nie. Maak hierdie bladsy vanaf die aanmeldingskerm "
+"oop."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -75,86 +77,88 @@ msgid "Paste"
 msgstr "Plak"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Protokool-onderhandeling het misluk"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Herstel verbinding"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Afgeleë bureaublad"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SESSIE GESLUIT"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Stuur Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Stuur plaaslike knipbordteks na die bureaublad"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Sessie-opberging is nie beskikbaar nie."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Teken aan"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Aanmelding het misluk."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Aanmelding is tans nie beskikbaar nie."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Teken aan…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Gestoorde aanmelding is onleesbaar. Teken weer aan."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Die bediener het die aanmelding geweier"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Die sessie het geëindig voordat dit begin het."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Hierdie blaaier blokkeer sessie-opberging; aanmelding kan nie voortgaan nie."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Wissel na volskerm"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Sessie"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Afgeleë bureaublad"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Gebruikernaam"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Gebruikernaam en wagwoord is vereis."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Verkeerde gebruikernaam of wagwoord"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"U token is gebruik, dus beteken dit om terug te kom dat u weer moet aanmeld."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "knipbord na sessie gestuur"
 
 msgid "connected"
-msgstr ""
+msgstr "gekonnekteer"
 
 msgid "connecting"
-msgstr ""
+msgstr "konnekteer"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "Ctrl-Alt-Del gestuur"
 
 msgid "disconnected"
-msgstr ""
+msgstr "ontkoppel"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "afgeleë knipbord gereed — druk Ctrl+C om dit te behou"

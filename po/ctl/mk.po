@@ -29,82 +29,102 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Користење: uflinux-rdsctl [ОПЦИИ] <COMMAND>\n"
+"\n"
+"Команди:\n"
+"  status               Резиме на конфигурација, слушач и список\n"
+"  sessions             Една линија за секоја активна сесија\n"
+"  disconnect <id>      Прекинување на една сесија\n"
+"  apply <file>         Исфрлање на JSON конфигурација до брокерот\n"
+"  enable               Додавање на услугата во основното ниво на покривање\n"
+"  disable              Отстранување на услугата од основното ниво на покривање\n"
+"  start                Покривање на услугата сега\n"
+"  stop                 Зауставување на услугата сега\n"
+"\n"
+"Опции:\n"
+"  --socket <path>      Контролен сокет (основно $UFLINUX_RDS_CONTROL_SOCKET или\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Прикажи ја оваа помош\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket бара патека"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "откачувањето бара ID на сесија"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply бара датотека за конфигурација"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "конфигурацијата е применета"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "брокерот врати без состојба"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "брокерот врати без сесии"
 
 msgid "Service"
-msgstr ""
+msgstr "Услуга"
 
 msgid "enabled"
-msgstr ""
+msgstr "возможна"
 
 # Matched against installed GNOME translation catalogs.
 msgid "disabled"
 msgstr "оневозможена"
 
 msgid "running"
-msgstr ""
+msgstr "работи"
 
 msgid "stopped"
-msgstr ""
+msgstr "заустаната"
 
 msgid "listening"
-msgstr ""
+msgstr "слуша"
 
 msgid "closed"
-msgstr ""
+msgstr "затворена"
 
 msgid "required"
-msgstr ""
+msgstr "потребна"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "исклучена, само TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Веб:       оневозможена"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Кодери"
 
 msgid "on"
-msgstr ""
+msgstr "вклучена"
 
 msgid "off"
-msgstr ""
+msgstr "исклучена"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Сесии"
 
 msgid "Fault"
-msgstr ""
+msgstr "Грешка"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "брокерот ја затвори врската"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Управување со поставките и сесиите на далечинска работна површина"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"За управување со далечинска работна површина е потребна аутентикација на "
+"администратор"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Инсталирајте го TLS сертификатот за далечинска работна површина"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"За промена на сертификатот за далечинска работна површина е потребна "
+"аутентикација"
