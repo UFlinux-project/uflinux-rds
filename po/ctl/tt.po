@@ -29,81 +29,98 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Куллану: uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"Командалар:\n"
+"  status               Конфигурация, тыңлаучы һәм ростер кыскача мәгълүматы\n"
+"  sessions             Һәр туры эфир сессиясе өчен бер юл\n"
+"  disconnect <id>      Бер сессияне туктату\n"
+"  apply <file>         JSON конфигурациясен брокерга җибәр\n"
+"  enable               Хезмәтне гадәти ранлевелгә өстә\n"
+"  disable              Хезмәтне гадәти ранлевелдән ал\n"
+"  start                Хезмәтне хәзер эшләтеп җибәр\n"
+"  stop                 Хезмәтне хәзер туктат\n"
+"\n"
+"Вариантлар:\n"
+"  --socket <path>      Идарә оясы (стандарт $UFLINUX_RDS_CONTROL_SOCKET яки\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Бу ярдәмне күрсәт\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket юл таләп итә"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect сессия ID-сын таләп итә"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply конфигурация файлын таләп итә"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "конфигурация кулланылды"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker бернинди халәт тә кайтармады"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker бернинди сессияләр дә кайтармады"
 
 msgid "Service"
-msgstr ""
+msgstr "Хезмәт"
 
 msgid "enabled"
-msgstr ""
+msgstr "эшләтелде"
 
 msgid "disabled"
-msgstr ""
+msgstr "бетерелгән"
 
 msgid "running"
-msgstr ""
+msgstr "эшли"
 
 msgid "stopped"
-msgstr ""
+msgstr "туктатылды"
 
 msgid "listening"
-msgstr ""
+msgstr "тыңлый"
 
 msgid "closed"
-msgstr ""
+msgstr "ябылды"
 
 msgid "required"
-msgstr ""
+msgstr "кирәк"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "сүндерелгән, TLS гына"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Веб:       бетерелгән"
 
 msgid "Codecs"
 msgstr "Кодеклар"
 
 msgid "on"
-msgstr ""
+msgstr "кабызылган"
 
 msgid "off"
-msgstr ""
+msgstr "сүнгән"
 
 msgid "Sessions"
 msgstr "Сессияләр"
 
 msgid "Fault"
-msgstr ""
+msgstr "хата"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "брокер тоташуны япты"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Ерак эш өстәленең көйләүләрен һәм сессияләрен идарә итү"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Ерак эш өстәлен идарә итү өчен администратор аутентификациясе таләп ителә"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Ерак эш өстәле TLS сертификатын урнаштыру"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Ерак эш өстәле сертификатын үзгәртү өчен аутентификация таләп ителә"

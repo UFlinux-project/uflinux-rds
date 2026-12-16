@@ -12,145 +12,151 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Gelitaanka waxaa diiday server-ka"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Xidh kalfadhiga"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Xiriirka waa la xidhay."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Khalad xiriir"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Ma la soo dejisan karin macmiilka RDP."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Ma gaari karin gateway-ka"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Ma bilaabi karin kalfadhiga RDP."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Ka gooy xiriirka"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Shaashad buuxda"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Isku-xirka gateway-ka wuu guuldarraystay"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Aqoonsiga aan sax ahayn."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Daaqadda browser-ka ma jirto"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Canvas-ka kalfadhiga ma jiro"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Bandhigga kalfadhiga maqan"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Dukumeentiga kalfadhiga maqan"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Khalad shabakadeed. Hubi xiriirka oo dib isku day."
 
 msgid "No active sign-in. Open this page from the login screen."
 msgstr ""
+"Ma jiro gelitaan firfircoon. Fur boggan ka soo bilaabashada shaashadda "
+"gelitaanka."
 
 msgid "Password"
-msgstr ""
+msgstr "Erayga sirta ah"
 
 msgid "Paste"
-msgstr ""
+msgstr "Ku dheji"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Wada-heshiinta borotokoolka way fashilantay"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Mar kale ku xir"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Desktop-ka Fog"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "KALFADHIIGA WAA XIRAN"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Dir Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "U dir qoraalka clipboard-ka maxalliga ah desktop-ka"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Kaydinta kalfadhiga lama heli karo."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Gal"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Gelitaanku wuu fashilay."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Gelitaanku hadda ma heli karo."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Gelitaan la sameynayo…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Gelitaanka kaydsan lama akhriyi karo. Mar kale gal."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Server-ku wuu diiday gelitaanka"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Kalfadhigii wuu dhammaaday ka hor inta aanu bilaaban."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Browser-kani wuxuu xannibaa kaydinta kalfadhiga; gelitaanku ma sii socon "
+"karo."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Beddel shaashadda buuxda"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Kalfadhi"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Desktop Fog"
 
 msgid "Username"
-msgstr ""
+msgstr "Magaca isticmaalaha"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Magaca isticmaalaha iyo erayga sirta ah ayaa loo baahan yahay."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Magaca isticmaalaha ama erayga sirta ah waa qaldan"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Token-kaaga waa la isticmaalay, sidaas darteed soo noqoshadu waxay ka dhigan"
+" tahay in mar kale la galo."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "clipboard-ka loo diray kalfadhiga"
 
 msgid "connected"
-msgstr ""
+msgstr "isku xiran"
 
 msgid "connecting"
-msgstr ""
+msgstr "isku xiraya"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del la diray"
 
 msgid "disconnected"
-msgstr ""
+msgstr "go'ay isku xirka"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "clipboard-ka fog diyaar — riix Ctrl+C si aad u ilaaliso"

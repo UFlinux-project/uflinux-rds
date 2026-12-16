@@ -29,81 +29,97 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Օգտագործում: uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"Հրամաններ:\n"
+"  status               Կարգավորում, լսիչ և ռոստերի ամփոփում\n"
+"  sessions             Մեկ տող յուրաքանչյուր ուղիղ սեսիայի համար\n"
+"  disconnect <id>      Ավարտիր մեկ սեսիա\n"
+"  apply <file>         Ուղարկիր JSON կոնֆիգուրացիա broker-ին\n"
+"  enable               Ավելացրու ծառայությունը լռելյայն runlevel-ին\n"
+"  disable              Հեռացրու ծառայությունը լռելյայն runlevel-ից\n"
+"  start                Մեկնարկիր ծառայությունը հիմա\n"
+"  stop                 Դադարեցրու ծառայությունը հիմա\n"
+"\n"
+"Տարբերակներ:\n"
+"  --socket <path>      Կառավարման խրոց (լռելյայն $UFLINUX_RDS_CONTROL_SOCKET կամ\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Ցուցադրել այս օգնությունը\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket ուղի է պետք"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect-ը սեսիայի id է պետք"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply-ը կոնֆիգուրացիայի ֆայլ է պետք"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "կոնֆիգուրացիան կիրառվել է"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker-ը վիճակ չի վերադարձրել"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker-ը սեսիաներ չի վերադարձրել"
 
 msgid "Service"
-msgstr ""
+msgstr "Սերվիս"
 
 msgid "enabled"
-msgstr ""
+msgstr "միացված"
 
 msgid "disabled"
-msgstr ""
+msgstr "անջատված"
 
 msgid "running"
-msgstr ""
+msgstr "աշխատում է"
 
 msgid "stopped"
-msgstr ""
+msgstr "կանգնեցված"
 
 msgid "listening"
-msgstr ""
+msgstr "լսու"
 
 msgid "closed"
-msgstr ""
+msgstr "փակ"
 
 msgid "required"
-msgstr ""
+msgstr "պահանջվում է"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "անջատված, TLS միայն"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Վեբ:       անջատված"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Կոդեկներ"
 
 msgid "on"
-msgstr ""
+msgstr "միացված"
 
 msgid "off"
-msgstr ""
+msgstr "անջատված"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Սեսիաներ"
 
 msgid "Fault"
-msgstr ""
+msgstr "Անսարքություն"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "բրոքերը փակել է կապը"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Կառավարել հեռավոր աշխատասեղանի կարգավորումները և սեսիաները"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "Հեռավոր աշխատասեղանը կառավարելու համար պահանջվում է ադ"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Տեղադրեք Հեռավոր աշխատասեղանի TLS վկայագիրը"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Հավաստման անհրաժեշտու"

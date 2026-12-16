@@ -47,7 +47,7 @@ msgstr ""
 "  -h, --help           Zobrazit tuto nápovědu\n"
 
 msgid "configuration applied"
-msgstr "Použitá konfigurace"
+msgstr "Konfigurace byla použita"
 
 msgid "--socket needs a path"
 msgstr "Volba --socket vyžaduje cestu"

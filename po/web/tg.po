@@ -12,25 +12,25 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=((((n == 0)) || ((n == 1))) ? 0 : 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Дастрасӣ аз ҷониби сервер рад карда шуд"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Сессияро пӯшед"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Пайвастан пӯшида шуд."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Хатогии пайвастшавӣ"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Клиенти RDP-ро бор кардан мумкин нашуд."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Ба гейтвей бурдан мумкин нашуд"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Оғоз кардани сессияи RDP мумкин нашуд."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
@@ -39,31 +39,31 @@ msgid "Disconnect"
 msgstr "Аз пайвасткунӣ"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Тамоми экран"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Мувофиқашавии гейтвей ноком шуд"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Маълумоти воридотӣ нодурустанд."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Тирезаи браузер намебошад"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Канваси сессия намебошад"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Намоиши сессия намавҷуд аст"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Ҳуҷҷати сессия намавҷуд аст"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Хатогии шабака. Пайвастанро санҷед ва боз кӯшиш кунед."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Воридшавии фаъол нест. Ин саҳифаро аз экрани воридшавӣ кушоед."
 
 msgid "Password"
 msgstr "Ниҳонвожа"
@@ -73,7 +73,7 @@ msgid "Paste"
 msgstr "Гузоштан"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Музокираи протокол ноком шуд"
 
 msgid "Reconnect"
 msgstr "Аз нав пайваст шудан"
@@ -82,77 +82,82 @@ msgid "Remote Desktop"
 msgstr "Мизи дурдаст"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "СЕССИЯ ПАЙВАСТ ШУД"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del-ро фиристед"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Матни клипборди маҳаллиро ба рӯи миз фиристед"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Захираи сессия дастрас нест."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Ворид шавед"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Воридшавӣ ноком шуд."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Ҳоло воридшавӣ дастрас нест."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Воридшавӣ…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Маълумоти воридшавии захирашуда хонда намешавад. Боз ворид шавед."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Сервер воридшавиро рад кард"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Сессия пеш аз оғоз ёфтан ба анҷом расид."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Ин мураҷааткунанда захиравии сессияро манъ мекунад; воридшавӣ идома дода "
+"наметавонад."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Ҳолати тамоми экранро иваз кунед"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Сессия"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Мизи дурдаст"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Номи корбар"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Номи корбар ва парол лозиманд."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Номи корбар ё парол нодуруст аст"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Токени шумо истифода шуд, бинобар ин бозгашт маънои воридшавии дубораро "
+"дорад."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "Клипборд ба сессия фиристода шуд"
 
 msgid "connected"
-msgstr ""
+msgstr "пайваст"
 
 msgid "connecting"
-msgstr ""
+msgstr "пайвасткунанда"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del фиристода шуд"
 
 msgid "disconnected"
-msgstr ""
+msgstr "қатъшуда"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
 msgstr ""
+"клипборди фосилавӣ омода — барои нигоҳ доштани он Ctrl+C-ро пахш кунед"

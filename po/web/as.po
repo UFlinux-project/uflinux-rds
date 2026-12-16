@@ -12,58 +12,58 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "ছাৰ্ভাৰে প্ৰৱেশ অস্বীকাৰ কৰিলে"
 
 msgid "Close the session"
-msgstr ""
+msgstr "চেছন বন্ধ কৰক"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "সংযোগ বন্ধ হ'ল।"
 
 msgid "Connection error"
-msgstr ""
+msgstr "সংযোগ ত্ৰুটি"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP ক্লায়েণ্ট লোড কৰিব নোৱাৰিলোঁ।"
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "গেটৱেত উপনীত হ'ব নোৱাৰিলোঁ"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP চেছন আৰম্ভ কৰিব নোৱাৰিলোঁ।"
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "বিচ্ছিন্ন কৰা"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "ফুলস্ক্ৰীণ"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "গেটৱে হেণ্ডশেক বিফল হ'ল"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "অবৈধ প্ৰমাণপত্ৰ।"
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "ব্ৰাউজাৰ উইণ্ডো নাই"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "চেছন কেনভাছ নাই"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "অনুপস্থিত ছেচন ডিছপ্লে"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "অনুপস্থিত ছেচন ডকুমেন্ট"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "নেটৱৰ্ক ত্ৰুটি। সংযোগ পৰীক্ষা কৰক আৰু পুনৰ চেষ্টা কৰক।"
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "কোনো সক্ৰিয় চাইন-ইন নাই। লগইন পৰ্দাৰ পৰা এই পৃষ্ঠাটো খোলক।"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -74,86 +74,86 @@ msgid "Paste"
 msgstr "পেইস্ট কৰক"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "প্ৰটোকল আলোচনা বিফল হৈছে"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "পুনৰ সংযোগ কৰক"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "ৰিম’ট ডেস্কটপ"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "ছেচন বন্ধ"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del পঠিয়াওক"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "স্থানীয় ক্লিপব’ৰ্ড টেক্সট ডেছ্কটপলৈ পঠিয়াওক"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "ছেচন ষ্টোৰেজ উপলব্ধ নাই।"
 
 msgid "Sign in"
-msgstr ""
+msgstr "চাইন-ইন কৰক"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "চাইন-ইন বিফল হৈছে।"
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "এতিয়া চিন-ইন উপলব্ধ নাই।"
 
 msgid "Signing in…"
-msgstr ""
+msgstr "চিন-ইন কৰি আছোঁ…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "সংৰক্ষিত চিন-ইন পঢ়ি নাপোৱা যায়। পুনৰ চিন-ইন কৰক।"
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "ছাৰ্ভাৰে লগআন অস্বীকাৰ কৰিছে"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "ছেছনটো আৰম্ভ হোৱাৰ আগতেই শেষ হৈছিল।"
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "এই ব্ৰাউজাৰে ছেছন ষ্ট’ৰেজ অৱৰোধ কৰে; চিন-ইন আগবঢ়াব নোৱাৰি।"
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "ফুলস্ক্ৰীণ টগল কৰক"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — ছেছন"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux ৰিম’ট ডেস্কটপ"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "ব্যৱহাৰকাৰীনাম"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "ব্যৱহাৰকাৰী নাম আৰু পাছৱৰ্ড প্ৰয়োজন।"
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "ভুল ব্যৱহাৰকাৰী নাম বা পাছৱৰ্ড"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "আপোনাৰ ট’কেন ব্যৱহাৰ হৈ গৈছে, সেয়ে"
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "ক্লিপব’ৰ্ড ছেচনলৈ পঠোৱা হৈছে"
 
 msgid "connected"
-msgstr ""
+msgstr "সংযুক্ত"
 
 msgid "connecting"
-msgstr ""
+msgstr "সংযোগ কৰি থকা"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del প্ৰেৰণ কৰা হ'ল"
 
 msgid "disconnected"
-msgstr ""
+msgstr "বিচ্ছিন্ন"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "ৰিম'ট ক্লিপব'ৰ্ড সাজু — ইয়াক ৰাখিবলৈ Ctrl+C টিপক"

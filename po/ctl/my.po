@@ -29,81 +29,98 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"အသုံးပြုပုံ: uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"ညွှန်ကြားချက်များ:\n"
+"  status               ပြင်ဆင်သတ်မှတ်ချက်၊ နားထောင်သူနှင့် စာရင်းအကျဉ်းချုပ်\n"
+"  sessions             တိုက်ရိုက်ဆက်စီးရှင်တစ်ခုလျှင် တစ်ကြောင်း\n"
+"  disconnect <id>      ဆက်စီးရှင်တစ်ခုကို အဆုံးသတ်ပါ\n"
+"  apply <file>         JSON ပြင်ဆင်ချက်ကို broker သို့ ပို့ပါ\n"
+"  enable               ဝန်ဆောင်မှုကို ပုံသေ runlevel သို့ ထည့်ပါ\n"
+"  disable              ဝန်ဆောင်မှုကို ပုံသေ runlevel မှ ဖယ်ရှားပါ\n"
+"  start                ဝန်ဆောင်မှုကို ယခု စတင်ပါ\n"
+"  stop                 ဝန်ဆောင်မှုကို ယခု ရပ်ပါ\n"
+"\n"
+"ရွေးချယ်စရာများ:\n"
+"  --socket <path>      ထိန်းချုပ်ဆော့ကက် (ပုံသေ $UFLINUX_RDS_CONTROL_SOCKET သို့မဟုတ်\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           ဤအကူအညီကို ပြပါ\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket သည် path တစ်ခု လိုအပ်သည်"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect သည် session id တစ်ခု လိုအပ်သည်"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply သည် configuration file တစ်ခု လိုအပ်သည်"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "configuration ကို အသုံးချပြီးဖြစ်သည်"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker သည် state တစ်ခုမျှ ပြန်မပေးခဲ့ပါ"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker သည် session များ တစ်ခုမျှ ပြန်မပေးခဲ့ပါ"
 
 msgid "Service"
-msgstr ""
+msgstr "ဝန်ဆောင်မှု"
 
 msgid "enabled"
-msgstr ""
+msgstr "ဖွင့်ထားသည်"
 
 msgid "disabled"
-msgstr ""
+msgstr "ပိတ်ထားသည်"
 
 msgid "running"
-msgstr ""
+msgstr "လည်ပတ်နေသည်"
 
 msgid "stopped"
-msgstr ""
+msgstr "ရပ်ထားသည်"
 
 msgid "listening"
-msgstr ""
+msgstr "နားထောင်နေသည်"
 
 msgid "closed"
-msgstr ""
+msgstr "ပိတ်ထားသည်"
 
 msgid "required"
-msgstr ""
+msgstr "လိုအပ်သည်"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "ပိတ်၊ TLS သာ"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       ပိတ်ထားသည်"
 
 msgid "Codecs"
-msgstr ""
+msgstr "ကုဒ်ခ်များ"
 
 msgid "on"
-msgstr ""
+msgstr "ဖွင့်"
 
 msgid "off"
-msgstr ""
+msgstr "ပိတ်"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Session များ"
 
 msgid "Fault"
-msgstr ""
+msgstr "ချို့ယွင်းမှု"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker က ချိတ်ဆက်မှုကို ပိတ်လိုက်သည်"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Remote Desktop ဆက်တင်များနှင့် session များကို စီမံခန့်ခွဲပါ"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Remote Desktop ကို စီမံခန့်ခွဲရန် အက်ဒမင်နီစထရေတာ အတည်ပြုခြင်း လိုအပ်သည်"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Remote Desktop TLS လက်မှတ်ကို ထည့်သွ"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Remote Desktop လက်မှတ်ကို ပြောင်းလဲရန် အတည်ပြုခြင်"

@@ -29,81 +29,99 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"באַניץ: uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"קאָמאַנדן:\n"
+"  status               קאָנפֿיגוראַציע, ליסענער און ראָסטער סאַמערי\n"
+"  sessions             איין ליניע פּער ליוו סעסיע\n"
+"  disconnect <id>      ענדיקן איין סעסיע\n"
+"  apply <file>         שטופּ די JSON־קאָנפיגוראַציע צום בראָקער\n"
+"  enable               לייג דעם סערוויס צום דיפאָלט־רונלעוועל\n"
+"  disable              נעם אַוועק דעם סערוויס פונעם דיפאָלט־רונלעוועל\n"
+"  start                הייב אָן דעם סערוויס איצט\n"
+"  stop                 שטעל אָפּ דעם סערוויס איצט\n"
+"\n"
+"אָפּציעס:\n"
+"  --socket <path>      קאָנטראָל־סאָקעט (דיפאָלט $UFLINUX_RDS_CONTROL_SOCKET אָדער\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           ווייזן די דאָזיקע הילף\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket דאַרף אַ וועג"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect דאַרף אַ session id"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply דאַרף אַ קאָנפיגוראַציע־טעקע"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "קאָנפיגוראַציע אָנגעווענדט"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker האָט נישט צוריקגעגעבן קיין סטאַטוס"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker האָט נישט צוריקגעגעבן קיין סעשנס"
 
 msgid "Service"
-msgstr ""
+msgstr "סערוויס"
 
 msgid "enabled"
-msgstr ""
+msgstr "אַקטיווירט"
 
 msgid "disabled"
-msgstr ""
+msgstr "דיסאַקטיווירט"
 
 msgid "running"
-msgstr ""
+msgstr "לויפֿנדיק"
 
 msgid "stopped"
-msgstr ""
+msgstr "אָפּגעשטעלט"
 
 msgid "listening"
-msgstr ""
+msgstr "הערן"
 
 msgid "closed"
-msgstr ""
+msgstr "פֿאַרמאַכט"
 
 msgid "required"
-msgstr ""
+msgstr "פֿאָדערלעך"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "אויס, TLS בלויז"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "וועב:       דיסאַבילירט"
 
 msgid "Codecs"
-msgstr ""
+msgstr "קאָדעקס"
 
 msgid "on"
-msgstr ""
+msgstr "אָן"
 
 msgid "off"
-msgstr ""
+msgstr "אויס"
 
 msgid "Sessions"
-msgstr ""
+msgstr "סעסיעס"
 
 msgid "Fault"
-msgstr ""
+msgstr "פֿעלער"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "בראָקער האָט פֿאַרמאַכט די פֿאַרבינדונג"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "פֿאַרוואַלטן סעטטינגס און סעסיעס פֿון רעמאָוט דעסקטאָפּ"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"אַדמיניסטראַטאָר־אויטענטיפֿיקאַציע איז פֿאָדערלעך צו פֿאַרוואַלטן רעמאָוט דע"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "אינסטאַליר דעם Remote Desktop TLS צערטיפֿיקאַט"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"אויטענטיפֿיקאַציע איז נייטיק צו ענדערן דעם Remote Desktop צערטיפֿיקאַט"

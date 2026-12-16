@@ -29,82 +29,102 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Колдонуу: uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"Буйруктар:\n"
+"  status               Конфигурация, листенер жана ростер боюнча кыскача маалымат\n"
+"  sessions             Ар бир түз учурдагы сессия үчүн бир сап\n"
+"  disconnect <id>      Бир сессияны токтотуу\n"
+"  apply <file>         JSON конфигурациясын брокерге жөнөтүү\n"
+"  enable               Кызматты демейки runlevelге кошуу\n"
+"  disable              Кызматты демейки runlevelден алып салуу\n"
+"  start                Кызматты азыр баштоо\n"
+"  stop                 Кызматты азыр токтотуу\n"
+"\n"
+"Опциялар:\n"
+"  --socket <path>      Сокетти башкаруу (демейки $UFLINUX_RDS_CONTROL_SOCKET же\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Ушул колдонмону көрсөтүү\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket жолду талап кылат"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect сессиянын идентификаторун талап кылат"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply конфигурация файлын талап кылат"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "конфигурация колдонулду"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker эч кандай абалды кайтарган жок"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker эч кандай сессияны кайтарган жок"
 
 msgid "Service"
-msgstr ""
+msgstr "Кызмат"
 
 msgid "enabled"
-msgstr ""
+msgstr "иштетилди"
 
 # Matched against installed GNOME translation catalogs.
 msgid "disabled"
 msgstr "өчүрүлгөн"
 
 msgid "running"
-msgstr ""
+msgstr "иштеп жатат"
 
 msgid "stopped"
-msgstr ""
+msgstr "токтотулду"
 
 msgid "listening"
-msgstr ""
+msgstr "угуп жатат"
 
 msgid "closed"
-msgstr ""
+msgstr "жабылды"
 
 msgid "required"
-msgstr ""
+msgstr "талап кылынат"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "өчүк, TLS гана"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Веб:       өчүрүлгөн"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Кодектер"
 
 msgid "on"
-msgstr ""
+msgstr "күйүк"
 
 msgid "off"
-msgstr ""
+msgstr "өчүк"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Сессиялар"
 
 msgid "Fault"
-msgstr ""
+msgstr "Ката"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "брокер байланышты жапты"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Алыскы рабочий столдун жөндөөлөрүн жана сессияларын башкаруу"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Алыскы рабочий столду башкаруу үчүн администратордун аутентификациясы талап "
+"кылынат"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Алыскы рабочий столдун TLS сертификатын орнотуу"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Алыскы рабочий столдун сертификатын өзгөртүү үчүн аутентификация талап "
+"кылынат"

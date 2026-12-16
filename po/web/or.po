@@ -12,58 +12,58 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "ସର୍ଭର ଦ୍ୱାରା ପ୍ରବେଶ ଅସ୍ୱୀକୃତ"
 
 msgid "Close the session"
-msgstr ""
+msgstr "ସେସନ୍ ବନ୍ଦ କରନ୍ତୁ"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "ସଂଯୋଗ ବନ୍ଦ ହୋଇଛି।"
 
 msgid "Connection error"
-msgstr ""
+msgstr "ସଂଯୋଗ ତ୍ରୁଟି"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP କ୍ଲାଏଣ୍ଟ ଲୋଡ୍ କରିପାରିଲୁ ନାହିଁ।"
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "ଗେଟୱେ ପର୍ଯ୍ୟନ୍ତ ପହଞ୍ଚିପାରିଲୁ ନାହିଁ"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP ସେସନ୍ ଆ"
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "ଡିସକନେକ୍ଟ"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "ଫୁଲସ୍କ୍ରିନ୍"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "ଗେଟୱେ ହ୍ୟାଣ୍ଡସେକ୍ ବିଫଳ ହୋଇଛି"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "ଅମାନ୍ୟ ପ୍ରମାଣପତ"
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "ବ୍ରାଉଜର ୱିଣ୍ଡୋ ନାହିଁ"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "ଅନୁପସ୍ଥିତ ସେସନ୍ କ୍ୟାନଭାସ୍"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "ଅନୁପସ୍ଥିତ ସେସନ୍ ଡିସ୍ପ୍ଲେ"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "ଅନୁପସ୍ଥିତ ସେସନ୍ ଡକ୍ୟୁମେଣ୍ଟ"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "ନେଟୱାର୍କ ତ୍ରୁଟି। ସଂଯୋଗ ଯାଞ୍ଚ କରନ୍ତୁ ଏବଂ ପୁନଃ ପ୍ରୟାସ କରନ୍ତୁ।"
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "କୌଣସି ସକ୍ରିୟ ସାଇନ୍-ଇନ୍ ନାହିଁ। ଲଗଇନ୍ ସ୍କ୍ରିନ୍ ରୁ ଏହି ପୃଷ୍ଠା ଖୋଲନ୍ତୁ।"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -74,86 +74,87 @@ msgid "Paste"
 msgstr "ଲଗାନ୍ତୁ"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "ପ୍ରୋଟୋକଲ ଆଲୋଚନା ବିଫଳ ହୋଇଛି"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "ପୁନଃସଂଯୋଗ କ"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "ରିମୋଟ୍ ଡେସ୍କଟପ୍"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "ସେସନ୍ ବନ୍ଦ"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del ପଠାନ୍ତୁ"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "ସ୍ଥାନୀୟ କ୍ଲିପବୋର୍ଡ ପାଠ୍ୟକୁ ଡ"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "ସେସନ୍ ସ୍ଟୋରେଜ୍ ଉପଲବ୍ଧ ନାହିଁ।"
 
 msgid "Sign in"
-msgstr ""
+msgstr "ସାଇନ୍ ଇନ୍ କରନ୍ତୁ"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "ସାଇନ୍-ଇନ୍ ବିଫଳ ହୋଇଛି।"
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "ବର୍ତ୍ତମାନ ସାଇନ୍-ଇନ୍ ଉ"
 
 msgid "Signing in…"
-msgstr ""
+msgstr "ସାଇନ୍-ଇନ୍ ହେଉଛି…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "ସଂରକ୍ଷିତ ସାଇନ୍-ଇନ୍ ପଢ଼ିହେବ ନାହିଁ। ପୁନର୍ବାର ସାଇନ୍-ଇନ୍ କରନ୍ତୁ।"
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "ସର୍ଭର ଲଗଅନ୍ ପ୍ରତ୍ୟାଖ୍ୟାନ କରିଛି"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "ସେସନ୍ ଆରମ୍ଭ ହେବା ପୂର୍ବରୁ ଶେଷ ହୋଇଗଲା।"
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "ଏହି ବ୍ରାଉଜର ସେସନ୍ ସଂରକ୍ଷଣକୁ ଅବରୋଧ କରେ; ସାଇନ୍-ଇନ୍ ଜାର"
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "ଫୁଲସ୍କ୍ରିନ୍ ଚାଲୁ/ବନ୍ଦ କରନ୍ତୁ"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — ସେସନ୍"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux ରିମୋଟ୍ ଡେସ୍କଟପ୍"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "ଚାଳକ ନାମ"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "ବ୍ୟବହାରକାରୀ ନାମ ଏବଂ ପାସୱାର୍ଡ ଆବଶ୍ୟକ।"
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "ଭୁଲ୍ ବ୍ୟବହାରକାରୀ ନାମ କିମ୍ବ"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"ଆପଣଙ୍କ ଟୋକେନ୍ ଖର୍ଚ୍ଚ ହୋଇଗଲା, ତେଣୁ ପୁନଃ ଆସିବା ମାନେ ପୁନର୍ବାର ଲଗ୍ ଇନ୍ କରିବା।"
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "ସେସନ୍‌କୁ ପଠାଯାଇଥିବା କ୍ଲିପବୋର୍ଡ"
 
 msgid "connected"
-msgstr ""
+msgstr "ସଂଯୁକ୍ତ"
 
 msgid "connecting"
-msgstr ""
+msgstr "ସଂଯୋଗ କରୁଛି"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del ପଠାଯାଇଛି"
 
 msgid "disconnected"
-msgstr ""
+msgstr "ଅସଂଯୁକ୍ତ"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "ରିମୋଟ୍ କ୍ଲିପବୋର୍ଡ ପ୍ରସ୍ତୁତ — ଏହାକୁ ରଖିବା ପାଇଁ Ctrl+C ଦବାନ୍ତୁ"

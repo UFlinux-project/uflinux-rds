@@ -29,81 +29,101 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"ការប្រើប្រាស់៖ uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"បញ្ជា៖\n"
+"  status               ការកំណត់រចនាសម្ព័ន្ធ អ្នកស្តាប់ និងសេចក្តីសង្ខេបបញ្ជី\n"
+"  sessions             មួយបន្ទាត់ក្នុងមួយវគ្គផ្សាយផ្ទាល់\n"
+"  disconnect <id>      បញ្ចប់វគ្គមួយ\n"
+"  apply <file>         រុញការកំណត់ JSON ទៅកាន់ broker\n"
+"  enable               បន្ថែមសេវាទៅក្នុង runlevel លំនាំដើម\n"
+"  disable              ដកសេវាចេញពី runlevel លំនាំដើម\n"
+"  start                ចាប់ផ្តើមសេវាឥឡូវនេះ\n"
+"  stop                 បញ្ឈប់សេវាឥឡូវនេះ\n"
+"\n"
+"ជម្រើស៖\n"
+"  --socket <path>      រន្ធគ្រប់គ្រង (លំនាំដើម $UFLINUX_RDS_CONTROL_SOCKET ឬ\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           បង្ហាញជំនួយនេះ\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket ត្រូវការផ្លូវ"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect ត្រូវការ session id"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply ត្រូវការឯកសារ configuration"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "configuration បានអនុវត្ត"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker បានត្រឡប់មកវិញដោយគ្មាន state"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker បានត្រឡប់មកវិញដោយគ្មាន sessions"
 
 msgid "Service"
-msgstr ""
+msgstr "សេវា"
 
 msgid "enabled"
-msgstr ""
+msgstr "បានបើកដំណើរការ"
 
 msgid "disabled"
-msgstr ""
+msgstr "បានបិទដំណើរការ"
 
 msgid "running"
-msgstr ""
+msgstr "កំពុងដំណើរការ"
 
 msgid "stopped"
-msgstr ""
+msgstr "បានបញ្ឈប់"
 
 msgid "listening"
-msgstr ""
+msgstr "កំពុងស្តាប់"
 
 msgid "closed"
-msgstr ""
+msgstr "បានបិទ"
 
 msgid "required"
-msgstr ""
+msgstr "ចាំបាច់"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "បិទ, TLS តែប៉ុណ្ណោះ"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       បានបិទ"
 
 msgid "Codecs"
-msgstr ""
+msgstr "កូដេក"
 
 msgid "on"
-msgstr ""
+msgstr "បើក"
 
 msgid "off"
-msgstr ""
+msgstr "បិទ"
 
 msgid "Sessions"
-msgstr ""
+msgstr "វគ្គ"
 
 msgid "Fault"
-msgstr ""
+msgstr "កំហុស"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker បានបិទការតភ្ជាប់"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "គ្រប់គ្រងការកំណត់ និង sessions របស់ Remote Desktop"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"ត្រូវការការផ្ទៀងផ្ទាត់អត្តសញ្ញាណរបស់ Administrator ដើម្បីគ្រប់គ្រង Remote "
+"Desktop"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "ដំឡើងវិញ្ញាបនបត្រ TLS របស់ Remote Desktop"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"ត្រូវការការផ្ទៀងផ្ទាត់អត្តសញ្ញាណ ដើម្បីផ្លាស់ប្តូរវិញ្ញាបនបត្រ Remote "
+"Desktop"

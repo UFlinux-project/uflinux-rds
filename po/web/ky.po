@@ -12,149 +12,151 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Сервер тарабынан кирүүгө уруксат берилген жок"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Сессияны жабыңыз"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Байланыш жабылды."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Connection error"
 msgstr "Туташуу катасы"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP клиентин жүктөө мүмкүн болгон жок."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Шлюзга жетүү мүмкүн болгон жок"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP сессиясын баштоо мүмкүн болгон жок."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Ажыратуу"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Толук экран"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Шлюздук алака орнотуу ийгиликсиз аяктады"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Жараксыз креденциалдар."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Браузер терезеси жок"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Сессиянын канвасы жок"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Сессиянын дисплейи жок"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Сессия документи жок"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Тармактык ката. Байланышты текшерип, кайра аракет кылыңыз."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Активдүү кириш жок. Бул баракка кириш экранынан кириңиз."
 
 msgid "Password"
-msgstr ""
+msgstr "Сырсөз"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Paste"
 msgstr "Коюу"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Протокол боюнча сүйлөшүү ийгиликсиз аяктады"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Reconnect"
 msgstr "Кайта туташуу"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Алыскы десктоп"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "СЕССИЯ ЖАПЫЛДЫ"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del жибер"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Жергиликтүү буфердин текстин рабочий столго жибер"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Сессия сактоосу жеткиликсиз."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Кириңиз"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Кириш ийгиликсиз аяктады."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Азыр кириш жеткиликсиз."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Кирип жатат…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Сакталган кириш уколбойт. Кайра кириңиз."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Сервер киришти четке кагды."
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Сессия башталганга чейин аяктады."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "Бул браузер сессиянын сактоосун блоктойт; кириш улантыла албайт."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Толук экран режимин которуңуз"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Сессия"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Алыскы десктоп"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Наама"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Пайдалануучунун аты жана сырсөз талап кылынат."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Туура эмес пайдалануучунун аты же сырсөз"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Сиздин токениңиз сарпталды, ошондуктан кайра кирүү дегендик кайра кириш "
+"болуп саналат."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "Клипборд сессияга жөнөтүлдү"
 
 msgid "connected"
-msgstr ""
+msgstr "туташтырылды"
 
 msgid "connecting"
-msgstr ""
+msgstr "туташтыруу"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del жөнөтүлдү"
 
 msgid "disconnected"
-msgstr ""
+msgstr "ажыратылды"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "алыскы клипборд даяр — аны сактоо үчүн Ctrl+C басыңыз"

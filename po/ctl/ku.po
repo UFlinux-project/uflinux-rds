@@ -29,81 +29,99 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Bikaranîn: uflinux-rdsctl [VEBIJARK] <COMMAND>\n"
+"\n"
+"Ferman:\n"
+"  status               Kurteya mîheng, guhdar û lîsteya beşdaran\n"
+"  sessions             Yek rêz ji bo her sesyona zindî\n"
+"  disconnect <id>      Yek sesyon biqedîne\n"
+"  apply <file>         Mîhengeke JSON ber bi broker ve bişîne\n"
+"  enable               Xizmetê li asta xebitandinê ya standard zêde bike\n"
+"  disable              Xizmetê ji asta xebitandinê ya standard rake\n"
+"  start                Niha xizmetê dest pê bike\n"
+"  stop                 Niha xizmetê rawestîne\n"
+"\n"
+"Vebijark:\n"
+"  --socket <path>      Kontrola soketê (standard $UFLINUX_RDS_CONTROL_SOCKET an\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Ev alîkarî nîşan bide\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket pêdivî bi rêyekê heye"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect pêdivî bi session id heye"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply pêdivî bi pelê veavakirinê heye"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "veavakirin hate sepandin"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker tu rewş vegerand"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker tu sesyonan vegerand"
 
 msgid "Service"
-msgstr ""
+msgstr "Xizmet"
 
 msgid "enabled"
-msgstr ""
+msgstr "çalak"
 
 msgid "disabled"
-msgstr ""
+msgstr "neçalak"
 
 msgid "running"
-msgstr ""
+msgstr "dimeşe"
 
 msgid "stopped"
-msgstr ""
+msgstr "rawestiya"
 
 msgid "listening"
-msgstr ""
+msgstr "guhdarî dike"
 
 msgid "closed"
-msgstr ""
+msgstr "girtî"
 
 msgid "required"
-msgstr ""
+msgstr "pêwîst"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "neçalak, tenê TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       neçalak"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kodek"
 
 msgid "on"
-msgstr ""
+msgstr "çalak"
 
 msgid "off"
-msgstr ""
+msgstr "vemirî"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Seans"
 
 msgid "Fault"
-msgstr ""
+msgstr "Çewtî"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker girêdan girt"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Mîheng û seansên Remote Desktop birêve bibin"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Ji bo birêvebirina Remote Desktop piştrastkirina nasnameya rêveber pêwîst e"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Sertîfîkaya TLS ya Remote Desktop saz bikin"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Ji bo guhertina sertîfîkaya Remote Desktop piştrastkirina nasnameyê pêwîst e"

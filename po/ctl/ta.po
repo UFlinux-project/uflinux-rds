@@ -29,81 +29,97 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"பயன்பாடு: uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"கட்டளைகள்:\n"
+"  status               கட்டமைப்பு, லிஸ்னர் மற்றும் ரோஸ்டர் சுருக்கம்\n"
+"  sessions             ஒவ்வொரு நேரடி அமர்வுக்கும் ஒரு வரி\n"
+"  disconnect <id>      ஒரு அமர்வை முடிவுக்குக் கொண்டுவர\n"
+"  apply <file>         ஒரு JSON கட்டமைப்பை ப்ரோக்கருக்கு அனுப்பு\n"
+"  enable               சேவையை இயல்புநிலை ரன்லெவலுக்குச் சேர்\n"
+"  disable              சேவையை இயல்புநிலை ரன்லெவலிலிருந்து நீக்கு\n"
+"  start                சேவையை இப்போது தொடங்கு\n"
+"  stop                 சேவையை இப்போது நிறுத்து\n"
+"\n"
+"விருப்பங்கள்:\n"
+"  --socket <path>      கட்டுப்பாட்டு சாக்கெட் (இயல்பு $UFLINUX_RDS_CONTROL_SOCKET அல்லது\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           இந்த உதவியைக் காட்டு\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket ஒரு பாதை தேவை"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect-க்கு ஒரு session id தேவை"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply-க்கு ஒரு configuration file தேவை"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "configuration பயன்படுத்தப்பட்டது"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker எந்த state-ஐயும் திருப்பித் தரவில்லை"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker எந்த sessions-ஐயும் திருப்பித் தரவில்லை"
 
 msgid "Service"
-msgstr ""
+msgstr "சேவை"
 
 msgid "enabled"
-msgstr ""
+msgstr "இயக்கப்பட்டது"
 
 msgid "disabled"
-msgstr ""
+msgstr "முடக்கப்பட்டது"
 
 msgid "running"
-msgstr ""
+msgstr "இயங்கிக் கொண்டிருக்கிறது"
 
 msgid "stopped"
-msgstr ""
+msgstr "நிறுத்தப்பட்டது"
 
 msgid "listening"
-msgstr ""
+msgstr "கேட்டுக் கொண்டிருக்க"
 
 msgid "closed"
-msgstr ""
+msgstr "மூடப்பட்டது"
 
 msgid "required"
-msgstr ""
+msgstr "தேவை"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "அணைக்கப்பட்டது, TLS மட்டும்"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "வலை:       முடக்கப்பட்டது"
 
 msgid "Codecs"
-msgstr ""
+msgstr "கோடெக்ஸ்"
 
 msgid "on"
-msgstr ""
+msgstr "இயக்கப்பட்டது"
 
 msgid "off"
-msgstr ""
+msgstr "அணைக்கப்பட"
 
 msgid "Sessions"
-msgstr ""
+msgstr "அமர்வுகள்"
 
 msgid "Fault"
-msgstr ""
+msgstr "பிழை"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "ப்ரோக்கர் இணைப்பை மூடியது"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "ரிமோட் டெஸ்க்டாப் அமைப்புகள் மற்றும் அமர்வுகளை நிர்வகிக்கவும்"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "ரிமோட் டெஸ்க்டாப்பை நிர்வகிக்க நிர்வாகி அங்கீகாரம் தேவை"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "ரிமோட் டெஸ்க்டாப் TLS சான்றிதழை நிறுவவும்"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "ரிமோட் டெஸ்க"

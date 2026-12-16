@@ -127,7 +127,7 @@ msgid "UFlinux RDS — Session"
 msgstr "UFlinux RDS — เซสชัน"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux เดสก์ท็อประยะไกล"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"

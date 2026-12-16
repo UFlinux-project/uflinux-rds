@@ -12,58 +12,58 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "సర్వర్ ద్వారా యాక్సెస్ నిరాకరించబడింది"
 
 msgid "Close the session"
-msgstr ""
+msgstr "సెషన్‌ను మూసివేయండి"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "కనెక్షన్ మూసివేయబడింది."
 
 msgid "Connection error"
-msgstr ""
+msgstr "కనెక్షన్ లోపం"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP క్లయింట్‌ను లోడ్ చేయలేకపోయాము."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "గేట్‌వేను చేరుకోలేకపోయాము"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP సెషన్‌ను ప్రారంభించలేకపోయాము."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "డిస్‌కనెక్ట్"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "ఫుల్‌స్క్రీన్"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "గేట్‌వే హ్యాండ"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "చెల్లని క్రెడెన్షియల్స్."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "బ్రౌజర్ విండో లేదు"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "సెషన్ క్యాన్వాస్ లేదు"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "సెషన్ డిస్‌ప్లే లేదు"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "సెషన్ డాక్యుమెంట్ లేదు"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "నెట్‌వర్క్ లోపం. కనెక్షన్‌ను తనిఖీ చేసి మళ్లీ ప్రయత్నించండి."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "ఏ యాక్టివ్ సైన్-ఇన్ లేదు. లాగిన్ స్క్రీన్ నుండి ఈ పేజీని తెరవండి."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -74,86 +74,87 @@ msgid "Paste"
 msgstr "అతికించు"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "ప్రోటోకాల్ నెగోషియేషన్ విఫలమైంది"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "తిరిగి కనెక్ట్ అవ్వు"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "రిమోట్ డెస్క్‌టాప్"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "సెషన్ మూసివేయబడింది"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del పంపండి"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "లోకల్ క్లిప్‌బోర్"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "సెషన్ స్టోరేజ్ అందుబ"
 
 msgid "Sign in"
-msgstr ""
+msgstr "లాగిన్ అవ్వండి"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "సైన్-ఇన్ విఫలమైంది."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "ప్రస్తుతం సైన్-ఇన్ అందుబాటులో లేదు."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "సైన్-ఇన్ అవుతోంది…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "నిల్వ చేసిన సైన్-ఇన్ చదవడానికి వీలుకావడం లేదు. మళ్లీ సైన్-ఇన్ చేయండి."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "సర్వర్ లాగిన్‌ను తిరస్కరించింది"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "సెషన్ ప్రారంభమయ్యే ముందే ముగిసింది."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "ఈ బ్రౌజర్ సెషన్ స్టోరేజీని బ్లాక్ చేస్తుంది; సైన్-ఇన్ కొనసాగించలేము."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "ఫుల్‌స్క్రీన్‌కు టాగిల్ చేయండి"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — సెషన్"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux రిమోట్ డెస"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "వాడుకరిపేరు"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "యూజర్‌నేమ్ మరియు పాస్‌వర్డ్ అవసరం."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "తప్పు యూజర్‌నేమ్ లేదా పాస్‌వర్"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"మీ టోకెన్ ఖర్చు అయింది, కాబట్టి తిరిగి రావడం అంటే మళ్లీ సైన్-ఇన్ చేయడం."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "సెషన్‌కు క్లిప్‌బోర్డ్ పంపబడింది"
 
 msgid "connected"
-msgstr ""
+msgstr "కనెక్ట్ చేయబడింది"
 
 msgid "connecting"
-msgstr ""
+msgstr "కనెక్ట్ చేస్తోంది"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del పంపబడింది"
 
 msgid "disconnected"
-msgstr ""
+msgstr "డిస్‌కనెక్ట్ చేయబడింది"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "రిమోట్ క్లిప్‌బోర్డ్ సిద్ధం — దాన్ని ఉంచుకోవడానికి Ctrl+C నొక్కండి"

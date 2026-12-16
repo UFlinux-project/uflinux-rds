@@ -12,25 +12,25 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n == 1 || n == 11) ? 0 : (n == 2 || n == 12) ? 1 : (n >= 3 && n <= 10 || n >= 13 && n <= 19) ? 2 : 3;\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Chaidh cothrom a dhiùltadh leis an fhrithealaiche"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Dùin an t-seisean"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Chaidh an ceangal a dhùnadh."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Mearachd ceangail"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Cha deach an neach-cliant RDP a luchdachadh."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Cha deach ruighinn air a' gheata"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Cha deach tòiseachadh air an t-seisean RDP."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
@@ -40,31 +40,33 @@ msgid "Disconnect"
 msgstr "Dì-cheangail"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Sgrion làn"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Dh'fhàillig làmh-chlaonadh a' gheata"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Teisteanasan mì-dhligheach."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Uinneag a' bhrobhsair a dhìth"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Canabas an t-seisein a dhìth"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Taisbeanadh seisein a dhìth"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Sgrìobhainn seisein a dhìth"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Mearachd lìonra. Thoir sùil air a' cheangal agus feuch a-rithist."
 
 msgid "No active sign-in. Open this page from the login screen."
 msgstr ""
+"Chan eil logadh a-steach gnìomhach. Fosgail an duilleag seo bhon sgrion "
+"logaidh a-steach."
 
 msgid "Password"
 msgstr "Facal-faire"
@@ -74,86 +76,92 @@ msgid "Paste"
 msgstr "Cuir ann"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Dh'fhàillig co-rèiteachadh pròtacail"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Ath-cheangail"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Deasg Iomallach"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SEISEAN DUAIRTE"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Cuir Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Cuir teacsa a' chlò-bhùird ionadail chun deasg"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Chan eil stòradh seisein ri fhaighinn."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Log a-steach"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Dh'fhàillig logadh a-steach."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Chan eil logadh a-steach ri fhaighinn an-dràsta."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "A' logadh a-steach…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
 msgstr ""
+"Chan urrainnear an logadh a-steach a chaidh a stòradh a leughadh. Log "
+"a-steach a-rithist."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Dhiùlt an t-seirbheisear an logadh a-steach"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Thàinig crìoch air an t-seisean mus do thòisich e."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Tha am brabhsair seo a' bacadh stòradh seisein; chan urrainn don logadh "
+"a-steach leantainn."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Cuir air no dheth làn-sgrion"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Seisean"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Deasg Iomallach"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Ainm-cleachdaiche"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Tha feum air ainm-cleachdaiche agus facal-faire."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Ainm-cleachdaiche no facal-faire ceàrr"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Chaidh do thoken a chaitheamh, mar sin tha tilleadh a' ciallachadh gun dèan "
+"thu logadh a-steach a-rithist."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "Chaidh a' chlò-bhùird a chur gu seisean"
 
 msgid "connected"
-msgstr ""
+msgstr "ceangailte"
 
 msgid "connecting"
-msgstr ""
+msgstr "a' ceangal"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del air a chur"
 
 msgid "disconnected"
-msgstr ""
+msgstr "dì-cheangailte"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "clò-bhùird iomallach deiseil — brùth Ctrl+C gus a chumail"

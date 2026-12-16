@@ -12,25 +12,25 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Aksess m'hemmex minn n-server"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Gher fetaḥ sessioun"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Konnessioun gher fetaḥ."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Erèur konnessioun"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "M'hemmx daḥḥal kliyan RDP."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "M'hemmx daḥḥal gway"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "M'hemmx daḥḥal fetaḥ sessioun RDP."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
@@ -39,119 +39,122 @@ msgid "Disconnect"
 msgstr "Senser tuqqna"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Ekran sħiħ"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Handshake gway m'hemmx daḥḥal"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Kredensyal m'hemmx validité"
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Fenêtre navigateur m'hemmx"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Canvas sessioun m'hemmx"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Awaḍ የ sessiዮn ma yettɛbbɛg"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Dokument የ sessiዮn ma yettɛbbɛg"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Ëርር የ ኔትወርክ. ያረጋግጥ የግንኙነት እና እንደገና ሞክር."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Mɛyɛርር የመግቢያ እውቅና. ክፈት ይህ ገጽ ከ ማስገቢያ ማያ."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
 msgstr "Awal n uɛeddi"
 
 msgid "Paste"
-msgstr ""
+msgstr "Waħħal"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "የ ፕሮቶኮል መደራደር ውድቅ."
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Rekonnetsekte"
 
 msgid "Remote Desktop"
 msgstr "Tanarit tagwemmaḍṭ"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SESJONI MGĦALLAQA"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ibgħa Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Ibgħa የ local clipboard ጽሑፍ ወደ desktop"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "የ sessiዮn ማከማቻ ma yettɛbbɛg."
 
 msgid "Sign in"
-msgstr ""
+msgstr "መግቢያ"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "የመግቢያ እውቅና ውድቅ."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "D-dhulul ma tsejjelk għalissa."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Qed nidħol…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Id-d-dhulul maħżun ma jinqarax. Idħol mill-ġdid."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Is-server diġà refjuta d-dħul."
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Is-session spiċċat qabel ma beda."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Dan il-browser jimblokka l-ħażna tas-session; id-d-dhulul ma jistax ikompli."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Ibdel għal full screen"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Sesjoni"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Desktop Remot"
 
 msgid "Username"
 msgstr "Isem n useqdac"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Jeħtieġ isem utent u password."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Isem utent jew password żbaljat"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"It-token tiegħek spiċċa, għalhekk li terġa' lura jfisser li tidħol mill-"
+"ġdid."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "clipboard mibgħut lill-session"
 
 msgid "connected"
-msgstr ""
+msgstr "konness"
 
 msgid "connecting"
-msgstr ""
+msgstr "qed nikkonnettja"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del mibgħut"
 
 msgid "disconnected"
-msgstr ""
+msgstr "skonness"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "clipboard remot ħerri — dawwar Ctrl+C biex iżżommu"

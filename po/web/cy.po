@@ -12,145 +12,147 @@ msgstr ""
 "Plural-Forms: nplurals=6; plural=(n == 0 ? 0 : n == 1 ? 1 : n == 2 ? 2 : n == 3 ? 3 : n == 6 ? 4 : 5);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Gwrthodwyd mynediad gan y gweinydd"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Caewch y sesiwn"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Mae'r cysylltiad wedi'i gau."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Gwall cysylltu"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Ni lwyddwyd i lwytho'r cleient RDP."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Ni lwyddwyd i gyrraedd y giât"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Ni lwyddwyd i gychwyn y sesiwn RDP."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Datgysylltu"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Sgrin lawn"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Methiodd llaw-gyffwrdd y giât"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Gredydau anghyfreithlon."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Mae ffenestr y porwr ar goll"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Mae canfas y sesiwn ar goll"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Arddangosiad sesiwn ar goll"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Dogfen sesiwn ar goll"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Gwall rhwydwaith. Gwiriwch y cysylltiad a cheisiwch eto."
 
 msgid "No active sign-in. Open this page from the login screen."
 msgstr ""
+"Dim mewngofnodi gweithredol. Agorwch y dudalen hon o'r sgrin fewngofnodi."
 
 msgid "Password"
-msgstr ""
+msgstr "Cyfrinair"
 
 msgid "Paste"
-msgstr ""
+msgstr "Gludo"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Methiant i drafod protocol"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Ailgysylltu"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Desg O bell"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SESIWN WEDI'I CHAU"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Anfon Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Anfonwch destun y clipboard lleol i'r desg"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Nid yw storio sesiwn ar gael."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Mewngofnodi"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Methiant mewngofnodi."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Nid yw mewngofnodi ar gael ar hyn o bryd."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Yn mewngofnodi…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Mae'r mewngofnodi a storwyd yn andarllenadwy. Mewngofnodwch eto."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Gwrthododd y gweinydd y mewngofnodi"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Daeth y sesiwn i ben cyn iddi ddechrau."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "Mae'r porwr hwn yn blocio storio sesiynau; ni all mewngofnodi barhau."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Newid i sgrin lawn"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Sesiwn"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Desg O bell"
 
 msgid "Username"
-msgstr ""
+msgstr "Enw defnyddiwr"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Mae angen enw defnyddiwr a chyfrinair."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Enw defnyddiwr neu gyfrinair anghywir"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Fe wnaed eich tocyn i lawr, felly mae dod yn ôl yn golygu mewngofnodi eto."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "clipbord wedi'i anfon i'r sesiwn"
 
 msgid "connected"
-msgstr ""
+msgstr "wedi cysylltu"
 
 msgid "connecting"
-msgstr ""
+msgstr "yn cysylltu"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del wedi'i anfon"
 
 msgid "disconnected"
-msgstr ""
+msgstr "wedi datgysylltu"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "clipbord o bell yn barod — pwyswch Ctrl+C i'w gadw"

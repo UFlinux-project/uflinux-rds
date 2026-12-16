@@ -29,81 +29,97 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"ব্যৱহাৰ: uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"কমাণ্ডসমূহ:\n"
+"  status               কনফিগাৰেচন, লিষ্টেনাৰ আৰু ৰ’ষ্টাৰ সাৰাংশ\n"
+"  sessions             প্ৰতিটো লাইভ ছেচনৰ বাবে এটা লাইন\n"
+"  disconnect <id>      এটা ছেচন সমাপ্ত কৰা\n"
+"  apply <file>         এটা JSON কনফিগাৰেচন ব্ৰ’কাৰলৈ পঠিওৱা\n"
+"  enable               ছাৰ্ভিছটো ডিফল্ট ৰানলেভেলত যোগ কৰা\n"
+"  disable              ছাৰ্ভিছটো ডিফল্ট ৰানলেভেলৰ পৰা আঁতৰাই পেলোৱা\n"
+"  start                এতিয়া ছাৰ্ভিছটো আৰম্ভ কৰা\n"
+"  stop                 এতিয়া ছাৰ্ভিছটো বন্ধ কৰা\n"
+"\n"
+"বিকল্পসমূহ:\n"
+"  --socket <path>      নিয়ন্ত্ৰণ ছকেট (ডিফল্ট $UFLINUX_RDS_CONTROL_SOCKET বা\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           এই সহায় দেখুৱা\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket ৰ এটা পথৰ প্ৰয়োজন"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect-ৰ এটা session id-ৰ প্ৰয়োজন"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply-ৰ এটা configuration file-ৰ প্ৰয়োজন"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "configuration প্ৰয়োগ কৰা হ'ল"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker-এ কোনো state ঘূৰাই নিদিলে"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker-এ কোনো session ঘূৰাই নিদিলে"
 
 msgid "Service"
-msgstr ""
+msgstr "চৰ্ভিছ"
 
 msgid "enabled"
-msgstr ""
+msgstr "সক্ৰিয়"
 
 msgid "disabled"
-msgstr ""
+msgstr "নিষ্ক্ৰিয়"
 
 msgid "running"
-msgstr ""
+msgstr "চলি আছে"
 
 msgid "stopped"
-msgstr ""
+msgstr "বন্ধ"
 
 msgid "listening"
-msgstr ""
+msgstr "শুনি আছে"
 
 msgid "closed"
-msgstr ""
+msgstr "বন্ধ"
 
 msgid "required"
-msgstr ""
+msgstr "প্ৰয়োজন"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "বন্ধ, TLS মাত্ৰ"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "ৱেব:       অক্ৰিয়"
 
 msgid "Codecs"
-msgstr ""
+msgstr "ক’ডেকসমূহ"
 
 msgid "on"
-msgstr ""
+msgstr "চালু"
 
 msgid "off"
-msgstr ""
+msgstr "বন্ধ"
 
 msgid "Sessions"
-msgstr ""
+msgstr "ছেছনসমূহ"
 
 msgid "Fault"
-msgstr ""
+msgstr "ত্ৰুটি"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "ব্ৰ’কাৰে সংযোগ বন্ধ কৰিলে"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "ৰিম’ট ডেছ্কটপৰ ছেটিংছ আৰু ছেছনসমূহ পৰিচালনা কৰক"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "ৰিম’ট ডেছ্কটপ পৰিচালনা কৰিবলৈ প্ৰশাসকৰ প্ৰমাণীকৰণ প্ৰয়োজন"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "ৰিম’ট ডেছ্কটপ TLS চাৰ্টিফিকেট ইনষ্টল কৰক"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "ৰিম’ট ডেছ্কটপ চাৰ্টিফিকেট সলনি কৰিবলৈ প্ৰমাণীকৰণ প"

@@ -29,82 +29,98 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"ການໃຊ້ງານ: uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"ຄຳສັ່ງ:\n"
+"  status               ການຕັ້ງຄ່າ, ຜູ້ຟັງ ແລະ ສະຫຼຸບລາຍຊື່\n"
+"  sessions             ໜຶ່ງແຖວຕໍ່ໜຶ່ງເຊສຊັນສົດ\n"
+"  disconnect <id>      ຢຸດເຊສຊັນໜຶ່ງ\n"
+"  apply <file>         ສົ່ງການຕັ້ງຄ່າ JSON ໄປຍັງ broker\n"
+"  enable               ເພີ່ມບໍລິການເຂົ້າໃນ runlevel ຄ່າເລີ່ມຕົ້ນ\n"
+"  disable              ລຶບບໍລິການອອກຈາກ runlevel ຄ່າເລີ່ມຕົ້ນ\n"
+"  start                ເລີ່ມບໍລິການຕອນນີ້\n"
+"  stop                 ຢຸດບໍລິການຕອນນີ້\n"
+"\n"
+"ຕົວເລືອກ:\n"
+"  --socket <path>      ຊອກດັບຄວບຄຸມ (ຄ່າເລີ່ມຕົ້ນ $UFLINUX_RDS_CONTROL_SOCKET ຫຼື\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           ສະແດງຄຳແນະນຳນີ້\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket ຕ້ອງການເສັ້ນທາງ"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect ຕ້ອງການ session id"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply ຕ້ອງການໄຟລ໌ configuration"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "configuration ໄດ້ຖືກນຳໃຊ້ແລ້ວ"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker ສົ່ງຄືນສະຖານະບໍ່ມີ"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker ສົ່ງຄືນ session ບໍ່ມີ"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "ບໍລິການ"
 
 msgid "enabled"
-msgstr ""
+msgstr "ເປີດໃຊ້ແລ້ວ"
 
 msgid "disabled"
-msgstr ""
+msgstr "ຖືກປິດໃຊ້ງານ"
 
 msgid "running"
-msgstr ""
+msgstr "ກຳລັງເຮັດວຽກ"
 
 msgid "stopped"
-msgstr ""
+msgstr "ຫຍຸດແລ້ວ"
 
 msgid "listening"
-msgstr ""
+msgstr "ກຳລັງຟັງ"
 
 msgid "closed"
-msgstr ""
+msgstr "ປິດແລ້ວ"
 
 msgid "required"
-msgstr ""
+msgstr "ຈຳເປັ"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "ປິດ, TLS ເທົ່ານັ້ນ"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       ຖືກປິດໃຊ້ງານ"
 
 msgid "Codecs"
-msgstr ""
+msgstr "ຄໍເດັກຕ່າງໆ"
 
 msgid "on"
-msgstr ""
+msgstr "ເປີດ"
 
 msgid "off"
-msgstr ""
+msgstr "ປິດ"
 
 msgid "Sessions"
-msgstr ""
+msgstr "ເຊສຊັນ"
 
 msgid "Fault"
-msgstr ""
+msgstr "ຄວາມຜິດພາດ"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "ບຣໍເຄີໄດ້ປິດການເຊື່ອມຕໍ່"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "ຈັດການການຕັ້ງຄ່າ ແລະ ເຊສຊັນຂອງ Remote Desktop"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "ຕ້ອງມີການພິສູດຕົວຜູ້ບໍລິຫານ ເພື່ອຈັດການ Remote Desktop"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "ຕິດຕັ້ງໃບຢັ້ງຢືນ TLS ຂອງ Remote Desktop"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "ຕ້ອງ"

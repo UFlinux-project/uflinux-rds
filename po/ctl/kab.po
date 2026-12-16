@@ -29,82 +29,102 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Ismeghl: uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"Kmand:\n"
+" status               Summarju tal-konfigurazzjoni, listener u roster\n"
+"  sessions             Linja waħda għal kull sessjoni diretta\n"
+"  disconnect <id>      Ittemm sessjoni waħda\n"
+"  apply <file>         Ibghat konfigurazzjoni JSON lill-broker\n"
+"  enable               Żid is-servizz mal-runlevel default\n"
+"  disable              Neħħi s-servizz mir-runlevel default\n"
+"  start                Ibda s-servizz issa\n"
+"  stop                 Waqqaf is-servizz issa\n"
+"\n"
+"Options:\n"
+"  --socket <path>      Kontroll socket (default $UFLINUX_RDS_CONTROL_SOCKET jew\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Ur dan l-għajnuna\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket iḥḍar waddan"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect iḥḍar session id"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply iḥḍar fayl taḥrīḍ"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "taḥrīḍ ġar"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker ma ḏerḥ l-ebda stat"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker ma ḏerḥ l-ebda sessions"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Ameẓlu"
 
 msgid "enabled"
-msgstr ""
+msgstr "ḥatt"
 
 msgid "disabled"
-msgstr ""
+msgstr "Inaktive"
 
 msgid "running"
-msgstr ""
+msgstr "aṭṭal"
 
 msgid "stopped"
-msgstr ""
+msgstr "waqaf"
 
 msgid "listening"
-msgstr ""
+msgstr "yismaḥ"
 
 msgid "closed"
-msgstr ""
+msgstr "għalaq"
 
 msgid "required"
-msgstr ""
+msgstr "meħtieġ"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "mout, TLS biss"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       diżabilité"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kodèks"
 
 msgid "on"
-msgstr ""
+msgstr "aktif"
 
 msgid "off"
-msgstr ""
+msgstr "mitfi"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sesyon"
 
 msgid "Fault"
-msgstr ""
+msgstr "Defekt"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker ghezoul il-konnessjoni"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Jirreġola l-issettjar u s-sessions ta' Remote Desktop"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"L-autentifikazzjoni tal-amministratur hija meħtieġa biex tirreġola Remote "
+"Desktop"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Installa ċ-ċertifikat TLS ta' Remote Desktop"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"L-autentifikazzjoni hija meħtieġa biex tibdel iċ-ċertifikat ta' Remote "
+"Desktop"

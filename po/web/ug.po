@@ -12,25 +12,25 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "سېرۋېر تەرىپىدىن كىرىش رۇخسەت قىلىنمىدى"
 
 msgid "Close the session"
-msgstr ""
+msgstr "سېسسىيەنى ياپ"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "ئۇلاش ياپىلدى."
 
 msgid "Connection error"
-msgstr ""
+msgstr "ئۇلاش خاتالىقى"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP كلىيېنتىنى يۈكلەش مۇمكىن بولمىدى."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "گېيتۋېيغا يېتىش مۇمكىن بولمىدى"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP سېسسىيەسىنى باشلاش مۇمكىن بولمىدى."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
@@ -40,31 +40,31 @@ msgid "Disconnect"
 msgstr "ئۈز"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "پۈتۈن ئېكران"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "گېيتۋېي قول ئېلىشىشى مۇۋەپپەقىيەتسىز بولدى"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "كۇرسورلار كۈچكە ئىگە ئەمەس."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "براۋزېر دېرىجىسى يوق"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "سېسسىيە كانۋاسى يوق"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "يوقاپ كەتكەن سېسسىيە كۆرسىتىلىشى"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "يوقاپ كەتكەن سېسسىيە ھۆججىتى"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "تور خاتالىقى. ئۇلاشنى تەكشۈرۈڭ ۋە قايتا سىناڭ."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "ھازىر ئاكتىپ كىرىش يوق. بۇ بەتكە كىرىش ئېكرانىدىن كىرىڭ."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -75,87 +75,88 @@ msgid "Paste"
 msgstr "چاپلا"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "پروتوكول سۆھبىتى مۇۋەپپەقىيەتسىز بولدى"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "قايتا ئۇلاش"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "يىراقتىكى ئۈستەل ئۈستى"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "سېسسىيە يېپىلدى"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del ئەۋەتىڭ"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "يەرلىك كلېپبورد تېكىستىنى رازمېر ئېكرانىغا ئەۋەتىڭ"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "سېسسىيە ساقلاش مۇمكىن ئەمەس."
 
 msgid "Sign in"
-msgstr ""
+msgstr "كىرىڭ"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "كىرىش مۇۋەپپەقىيەتسىز بولدى."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "ھازىر كىرىش مۇمكىن ئەمەس."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "كىرىش جەريانىدا…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "ساقلانغان كىرىش ئۇقۇلمايدۇ. قايتا كىرىڭ."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "سېرۋېر كىرىشنى رەت قىلدى"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "سېسسىيە باشلىنىشتىن بۇرۇن ئاخىرلاشتى."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "بۇ براۋزېر سېسسىيە ساقلاشنى توسىدۇ؛ كىرىش داۋاملاشتۇرۇلالمايدۇ."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "پۈتۈن ئېكرانغا ئالماشتۇر"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — سېسسىيە"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux يىراق ئېكران"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "ئىشلەتكۈچى ئاتى"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "ئىسىم ۋە پارول تەلەپ قىلىنىدۇ."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "خاتا ئىسىم ياكى پارول"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"سىزنىڭ توكېنىڭىز ئىشلىتىلىپ بولدى، شۇڭا قايتىش قايتا كىرىشنى بىلدۈرىدۇ."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "كلېپبورد سېسسىيەگە ئەۋەتىلدى"
 
 msgid "connected"
-msgstr ""
+msgstr "ئۇلاشقان"
 
 msgid "connecting"
-msgstr ""
+msgstr "ئۇلاۋاتىدۇ"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del ئەۋەتىلدى"
 
 msgid "disconnected"
-msgstr ""
+msgstr "ئۇلىنىش ئۈزۈلدى"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "يىراقتىكى كليپبورد تەييار — ئۇنى ساقلاش ئۈچۈن Ctrl+C نى باسىڭ"

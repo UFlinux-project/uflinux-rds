@@ -12,145 +12,147 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "צוטריט אפגעזאגט דורך דעם סערווער"
 
 msgid "Close the session"
-msgstr ""
+msgstr "פארמאך די סעשאן"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "פארבינדונג פארמאכט."
 
 msgid "Connection error"
-msgstr ""
+msgstr "פארבינדונג־טעות"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "האט נישט געקענט לאדן דעם RDP־קליענט."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "האט נישט געקענט דערגרייכן דעם גייטוויי"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "האט נישט געקענט אנהייבן די RDP־סעשאן."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "אָפּשטעלן פֿאַרבינדונג"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "פולער עקראן"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "דער גייטוויי־האנדשייק איז דורכגעפאלן"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "אומגילטיקע קרעדענציאלן."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "בלעטערער־פענצטער פעלנדיק"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "סעשאן־קאנוואס פעלנדיק"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "פֿעלנדיקע סעסיע־אַנצייגונג"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "פֿעלנדיק סעסיע־דאָקומענט"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "נעצווערק־טעות. קאָנטראָליר די פֿאַרבינדונג און פּרוּוו נאָך אַ מאָל."
 
 msgid "No active sign-in. Open this page from the login screen."
 msgstr ""
+"קיין אַקטיווער איינשרייבונג. עפֿן דעם בלאַט פֿון דעם איינשרייב־עקראַן."
 
 msgid "Password"
-msgstr ""
+msgstr "פּאַראָל"
 
 msgid "Paste"
-msgstr ""
+msgstr "אַריינקלעפּן"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "פּראָטאָקאָל־פֿאַרהאַנדלונג איז דורכגעפֿאַלן"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "זיך ווידער פֿאַרבינדן"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "ווייטער דעסקטאָפּ"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "סעסיע פֿאַרמאַכט"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "שיק Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "שיק דעם לאָקאַלן קליפּבאָרד־טעקסט צום דעסקטאָפּ"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "סעשאַן־סטאָרידזש איז נישט פֿאַראַן."
 
 msgid "Sign in"
-msgstr ""
+msgstr "אַרייַנטרעטן"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "דאָס אַרייַנטרעטן איז דורכגעפֿאַלן."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "איינלאָגן איז איצט נישט פֿאַראַן."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "לאָגט זיך איין…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "דער אויפֿגעהיטער איינלאָג איז נישט לייענבאַר. לאָג זיך ווידער איין."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "דער סערווער האָט אָפּגעזאָגט דעם לאָגאָן"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "די סעסיע איז געענדיקט געוואָרן איידער זי האָט זיך אָנגעהויבן."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"דער בלעטערער בלאָקירט סעסיע־סטאָרידזש; מען קען נישט פֿאָרזעצן מיט איינלאָגן."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "שאַלט איין פולער עקראַן"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — סעסיע"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux ווייטער דעסקטאָפּ"
 
 msgid "Username"
-msgstr ""
+msgstr "באַניצער־נאָמען"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "באַניצער־נאָמען און פּאַראָל זענען נייטיק."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "פֿאַלשער באַניצער־"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "דיין טאָקען איז אויסגענוצט געו"
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "קליפבאָרד געשיקט צו סעסיע"
 
 msgid "connected"
-msgstr ""
+msgstr "פֿאַרבונדן"
 
 msgid "connecting"
-msgstr ""
+msgstr "פֿאַרבינדט זיך"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del געשיקט"
 
 msgid "disconnected"
-msgstr ""
+msgstr "אָפּגעשטעלט"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "ווייטער קליפבאָרד גרייט — דריק Ctrl+C כּדי עס צו האַלטן"

@@ -12,25 +12,25 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Сервер тарапынан қатынас берілмеді"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Сеансты жабыңыз"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Қосылым жабылды."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Қосылым қатесі"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP клиентін жүктеу мүмкін болмады."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Шлюзге қосыла алмады"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP сеансын бастау мүмкін болмады."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
@@ -40,31 +40,31 @@ msgid "Disconnect"
 msgstr "Байланысты үзу"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Толық экран"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Шлюздегі қол алысу сәтсіз аяқталды"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Жарамсыз аутентификация деректері."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Браузер терезесі жоқ"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Сеанс канвасы жоқ"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Сеанстың көрсетілуі жоқ"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Сеанс құжаты жоқ"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Желілік қате. Қосылымды тексеріп, қайта орындаңыз."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Белсенді кіру жоқ. Осы бетті кіру экранынан ашыңыз."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -75,87 +75,89 @@ msgid "Paste"
 msgstr "Кірістіру"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Протокол туралы келіссөз сәтсіз аяқталды"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Қайта қосылу"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "Қашықтағы жұмыс үстелі"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "СЕАНС ЖАБЫЛДЫ"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del жібер"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Жергілікті алмасу буферіндегі мәтінді жұмыс үстеліне жібер"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Сеанс сақтауы қолжетімсіз."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Кіру"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Кіру сәтсіз аяқталды."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Қазір кіру қолжетімсіз."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Кіру…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Сақталған кіру оқылмайды. Қайта кіріңіз."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Сервер кіруден бас тартты"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Сеанс басталмай тұрып аяқталды."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "Бұл браузер сеанс сақтауын блоктайды; кіру жалғастырыла алмайды."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Толық экран режимін ауыстыру"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Сеанс"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Қашықтағы жұмыс үстелі"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Пайдаланушы аты"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Пайдаланушы аты мен құпия сөз қажет."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Қате пайдаланушы аты немесе құпия сөз"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Сіздің токеніңіз таусылды, сондықтан қайта оралу қайта кіруді білдіреді."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "алмасу буфері сеансқа жіберілді"
 
 msgid "connected"
-msgstr ""
+msgstr "қосылған"
 
 msgid "connecting"
-msgstr ""
+msgstr "қосып жатыр"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del жіберілді"
 
 msgid "disconnected"
-msgstr ""
+msgstr "ажыратылған"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
 msgstr ""
+"қашықтағы алмасу буфері дайын — оны сақтау үшін Ctrl+C пернелерін басыңыз"

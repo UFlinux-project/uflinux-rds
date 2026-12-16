@@ -29,81 +29,97 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"ಬಳಕೆ: uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"ಆದೇಶಗಳು:\n"
+"  status               ಕಾನ್ಫಿಗರೇಶನ್, ಲಿಸನರ್ ಮತ್ತು ರೋಸ್ಟರ್ ಸಾರಾಂಶ\n"
+"  sessions             ಪ್ರತಿ ಲೈವ್ ಸೆಷನ್‌ಗೆ ಒಂದು ಸಾಲು\n"
+"  disconnect <id>      ಒಂದು ಸೆಷನ್ ಅನ್ನು ಕೊನೆಗೊಳಿಸು\n"
+"  apply <file>         ಬ್ರೋಕರ್‌ಗೆ JSON ಕಾನ್ಫಿಗರೇಶನ್ ಅನ್ನು ಪುಶ್ ಮಾಡಿ\n"
+"  enable               ಸೇವೆಯನ್ನು ಡೀಫಾಲ್ಟ್ ರನ್‌ಲೆವೆಲ್‌ಗೆ ಸೇರಿಸಿ\n"
+"  disable              ಸೇವೆಯನ್ನು ಡೀಫಾಲ್ಟ್ ರನ್‌ಲೆವೆಲ್‌ನಿಂದ ತೆಗೆದುಹಾಕಿ\n"
+"  start                ಸೇವೆಯನ್ನು ಈಗ ಪ್ರಾರಂಭಿಸಿ\n"
+"  stop                 ಸೇವೆಯನ್ನು ಈಗ ನಿಲ್ಲಿಸಿ\n"
+"\n"
+"ಆಯ್ಕೆಗಳು:\n"
+"  --socket <path>      ನಿಯಂತ್ರಣ ಸಾಕೆಟ್ (ಡೀಫಾಲ್ಟ್ $UFLINUX_RDS_CONTROL_SOCKET ಅಥವಾ\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           ಈ ಸಹಾಯವನ್ನು ತೋರಿಸು\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket ಗೆ ಮಾರ್ಗ ಬೇಕು"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect ಗೆ session id ಬೇಕು"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply ಗೆ configuration file ಬೇಕು"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "configuration ಅನ್ವಯಿಸಲಾಗಿದೆ"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker ಯಾವುದೇ state ನ್ನು ಹಿಂತಿರುಗಿಸಲಿಲ್ಲ"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker ಯಾವುದೇ sessions ನ್ನು ಹಿಂತಿರುಗಿಸಲಿಲ್ಲ"
 
 msgid "Service"
-msgstr ""
+msgstr "ಸೇವೆ"
 
 msgid "enabled"
-msgstr ""
+msgstr "ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ"
 
 msgid "disabled"
-msgstr ""
+msgstr "ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ"
 
 msgid "running"
-msgstr ""
+msgstr "ಚಾಲನೆಯಲ್ಲಿದೆ"
 
 msgid "stopped"
-msgstr ""
+msgstr "ನಿಲ್ಲಿಸಲಾಗಿದೆ"
 
 msgid "listening"
-msgstr ""
+msgstr "ಕೇಳುತ್"
 
 msgid "closed"
-msgstr ""
+msgstr "ಮುಚ್ಚಲಾಗಿದೆ"
 
 msgid "required"
-msgstr ""
+msgstr "ಅಗತ್ಯ"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "ಆಫ್, TLS ಮಾತ್ರ"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "ವೆಬ್:       ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ"
 
 msgid "Codecs"
-msgstr ""
+msgstr "ಕೋಡೆಕ್‌ಗಳು"
 
 msgid "on"
-msgstr ""
+msgstr "ಆನ್"
 
 msgid "off"
-msgstr ""
+msgstr "ಆಫ್"
 
 msgid "Sessions"
-msgstr ""
+msgstr "ಸೆಷನ್‌ಗಳು"
 
 msgid "Fault"
-msgstr ""
+msgstr "ದೋಷ"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "ಬ್ರೋಕರ್ ಸಂಪರ್ಕವನ್ನು ಮುಚ್ಚಿತು"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "ರಿಮೋಟ್ ಡೆಸ್ಕ್‌ಟಾಪ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು ಸೆಷನ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸಿ"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "ರಿಮೋಟ್ ಡೆಸ್ಕ್‌ಟಾಪ್ ಅನ್ನು ನಿರ್ವಹಿಸಲು ಆಡ್ಮಿನಿಸ್ಟ್ರೇಟರ್ ಪ್ರಮಾಣೀಕರಣ ಅಗತ"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "ರಿಮೋಟ್ ಡೆಸ್ಕ್ಟಾಪ್ TLS ಪ್ರಮಾಣಪತ್ರವನ್ನು ಸ್ಥಾಪಿಸಿ"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "ರಿಮೋಟ್ ಡೆಸ್ಕ್ಟಾಪ್ ಪ್ರಮಾಣ"

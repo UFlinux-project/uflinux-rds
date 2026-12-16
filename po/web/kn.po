@@ -12,58 +12,58 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "ಸರ್ವರ್‌ನಿಂದ ಪ್ರವೇಶ ನಿರಾಕರಿಸಲಾಗಿದೆ"
 
 msgid "Close the session"
-msgstr ""
+msgstr "ಸೆಷನ್ ಮುಚ್ಚಿ"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "ಸಂಪರ್ಕ ಮುಚ್ಚಲಾಗಿದೆ."
 
 msgid "Connection error"
-msgstr ""
+msgstr "ಸಂಪರ್ಕ ದೋಷ"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP ಕ್ಲೈಂಟ್ ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "ಗೇಟ್‌ವೇಗೆ ತಲುಪಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP ಸೆಷನ್ ಪ್ರಾರಂಭಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "ಡಿಸ್ಕನೆಕ್ಟ್"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "ಫುಲ್‌ಸ್ಕ್ರೀನ್"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "ಗೇಟ್‌ವೇ ಹ್ಯಾಂಡ್‌ಶೇಕ್ ವಿಫ"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "ಅಮಾನ್ಯ ಪ್ರಮಾಣಪತ್ರಗಳು."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "ಬ್ರೌಸರ್ ವಿಂಡೋ ಕಾಣೆಯಾಗಿದೆ"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "ಸೆಷನ್ ಕ್ಯಾನ್ವಾಸ್ ಕಾಣೆಯಾಗಿದೆ"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "ಸೆಷನ್ ಪ್ರದರ್ಶನ ಕಾಣೆಯಾಗಿದೆ"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "ಸೆಷನ್ ದಾಖಲೆ ಕಾಣೆಯಾಗಿದೆ"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "ನೆಟ್‌ವರ್ಕ್ ದೋಷ. ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "ಯಾವುದೇ ಸಕ್ರಿಯ ಸೈನ್-ಇನ್ ಇಲ್ಲ. ಲಾಗಿನ್ ಪರದೆಯಿಂದ ಈ ಪುಟವನ್ನು ತೆರೆಯಿರಿ."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -74,86 +74,90 @@ msgid "Paste"
 msgstr "ಅಂಟಿಸು"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "ಪ್ರೋಟೋಕಾಲ್ ಮಾತುಕತೆ ವಿಫಲವಾಯಿತು"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "ಮರುಸಂಪರ್ಕಿಸಿ"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "ರಿಮೋಟ್ ಡೆಸ್ಕ್‌ಟಾಪ್"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "ಸೆಷನ್ ಮುಚ್ಚಲಾಗಿದೆ"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del ಕಳುಹಿಸಿ"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "ಸ್ಥಳೀಯ ಕ್ಲಿಪ್‌ಬೋರ್"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "ಸೆಷನ್ ಸಂಗ್"
 
 msgid "Sign in"
-msgstr ""
+msgstr "ಲಾಗ್ ಇನ್ ಮಾಡಿ"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "ಸೈನ್-ಇನ್ ವಿಫಲವಾಯಿತು."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "ಸೈನ್-ಇನ್ ಈಗ ಲಭ್ಯವಿಲ್ಲ."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "ಲಾಗ್‌ಇನ್ ಆಗುತ್ತಿದೆ…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "ಸಂಗ್ರಹಿಸಿದ ಲಾಗ್‌ಇನ್ ಓದಲಾಗುವುದಿಲ್ಲ. ಮತ್ತೆ ಲಾಗ್‌ಇನ್ ಮಾಡಿ."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "ಸರ್ವರ್ ಲಾಗನ್ ನಿರಾಕರಿಸಿತು"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "ಸೆಷನ್ ಪ್ರಾರಂಭವಾಗುವ ಮೊದಲೇ ಕೊನೆಗೊಂಡಿತು."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"ಈ ಬ್ರೌಸರ್ ಸೆಷನ್ ಸಂಗ್ರಹಣೆಯನ್ನು ನಿರ್ಬಂಧಿಸುತ್ತದೆ; ಲಾಗ್‌ಇನ್ ಮುಂದುವರಿಯಲು "
+"ಸಾಧ್ಯವಿಲ್ಲ."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "ಫುಲ್‌ಸ್ಕ್ರೀನ್ ಟೋಗಲ್ ಮಾಡಿ"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — ಸೆಷನ್"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux ರಿಮೋಟ್ ಡೆಸ್ಕ್‌ಟಾಪ್"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "ಬಳಕೆದಾರಹೆಸರು"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "ಬಳಕೆದಾರಹೆಸರು ಮತ್ತು ಪಾಸ್‌ವರ್ಡ್ ಅಗತ್ಯವಿದೆ."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "ತಪ್ಪು ಬಳಕೆದಾರಹೆಸರು ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"ನಿಮ್ಮ ಟೋಕನ್ ಖರ್ಚಾಗಿದೆ; ಆದ್ದರಿಂದ ಮರಳಿ ಬರುವುದು ಮತ್ತೆ ಲಾಗ್ ಇನ್ ಮಾಡುವುದನ್ನು "
+"ಅರ್ಥೈಸುತ್ತದೆ."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "ಸೆಷನ್‌ಗೆ ಕ್ಲಿಪ್‌ಬೋರ್ಡ್ ಕಳುಹಿಸಲಾಗಿದೆ"
 
 msgid "connected"
-msgstr ""
+msgstr "ಸಂಪರ್ಕಿತ"
 
 msgid "connecting"
-msgstr ""
+msgstr "ಸಂಪರ್ಕಿಸುತ್ತಿದೆ"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del ಕಳುಹಿಸಲಾಗಿದೆ"
 
 msgid "disconnected"
-msgstr ""
+msgstr "ಸಂಪರ್ಕ ಕಡಿತಗೊಂಡಿದೆ"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "ರಿಮೋಟ್ ಕ್ಲಿಪ್‌ಬೋರ್ಡ್ ಸಿದ್ಧ — ಅದನ್ನು ಉಳಿಸಲು Ctrl+C ಒತ್ತಿ"

@@ -12,146 +12,146 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "සර්වරය විසින් ප්‍රවේශය තහනම් කරන ලදී"
 
 msgid "Close the session"
-msgstr ""
+msgstr "සෙෂනය වසන්න"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "සම්බන්ධතාවය වසා ඇත."
 
 msgid "Connection error"
-msgstr ""
+msgstr "සම්බන්ධතා දෝෂය"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP ක්ලයන්ට් පැටවිය නොහැකි විය."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "ගේට්වේ වෙත ළඟා විය නොහැකි විය"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP සෙෂනය ආරම්භ කළ නොහැකි විය."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "විසන්ධි කරන්න"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "සම්පූර්ණ තිරය"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "ගේට්වේ හෑන්ඩ්ෂේක් අසාර්ථ"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "අවලංගු සත්‍යාපන තොරතුරු."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "බ්‍රවුසර වින්ඩෝව නොමැත"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "සෙෂන් කැන්වස් නොමැත"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "අතුරුදහන් වූ සැසි ප්‍රදධ්නය"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "අතුරුදහන් වූ සැසි ලේඛනය"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "ජාල දෝෂය. සම්බන්ධතාවය පරීක්ෂා කර නැවත උත්සාහ කරන්න."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "සක්‍රීය සයින්-ඉන් නොමැත. ලොගින් තිරයෙන් මෙම පිටුව විවෘත කරන්න."
 
 msgid "Password"
-msgstr ""
+msgstr "මුරපදය"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Paste"
 msgstr "අලවන්න"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "ප්‍රොටෝකෝල සාකච්ඡාව අසාර්ථක විය"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "නැවත සම්බන්ධ වන්න"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "රිමෝට් ඩෙස්ක්ටොප්"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "සැසිය වසා ඇත"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del යැවන්න"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "ප්‍රාදේශීය ක්ලිප්"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "සෙෂන් ගබඩාව ලබ"
 
 msgid "Sign in"
-msgstr ""
+msgstr "සියල්ලට පිවිසෙන්න"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "සයින්-ඉන් අසාර්ථක විය."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "දැනට සයින්-ඉන් ලබා ගත නොහැක."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "සයින් ඉන් කරමින්…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "ගබඩා කළ සයින් ඉන් කියවිය නොහැක. නැවත සයින් ඉන් කරන්න."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "සර්වරය ලොගොන් ප්‍රතික්ෂේප කළේය"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "සෙෂනය ආරම්භ වීමට පෙර අවසන් විය."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "මෙම බ්‍රවුසරය සෙෂන් ගබඩාව අවහිර කරයි; සයින් ඉන් දිගටම කරගෙන යා නොහැක."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "සම්පූර්ණ තිරය සක්‍රීය/අක්‍රීය කරන්න"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — සෙෂන්"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux රිමෝට් ඩෙස්ක්ටොප්"
 
 msgid "Username"
-msgstr ""
+msgstr "පරිශීලක නම"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "පරිශීලක නාමය සහ මුරපදය අවශ්‍ය වේ."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "නිවැරදි නොවන පරිශීලක නාමය හෝ"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "ඔබේ ටෝකනය වියදම් වී ඇත; එබැවින් ආපසු එන්නේ නැවත සයින් ඉන් වීමයි."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "සැසියට යැවූ ක්ලිප්බෝඩ්"
 
 msgid "connected"
-msgstr ""
+msgstr "සම්බන්ධ"
 
 msgid "connecting"
-msgstr ""
+msgstr "සම්බන්ධ කරමින්"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del යැවීම"
 
 msgid "disconnected"
-msgstr ""
+msgstr "විසන්ධිත"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "දුරස්ථ ක්ලිප්බෝඩ් සූදානම් — එය තබා ගැනීමට Ctrl+C ඔබන්න"

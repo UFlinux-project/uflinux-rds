@@ -12,145 +12,147 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Gihîştin ji aliyê server ve hat redkirin"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Seansê bigire"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Pêwendiya hat girtin."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Çewtiya pêwendiyan"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Nekarî klîyenta RDP were barkirin."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Nekarî bigihîje gatewayê"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Nekarî seansa RDP dest pê bike."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Qut bike"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Ekranê tevahî"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Destlêdana gatewayê têk çû"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Agahiyên têketinê derbasdar nînin."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Pencereya gerok winda ye"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Canvasa seansê winda ye"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Nîşandana danişînê tune"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Belgeya danişînê tune"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Çewtiya torê. Girêdanê kontrol bike û careke din biceribîne."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Têketina çalak tune. Ev rûpel ji ekranê têketinê veke."
 
 msgid "Password"
-msgstr ""
+msgstr "Şîfre"
 
 msgid "Paste"
-msgstr ""
+msgstr "Lêkixe"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Danûstandina protokolê şikest"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Ji nû ve girêde"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Maseya Dûr"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "DANIŞÎN GIRTÎ"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Bişîne Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Nivîsa klîba herêmî bişîne ser maseyê"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Depokirina danişînê berdest nîne."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Têkeve"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Têketin têk çû."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Niha têketin berdest nîne."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Têketin pêk tê…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Têketina hilanîn ne xwendinbar e. Dîsa têkeve."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Server têketin red kir."
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Seans berî ku dest pê bike bi dawî bû."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "Ev gerok hilanîna seansê asteng dike; têketin nikare berdewam bike."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Dîmendera tevahî vekirî/veşartî bike"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Seans"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "Maseya Dûr a UFlinux"
 
 msgid "Username"
-msgstr ""
+msgstr "Navê bikarhêner"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Navê bikarhêner û şîfre pêwîst in."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Navê bikarhêner an şîfre çewt e"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Tokena te hatibû xerckirin, ji ber vê yekê vegerîn tê wateya ku dîsa têkevî "
+"hesabê."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "clipboard bo sesyonê hate şandin"
 
 msgid "connected"
-msgstr ""
+msgstr "girêdayî"
 
 msgid "connecting"
-msgstr ""
+msgstr "di pêwendiyê de"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del hate şandin"
 
 msgid "disconnected"
-msgstr ""
+msgstr "qutbûyî"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "clipboarda dûr amade ye — ji bo ku wê biparêzî, Ctrl+C bitikîne"

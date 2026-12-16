@@ -29,81 +29,100 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Хэрэглээ: uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"Командууд:\n"
+"  status               Тохиргоо, листенер ба ростерын хураангуй\n"
+"  sessions             Шууд сесс тус бүрт нэг мөр\n"
+"  disconnect <id>      Нэг сессийг зогсоо\n"
+"  apply <file>         JSON тохиргоог брокер руу дарна уу\n"
+"  enable               Үйлчилгээг өгөгдсөн ажиллагааны түвшинд нэмнэ үү\n"
+"  disable              Үйлчилгээг өгөгдсөн ажиллагааны түвшнээс хассана уу\n"
+"  start                Үйлчилгээг одоо эхлүүлнэ үү\n"
+"  stop                 Үйлчилгээг одоо зогсооно уу\n"
+"\n"
+"Сонголтууд:\n"
+"  --socket <path>      Хяналтын залгуур (өгөгдсөн $UFLINUX_RDS_CONTROL_SOCKET эсвэл\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Энэ тусламжийг харуула\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket зам шаардлагатай"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect сессийн id шаардлагатай"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply тохиргооны файл шаардлагатай"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "тохиргоог хэрэглэсэн"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker төлөв буцаагаагүй"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker сесс буцаагаагүй"
 
 msgid "Service"
-msgstr ""
+msgstr "Үйлчилгээ"
 
 msgid "enabled"
-msgstr ""
+msgstr "идэвхжсэн"
 
 msgid "disabled"
-msgstr ""
+msgstr "идэвхгүй болгосон"
 
 msgid "running"
-msgstr ""
+msgstr "ажиллаж байна"
 
 msgid "stopped"
-msgstr ""
+msgstr "зогсоосон"
 
 msgid "listening"
-msgstr ""
+msgstr "сонсож байна"
 
 msgid "closed"
-msgstr ""
+msgstr "хаагдсан"
 
 msgid "required"
-msgstr ""
+msgstr "шаардлагатай"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "унтраасан, зөвхөн TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Вэб:       идэвхгүйжсэн"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Кодекууд"
 
 msgid "on"
-msgstr ""
+msgstr "асаалттай"
 
 msgid "off"
-msgstr ""
+msgstr "унтраалсан"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Сессууд"
 
 msgid "Fault"
-msgstr ""
+msgstr "Алдаа"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "брокер холболтыг хаалаа"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Алсын ажлын ширээний тохиргоо болон сессуудыг удирдах"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Алсын ажлын ширээг удирдахын тулд администраторын баталгаажуулалт "
+"шаардлагатай"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Алсын ажлын ширээний TLS гэрчилгээг суулгах"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Алсын ажлын ширээний гэрчилгээг өөрчлөхийн тулд баталгаажуулалт шаардлагатай"

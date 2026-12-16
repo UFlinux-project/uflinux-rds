@@ -29,81 +29,101 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Ишлатилиши: uflinux-rdsctl [ОПСИОНЛАР] <COMMAND>\n"
+"\n"
+"Буйруқлар:\n"
+"  статус               Конфигуратсия, тингловчи ва рўйхат хулосаси\n"
+"  сессионс             Ҳар бир жонли сеанс учун битта қатор\n"
+"  дисцоннецт <id>      Бир сеансни тугатиш\n"
+"  апплй <file>         ЖСОН конфигуратсиясини брокерга юбориш\n"
+"  энабле               Хизматни стандарт рунлевелга қўшиш\n"
+"  дисабле              Хизматни стандарт рунлевелдан олиб ташлаш\n"
+"  старт                Хизматни ҳозир ишга тушириш\n"
+"  стоп                 Хизматни ҳозир тўхтатиш\n"
+"\n"
+"Опсионлар:\n"
+"  --socket <path>      Соцкетни бошқариш (стандарт $УФЛИНУХ_РДС_ЦОНТРОЛ_СОЦКЕТ ёки\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -ҳ, --help           Ушбу ёрдамни кўрсатиш\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket йўл талаб қилади"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "дисцоннецт сессия ИД-си талаб қилади"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "апплй конфигуратсия файли талаб қилади"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "конфигуратсия қўлланилди"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "брокер ҳеч қандай ҳолатни қайтармади"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "брокер ҳеч қандай сессияни қайтармади"
 
 msgid "Service"
-msgstr ""
+msgstr "Хизмат"
 
 msgid "enabled"
-msgstr ""
+msgstr "фаоллаштирилган"
 
 msgid "disabled"
 msgstr "ўчирилган"
 
 msgid "running"
-msgstr ""
+msgstr "ишлаётган"
 
 msgid "stopped"
-msgstr ""
+msgstr "тўхтатилган"
 
 msgid "listening"
-msgstr ""
+msgstr "тинглаётган"
 
 msgid "closed"
-msgstr ""
+msgstr "ёпилган"
 
 msgid "required"
-msgstr ""
+msgstr "талаб қилинади"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "ўчирилган, фақат ТЛС"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Веб:       ўчирилган"
 
 msgid "Codecs"
 msgstr "Кодеклар"
 
 msgid "on"
-msgstr ""
+msgstr "ёқилган"
 
 msgid "off"
-msgstr ""
+msgstr "ўчирилган"
 
 msgid "Sessions"
 msgstr "Сессиялар"
 
 msgid "Fault"
-msgstr ""
+msgstr "Носозлик"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "брокер алоқани ёпди"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Узактан иш столи созламалари ва сессияларини бошқариш"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Узактан иш столини бошқариш учун администратор аутентификатсияси талаб "
+"қилинади"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Узактан иш столи ТЛС сертификатини ўрнатиш"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Узактан иш столи сертификатини ўзгартириш учун аутентификатсия талаб "
+"қилинади"

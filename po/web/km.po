@@ -12,58 +12,58 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "ការចូលប្រើត្រូវបានបដិសេធ​ដោយ​ម៉ាស៊ីនមេ"
 
 msgid "Close the session"
-msgstr ""
+msgstr "បិទសេសសិន"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "ការតភ្ជាប់ត្រូវបានបិទ។"
 
 msgid "Connection error"
-msgstr ""
+msgstr "កំហុសការតភ្ជាប់"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "មិនអាចផ្ទុកកម្មវិធី RDP client បានទេ។"
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "មិនអាចទៅដល់ហ្គេតវេយ៍បានទេ"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "មិនអាចចាប់ផ្តើមសេសសិន RDP បានទេ។"
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "ផ្តាច់ការតភ្ជាប់"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "អេក្រង់ពេញ"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "ការចាប់ដៃហ្គេតវេយ៍បរាជ័យ"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "ព័ត៌មានសម្គាល់មិ"
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "បង្អួចកម្មវិធីរុករកបាត់"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "ផ្ទាំងគំនូរសេសសិនបាត់"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "ការបង្ហាញសេសសិនបាត់"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "ឯកសារសេសសិនបាត់"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "កំហុសបណ្តាញ។ សូមពិនិត្យការតភ្ជាប់ ហើយសាកល្បងម្តងទៀត។"
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "គ្មានការចូលប្រើសកម្ម។ សូមបើកទំព័រនេះពីអេក្រង់ចូលប្រើ។"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -74,86 +74,87 @@ msgid "Paste"
 msgstr "បិទភ្ជាប់"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "ការចរចាពិធីការបរាជ័យ"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "ភ្ជាប់ឡើងវិញ"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "ផ្ទៃតុពីចម្ងាយ"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "សេសសិនបានបិទ"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "ផ្ញើ Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "ផ្ញើអត្ថបទក្លីបប៊រក្នុងម៉ាស៊ីនទៅផ្ទៃតុ"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "ការផ្ទុកសេសសិនមិនអាចប្រើបាន។"
 
 msgid "Sign in"
-msgstr ""
+msgstr "ចូល"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "ការចូលគណនីបរាជ័យ។"
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "ការចូលគណនីមិនអាចប្រើបាននៅពេល"
 
 msgid "Signing in…"
-msgstr ""
+msgstr "កំពុងចូល…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "ការចូលដែលបានរក្សាទុកមិនអាចអានបាន។ សូមចូលម្តងទៀត។"
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "ម៉ាស៊ីនមេបានបដិសេធការចូល"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "វគ្គប្រើប្រាស់បានបញ្ចប់មុនពេលចាប់ផ្តើម។"
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"កម្មវិធីរុករកនេះរារាំងការរក្សាទុកវគ្គប្រើប្រាស់; មិនអាចបន្តការចូលបានទេ។"
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "បើក/បិទរបៀបអេក្រង់ពេញ"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — វគ្គប្រើប្រាស់"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux ផ្ទាំងការងារពីចម្ងាយ"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "ឈ្មោះ​អ្នកប្រើ"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "ត្រូវការឈ្មោះអ្នកប្រើ និងពាក្យសម្ងាត់។"
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "ឈ្មោះអ្នកប្រើ"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "តូកិនរបស់អ្នកត្រូវបានប្រើអស់ហើយ ដូច្នេះការត្រឡប់មកវិញមានន"
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "ក្លីបប៊រត្រូវបានផ្ញើទៅសេសសិន"
 
 msgid "connected"
-msgstr ""
+msgstr "ភ្ជាប់"
 
 msgid "connecting"
-msgstr ""
+msgstr "កំពុងភ្ជាប់"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del បានផ្ញើ"
 
 msgid "disconnected"
-msgstr ""
+msgstr "ផ្តាច់"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "clipboard ពីចម្ងាយរួចរាល់ — ចុច Ctrl+C ដើម្បីរក្សាទុក"

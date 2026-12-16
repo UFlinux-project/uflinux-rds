@@ -29,81 +29,97 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"བེད་སྤྱོད། uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"བཀའ་རྒྱ།\n"
+"  status               གྲུབ་ཚུལ།ཉན་མཁན།རོ་སི་སྤྱི་སྡོམ\n"
+"  sessions             ལེན་ཚོགས་རེར་ཐིག་གཅིག\n"
+"  disconnect <id>      གྲོས་འཛོམས་གཅིག་མཇུག་རྫོགས་གཏོང་།\n"
+"  apply <file>         JSON་གོ་རིམ་ཞིབ་འཇུག་ཅིག་broker་ལ་སྐུར།\n"
+"  enable               service་དེ་གཞི་རྩའི་runlevel་ལ་བསྣན།\n"
+"  disable              service་དེ་གཞི་རྩའི་runlevel་ནས་ཕུད།\n"
+"  start                service་དེ་ད་ལྟ་འགོ་ཚུགས།\n"
+"  stop                 service་དེ་ད་ལྟ་བཀག\n"
+"\n"
+"ཐབས་གདམ་:\n"
+"  --socket <path>      ���ོན་ཚོད་སོ་ཁེ་(མིག་དཔེ་$UFLINUX_RDS_CONTROL_SOCKET ຫམ\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           མཛུབ་སྟོན་འདི་སྟོན\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socketལ་ལམ་ཞིག་དགོས།"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnectལ་session idཞིག་དགོས།"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "applyལ་configuration fileཞིག་དགོས།"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "configuration་བཀོལ་སྤྱོད་བྱས་ཟིན།"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker་ཡིས་state་གང་ཡང་མི་འཐེན།"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker་ཡིས་session་གང་ཡང་མི་འཐེན།"
 
 msgid "Service"
-msgstr ""
+msgstr "ཞབས་ཞུ།"
 
 msgid "enabled"
-msgstr ""
+msgstr "རྒྱུན་འཁྱོངས་བྱས་ཡོད།"
 
 msgid "disabled"
-msgstr ""
+msgstr "ཕམ་པ།"
 
 msgid "running"
-msgstr ""
+msgstr "ཚོད་ལྟ་བྱེད་བཞིན་ཡོད།"
 
 msgid "stopped"
-msgstr ""
+msgstr "རྒྱག་མཚམས་བཞག་ཡོད།"
 
 msgid "listening"
-msgstr ""
+msgstr "ཉན་བཞིན་ཡོ"
 
 msgid "closed"
-msgstr ""
+msgstr "བཙོགས།"
 
 msgid "required"
-msgstr ""
+msgstr "�དགོས།"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "ࠣྒ, TLS་མ་གཏོགས"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       ࠣྒ་བཞག"
 
 msgid "Codecs"
-msgstr ""
+msgstr "ཀོ་ཏེག་"
 
 msgid "on"
-msgstr ""
+msgstr "འཇོག"
 
 msgid "off"
-msgstr ""
+msgstr "དལ་མོ།"
 
 msgid "Sessions"
-msgstr ""
+msgstr "འཚོགས་རིམ"
 
 msgid "Fault"
-msgstr ""
+msgstr "ནོར་འཁྲུལ"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker ཀྱིས་འབྲེལ་མཐུད་བཙོག"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Remote Desktop ཀྱི་ཁོངས་གཏོགས་དང་ Sessions ོࠣན་དོ་དམ་བྱེད།"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "Remote Desktop ོࠣན་དོ་དམ་བྱེད་པར་Administrator ཀྱི་དཔང་དངོས་དགོས།"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Remote Desktop TLS་དཔང་ཡིག་སྒྲིག་སྦྱོར་བྱེད་དགོས།"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Remote Desktop་དཔང་ཡིག་བསྒྱུར་བའི་ཆེད་དུ་ངོས་འཛིན་བྱ་རྒྱུ་དགོས།"

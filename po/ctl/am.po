@@ -29,81 +29,97 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"አጠቃቀም፦ uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"ትዕዛዞች፦\n"
+"  status               ውቅር፣ አዳምጪ እና የሰዎች ዝርዝር ማጠቃለያ\n"
+"  sessions             ለእያንዳንዱ ቀጥተኛ ሴሽን አንድ መስመር\n"
+"  disconnect <id>      አንድ ሴሽን ማቋረጥ\n"
+"  apply <file>         የJSON ቅንብርን ወደ ብሮኬር ግፋ\n"
+"  enable               አገልግሎቱን ወደ መደበኛው የሩንሌቭል ጨምር\n"
+"  disable              አገልግሎቱን ከመደበኛው የሩንሌቭል ላይ ስውጥ\n"
+"  start                አገልግሎቱን አሁን ጀምር\n"
+"  stop                 አገልግሎቱን አሁን ያቆም\n"
+"\n"
+"አማራጮች፦\n"
+"  --socket <path>      የመቆጣጠሪያ ሶኬት (በመደበኛነት $UFLINUX_RDS_CONTROL_SOCKET ወይም\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           ይህን እርዳታ አሳያ\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket መንገድ ይፈልጋል"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect የሴሽን አይዲ ይፈልጋል"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply የቅንብር ፋይል ይፈልጋል"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "ቅንብሩ ተተግብሯል"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker ምንም ስቴት አላመለሰም"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker ምንም ሴሽኖች አላመለሰም"
 
 msgid "Service"
-msgstr ""
+msgstr "አገልግሎት"
 
 msgid "enabled"
-msgstr ""
+msgstr "ነቃ"
 
 msgid "disabled"
-msgstr ""
+msgstr "ተገደቀ"
 
 msgid "running"
-msgstr ""
+msgstr "እየሮጠ"
 
 msgid "stopped"
-msgstr ""
+msgstr "ተቆመ"
 
 msgid "listening"
-msgstr ""
+msgstr "እየሰማ"
 
 msgid "closed"
-msgstr ""
+msgstr "ተዘጋ"
 
 msgid "required"
-msgstr ""
+msgstr "ያስፈልጋል"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "የተገለለ፣ TLS ብቻ"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "ዌብ፡       የተከለከለ"
 
 msgid "Codecs"
-msgstr ""
+msgstr "ኮዴኮች"
 
 msgid "on"
-msgstr ""
+msgstr "በነቃ"
 
 msgid "off"
-msgstr ""
+msgstr "የተገለለ"
 
 msgid "Sessions"
-msgstr ""
+msgstr "ሴሽኖች"
 
 msgid "Fault"
-msgstr ""
+msgstr "ብልሽት"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "ብሮከር ግንኙነቱን ዘጋ"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "የሩቅ ዴስክቶፕ ቅንብሮችንና ሴሽኖችን ያስተዳድሩ"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "የሩቅ ዴስክቶፕን ለማስተዳደር የአስተዳዳ"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "የርቀት ዴስክቶፕ TLS ሰርተፊኬትን ጫን"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "የርቀት ዴስክቶፕ ሰርተፊኬቱን ለመቀየ"

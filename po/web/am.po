@@ -12,145 +12,145 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "በአገልጋዩ የመዳረሻ ፈቃድ ተክሶ።"
 
 msgid "Close the session"
-msgstr ""
+msgstr "ሴሽኑን ዝጋ።"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "ግንኙነቱ ተዘጋ።"
 
 msgid "Connection error"
-msgstr ""
+msgstr "የግንኙነት ስህተት።"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP ክላይንትን ማጫወት አልተቻለም።"
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "ጌትዌይን ማግኘት አልተቻለም።"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP ሴሽኑን መጀመር አልተቻለም።"
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "አገናኝን ያቋርጥ"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "ሙሉ ስክሪን"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "የጌትዌይ መተባበር አልተሳካም።"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "የማረጋገጫ መረጃዎ"
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "የጎተተ የብራውዘር መስኮት"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "የጎተተ የሴሽን ካንቫስ"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "የጉብኝት ማሳያ የጎደለ"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "የጉብኝት ሰነድ የጎደለ"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "የኔትወርክ ስህተት። ግንኙነቱን ያረጋግጡ እና እንደገና ይሞክሩ።"
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "ንቁ የመግባት ሂደት የለም። ይህን ገጽ ከመግቢያ ማያ ገጹ ይክፈቱ።"
 
 msgid "Password"
-msgstr ""
+msgstr "የይለፍ ቃል"
 
 msgid "Paste"
-msgstr ""
+msgstr "ይጣበቁ"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "የፕሮቶኮል ድርድር አልተሳካም"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "እንደገና መገናኘት"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "የርቀት ዴስክቶፕ"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "ጉብኝት ተዘግቷል"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del ይላኩ"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "የአካባቢ ክሊፕቦርድ"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "የሴሽን ማከማቻ አልተገኘም።"
 
 msgid "Sign in"
-msgstr ""
+msgstr "ግብዓት ሂድ"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "የ"
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "አሁን መግባት አይገኝም።"
 
 msgid "Signing in…"
-msgstr ""
+msgstr "መግባት በሂደት ላይ…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "የተከማቸው መግቢያ መንትዮ አይቻልም። እንደገና ግባ።"
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "አገልጋዩ መግባቱን አልቀበለም።"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "ሴሽኑ ከመጀመሩ በፊት ተጠናቀቀ።"
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "ይህ ብራውዘር የሴሽን ማከማቻን ይከለክላል፤ መግባት መቀጠል አይቻልም።"
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "ሙሉ ስክሪን በማለፍ/በመዝጋት ቀይር"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — ሴሽን"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux ሩቅ ዴስክቶፕ"
 
 msgid "Username"
-msgstr ""
+msgstr "የተጠቃሚ ስም"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "የተጠቃሚ ስም እና የ"
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "ስህተት ያለበት የተጠቃሚ ስም ወይም የይለፍ ቃል"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "ቶከንዎ ተጠቅ"
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "ክሊፕቦርድ ወደ ሴሽን ተላክ"
 
 msgid "connected"
-msgstr ""
+msgstr "ተገናኘ"
 
 msgid "connecting"
-msgstr ""
+msgstr "እየተገናኘ"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del ተላክ"
 
 msgid "disconnected"
-msgstr ""
+msgstr "ተለያየ"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "ሩቅ ክሊፕቦርድ ዝግጁ — ለማቆየት Ctrl+C ይጫኑ"

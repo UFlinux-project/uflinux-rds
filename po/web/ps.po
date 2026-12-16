@@ -12,145 +12,145 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "د سرور لخوا لاسرسی رد شو."
 
 msgid "Close the session"
-msgstr ""
+msgstr "سیشن وتړه."
 
 msgid "Connection closed."
-msgstr ""
+msgstr "اړیکه وتړل شوه."
 
 msgid "Connection error"
-msgstr ""
+msgstr "د اړیکې تېروتنه."
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP کلاینټ نشو بارول کېدای."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "ګېټوې ته نشو رسېدل کېدای."
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "د RDP سیشن نشو پیلول کېدای."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "قطع کړه"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "بشپړ سکرین."
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "د ګېټوې هینډشیک ناکام شو."
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "ناسم اعتبارات."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "د براوزر کړکۍ نشته."
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "د سیشن کینوس نشته."
 
 msgid "Missing session display"
-msgstr ""
+msgstr "د سیشن نه ښودل کېدل"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "د سیشن سند نه موجود"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "د شبکې تېروتنه. اړیکه وګورئ او بیا هڅه وکړئ."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "هیڅ فعال ننوتل نشته. دا پاڼه له لاګین سکرین څخه خلاص کړئ."
 
 msgid "Password"
-msgstr ""
+msgstr "پاسورډ"
 
 msgid "Paste"
-msgstr ""
+msgstr "چسپاوه"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "د پروتوکول مذاکره ناکامه شوه"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "بیا ونښلوه"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "لیرې ډیسکټاپ"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "سیشن بند شو"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del ولېږئ"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "د محلي کلپبورډ متن ډیسکټاپ ته ولېږئ"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "د سیشن ذخیره نه شته."
 
 msgid "Sign in"
-msgstr ""
+msgstr "ننوځئ"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "ننوتل ناکامه شو."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "اوس مهال د ننوتلو امکان نشته."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "ننوتل کېږي…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "ذخیره شوی ننوتل نه لوستل کېږي. بیا ننوځئ."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "سرور د ننوتلو غوښتنه رد کړه"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "سیشن مخکې له دې چې پیل شي پای ته ورسېد."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "دا براوزر د سیشن ذخیره بندوي؛ ننوتل نشي دوام کولی."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "بشپړ سکرین فعال/غیرفعال کړئ"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — سیشن"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux لیرې ډیسکټاپ"
 
 msgid "Username"
-msgstr ""
+msgstr "د کارن نوم"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "د کارن نوم او پاسورډ اړین دي."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "غلط کارن نوم یا پاسورډ"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "ستاسو ټوکن ختم شو، نو بېرته راتلل مانا یې بیا ننوتل دي."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "کلپبورډ سیشن ته ولېږل شو"
 
 msgid "connected"
-msgstr ""
+msgstr "ونښلول شو"
 
 msgid "connecting"
-msgstr ""
+msgstr "نښلول کېږي"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del ولېږل شو"
 
 msgid "disconnected"
-msgstr ""
+msgstr "جلا شو"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "لیرې کلپبورډ چمتو دی — د ساتلو لپاره Ctrl+C فشار کړئ"

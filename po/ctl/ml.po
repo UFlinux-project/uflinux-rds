@@ -29,81 +29,99 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"ഉപയോഗം: uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"കമാൻഡുകൾ:\n"
+"  status               കോൺഫിഗറേഷൻ, ലിസ്റ്റനർ, റോസ്റ്റർ സംഗ്രഹം\n"
+"  sessions             ഓരോ ലൈവ് സെഷനും ഒരു വരി\n"
+"  disconnect <id>      ഒരു സെഷൻ അവസാനിപ്പിക്കുക\n"
+"  apply <file>         ഒരു JSON കോൺഫിഗറേഷൻ ബ്രോക്കറിലേക്ക് പുഷ് ചെയ്യുക\n"
+"  enable               സേവനം ഡിഫോൾട്ട് റൺലെവലിൽ ചേർക്കുക\n"
+"  disable              സേവനം ഡിഫോൾട്ട് റൺലെവലിൽ നിന്ന് നീക്കം ചെയ്യുക\n"
+"  start                സേവനം ഇപ്പോൾ ആരംഭിക്കുക\n"
+"  stop                 സേവനം ഇപ്പോൾ നിർത്തുക\n"
+"\n"
+"ഓപ്ഷനുകൾ:\n"
+"  --socket <path>      കൺട്രോൾ സോക്കറ്റ് (ഡിഫോൾട്ട് $UFLINUX_RDS_CONTROL_SOCKET അല്ലെങ്കിൽ\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           ഈ സഹായം കാണിക്കുക\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket-ന് ഒരു പാത ആവശ്യമാണ്"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect-ന് ഒരു session id ആവശ്യമാണ്"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply-ന് ഒരു configuration file ആവശ്യമാണ്"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "configuration പ്രയോഗിച്ചു"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker യാതൊരു state-ഉം തിരികെ നൽകിയില്ല"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker യാതൊരു sessions-ഉം തിരികെ നൽകിയില്ല"
 
 msgid "Service"
-msgstr ""
+msgstr "സർവീസ്"
 
 msgid "enabled"
-msgstr ""
+msgstr "പ്രവർത്തനക്ഷമമാക്കിയിരിക്കുന്നു"
 
 msgid "disabled"
-msgstr ""
+msgstr "നിർജ്ജീവമാക്കിയിരിക്കുന്നു"
 
 msgid "running"
-msgstr ""
+msgstr "പ്രവർത്തിക്കുകയ"
 
 msgid "stopped"
-msgstr ""
+msgstr "നിർത്തി"
 
 msgid "listening"
-msgstr ""
+msgstr "കേൾക്കൽ"
 
 msgid "closed"
-msgstr ""
+msgstr "അടച്ചിരിക്കുന്നു"
 
 msgid "required"
-msgstr ""
+msgstr "ആവശ്യമാണ്"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "ഓഫ്, TLS മാത്രം"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "വെബ്:       നിർജ്ജീവമാക്കിയിരിക്കുന്നു"
 
 msgid "Codecs"
-msgstr ""
+msgstr "കോഡെക്സ്"
 
 msgid "on"
-msgstr ""
+msgstr "ഓൺ"
 
 msgid "off"
-msgstr ""
+msgstr "ഓഫ്"
 
 msgid "Sessions"
-msgstr ""
+msgstr "സെഷനുകൾ"
 
 msgid "Fault"
-msgstr ""
+msgstr "പിശക്"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "ബ്രോക്കർ കണക്ഷൻ അടച്ചു"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "റിമോട്ട് ഡെസ്ക്ടോപ്പ് ക്രമീകരണങ്ങളും സെഷനുകളും കൈകാര്യം ചെയ്യുക"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"റിമോട്ട് ഡെസ്ക്ടോപ്പ് കൈകാര്യം ചെയ്യാൻ അഡ്മിനിസ്ട്രേറ്റർ പ്രമാണീകരണം "
+"ആവശ്യമാണ്"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "റിമോ"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "റിമോട്ട് ഡെസ്ക്ടോപ്പ് സർട്ടിഫിക്കറ്റ് മാ"

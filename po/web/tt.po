@@ -12,25 +12,25 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=(0);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Сервер тарафыннан керү рөхсәт ителмәде"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Сессияне ябыгыз"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Тоташу ябылды."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Тоташу хатасы"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP клиентын йөкләп булмады."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Шлюзга ирешеп булмады"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP сессиясен башлап булмады."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
@@ -39,118 +39,119 @@ msgid "Disconnect"
 msgstr "Тоташуны өзү"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Тулы экран"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Шлюз белән кул алышу уңышсыз булды"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Дөрес булмаган аутентификация мәгълүматлары."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Браузер тәрәзәсе юк"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Сессия канвасы юк"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Сессиянең күрсәтелмәве"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Сессия документының булмавы"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Челтәр хатасы. Тоташуны тикшерегез һәм яңадан кушырып карагыз."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Актив керү юк. Бу битне керү экраныннан ачыгыз."
 
 msgid "Password"
 msgstr "Пароль"
 
 msgid "Paste"
-msgstr ""
+msgstr "Кыстырып керт"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Протокол турында килешү уңышсыз булды"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Кабат тоташтыр"
 
 msgid "Remote Desktop"
 msgstr "Ерактан идарә итү"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "СЕССИЯ ЯПЫЛДЫ"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del җибәр"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Локаль клипборд текстын эш өстәленә җибәр"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Сессия саклауы мөмкин түгел."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Кер"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Керү уңышсыз булды."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Хәзерге вакытта керү мөмкин түгел."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Керү…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Сакланган керү мәгълүматы укыла алмый. Кабат керегез."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Сервер керүне кире какты"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Сессия башланганчы тәмамланды."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "Бу браузер сессия саклауын блоклый; керү дәвам итә алмый."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Тулы экран режимын алмаштыр"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Сессия"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Ерак эш өстәле"
 
 msgid "Username"
 msgstr "Кулланучы исеме"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Кулланучы исеме һәм пароль кирәк."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Дөрес булмаган кулланучы исеме яки пароль"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Сезнең токен тулысынча кулланылды, шуңа күрә кире кайту кабат керүне аңлата."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "клипборд сессиягә җибәрелде"
 
 msgid "connected"
-msgstr ""
+msgstr "тоташтырылды"
 
 msgid "connecting"
-msgstr ""
+msgstr "тоташтырыла"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del җибәрелде"
 
 msgid "disconnected"
-msgstr ""
+msgstr "аерылды"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "ерак клипборд әзер — аны саклап калу өчен Ctrl+C басыгыз"

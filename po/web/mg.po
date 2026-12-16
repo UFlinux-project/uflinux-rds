@@ -12,145 +12,152 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Voasakana ny fidirana ataon'ny serveur"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Akatony ny sesiona"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Novakiana ny fifandraisana."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Fahadisoana amin'ny fifandraisana"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Tsy azo nampidirina ny mpanjifa RDP."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Tsy azo tratrarina ny gateway"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Tsy afaka nanomboka ny sesiona RDP."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Fisarahana amin'ny fifandraisana"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Efijery feno"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Tsy nahomby ny fifanakalozana fanamarinana amin'ny gateway"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Misy fahadisoana ny mombamomba fidirana."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Tsy misy ny varavarankelin'ny navigateur"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Tsy misy ny canvas sesiona"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Tsy misy fampisehoana sesiona"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Tsy misy antontan-taratasy sesiona"
 
 msgid "Network error. Check the connection and try again."
 msgstr ""
+"Fahadisoana amin'ny tambajotra. Jereo ny fifandraisana ary andramo indray."
 
 msgid "No active sign-in. Open this page from the login screen."
 msgstr ""
+"Tsy misy fidirana mavitrika. Sokafy ity pejy ity avy amin'ny efijery "
+"fidirana."
 
 msgid "Password"
-msgstr ""
+msgstr "Tenimiafina"
 
 msgid "Paste"
-msgstr ""
+msgstr "Apetraho"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Tsy nahomby ny fifampiraharahana protokoly"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Ampifandraiso indray"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Latabatra lavitra"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SESIONA FENY"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Alefaso Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
 msgstr ""
+"Alefaso any amin'ny desktop ny lahatsoratra ao amin'ny clipboard eo an-"
+"toerana"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Tsy azo ampiasaina ny fitahirizana sesiona."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Midira"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Tsy nahomby ny fidirana."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Tsy azo atao ny miditra amin'izao fotoana izao."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Miditra…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Tsy azo vakiana ny fidirana voatahiry. Midira indray."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Nandà ny fidirana ny serveur."
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Tapitra ny sesiona talohan'ny nanombohany."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Manakana ny fitehirizana sesiona ity navigateur ity; tsy afaka manohy ny "
+"fidirana."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Alefaso na esory ny efijery feno."
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Sesiona"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Desktop lavitra"
 
 msgid "Username"
-msgstr ""
+msgstr "Anaran'ny mpampiasa"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Ilaina ny anarana mpampiasa sy ny tenimiafina."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Diso ny anarana mpampiasa na ny tenimiafina."
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "Efa lany ny token-nao, ka ny miverina dia midika fidirana indray."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "clipboard nalefa tany amin'ny session"
 
 msgid "connected"
-msgstr ""
+msgstr "mifandray"
 
 msgid "connecting"
-msgstr ""
+msgstr "mifandray"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del nalefa"
 
 msgid "disconnected"
-msgstr ""
+msgstr "tsy mifandray"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "clipboard lavitra vonona — tsindrio Ctrl+C mba hitazonana azy"

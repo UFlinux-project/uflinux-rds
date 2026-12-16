@@ -72,7 +72,7 @@ msgid "Paste"
 msgstr "Vložit"
 
 msgid "Protocol negotiation failed"
-msgstr "Dohodnutí protokolu selhalo"
+msgstr "Vyjednávání protokolu selhalo"
 
 msgid "Reconnect"
 msgstr "Znovu připojit"

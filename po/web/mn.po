@@ -12,145 +12,147 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Серверээс хандалт хориглогдсон"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Сессийг хаа"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Холболт хаагдлаа."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Холболтын алдаа"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP клиентийг ачаалах боломжгүй болсон."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Гейтвэй рүү хүрэх боломжгүй болсон"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP сессийг эхлүүлэх боломжгүй болсон."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Салгах"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Бүрэн дэлгэц"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Гейтвэйн гар барилцааны алдаа"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Хүчингүй логин мэдээлэл."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Хөтчийн цонх байхгүй"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Сессийн канвас байхгүй"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Сессийн харагдац байхгүй"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Сессийн баримт бичиг байхгүй"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Сүлжээний алдаа. Холболтыг шалгаж, дахин оролдоно уу."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Идэвхтэй нэвтрэлт байхгүй. Энэ хуудсыг нэвтрэх дэлгэцээс нээнэ үү."
 
 msgid "Password"
-msgstr ""
+msgstr "Нууц үг"
 
 msgid "Paste"
-msgstr ""
+msgstr "Хавсарга"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Протоколын тохиролцоо бүтэлгүйтсэн"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Дахин холбогдох"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Алсын дэсктоп"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "СЕССИ ХААГДСАН"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del илгээ"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Орон нутгийн клипбордын текстийг ажлын хавтанд илгээ"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Сессийн хадгалалт боломжгүй."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Нэвтрэх"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Нэвтрэлт бүтэлгүйтсэн."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Одоогоор нэвтрэх боломжгүй байна."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Нэвтэрч байна…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Хадгалагдсан нэвтрэлт уншигдахгүй байна. Дахин нэвтэрнэ үү."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Сервер нэвтрэлтийг татгалзсан"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Сесс дуусахаас өмнө эхэлсэн."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Энэ хөтчин сессийн хадгалалтыг блоклодог; нэвтрэлтийг үргэлжлүүлэх "
+"боломжгүй."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Бүрэн дэлгэц рүү шилжүүл"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Сесс"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Алсын ажлын хавтан"
 
 msgid "Username"
-msgstr ""
+msgstr "Хэрэглэгчийн нэр"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Хэрэглэгчийн нэр болон нууц үг шаардлагатай."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Буруу хэрэглэгчийн нэр эсвэл нууц үг"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "Таны токен зарцуулагдсан тул буцах нь дахин нэвтрэх гэсэн үг."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "клипборд сесс рүү илгээгдсэн"
 
 msgid "connected"
-msgstr ""
+msgstr "холбогдсон"
 
 msgid "connecting"
-msgstr ""
+msgstr "холбогдож байна"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del илгээгдсэн"
 
 msgid "disconnected"
-msgstr ""
+msgstr "тасарсан"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "алсын клипборд бэлэн — үүнийг хадгалахын тулд Ctrl+C дарна уу"

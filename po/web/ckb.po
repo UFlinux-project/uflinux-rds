@@ -12,25 +12,25 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "دەستگەیشتن لەلایەن سێرڤەرەوە ڕەتکراوەتەوە"
 
 msgid "Close the session"
-msgstr ""
+msgstr "دانیشتنەکە دابخە"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "پەیوەندییەکە داخرا."
 
 msgid "Connection error"
-msgstr ""
+msgstr "هەڵەی پەیوەندی"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "نەتوانرا کلایەنتی RDP باربکرێت."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "نەتوانرا بگاتە گەیتوێی"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "نەتوانرا دانیشتنی RDP دەست پێبکرێت."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
@@ -39,120 +39,122 @@ msgid "Disconnect"
 msgstr "بێ پەیوەندیە"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "شاشەی تەواو"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "مامەڵەی دەستلێدانی گەیتوێی سەرکەوتوو نەبوو"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "بڕوانامەکان نادروستن."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "پەنجەرەی براوزەر نییە"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "کانڤاسی دانیشتن نییە"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "پیشاندانی دانیشتن نەبوو"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "بەڵگەنامەی دانیشتن نەبوو"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "هەڵەی تۆڕ. پەیوەندییەکە بپشکنە و دووبارە هەوڵ بدە."
 
 msgid "No active sign-in. Open this page from the login screen."
 msgstr ""
+"هیچ چوونەژوورەوەی چالاک نییە. ئەم لاپەڕەیە لە شاشەی چوونەژوورەوە بکەرەوە."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
 msgstr "تێپەڕەوشە"
 
 msgid "Paste"
-msgstr ""
+msgstr "لکێنە"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "دانوستانی پرۆتۆکۆل شکستی هێنا"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "دووبارە پەیوەندیکردنەوە"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "ڕیمۆت دێسکتۆپ"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "دانیشتن داخرا"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "بنێر Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "دەقی کلیپبۆردی ناوخۆیی بۆ مێزی کار بنێرە"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "هەڵگرتنی دانیشتن بەردەست نییە."
 
 msgid "Sign in"
-msgstr ""
+msgstr "چوونەژوورەوە"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "چوونەژوورەوە شکستی هێنا."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "تۆماربوون ئێستا بەردەست نییە."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "تۆماربوون…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "تۆماربوونی هەڵگیراو ناتوانرێت بخوێنرێتەوە. دووبارە تۆمارببە."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "سێرڤەر ڕەتیکردەوە لۆگئۆن."
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "سێشن پێش ئەوەی دەست پێبکات کۆتایی هات."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"ئەم براوزەرە ڕێگری لە هەڵگرتنی سێشن دەکات؛ تۆماربوون ناتوانێت بەردەوام بێت."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "شاشەی تەواو چالاک/ناچالاک بکە"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — سێشن"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux دێسکتۆپی دوور"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "ناوی بەکارهێنەر"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "ناوی بەکارهێنەر و وشەی نهێنی پێویستن."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "ناوی بەکارهێنەر یان وشەی نهێنی هەڵەیە"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "تۆکنەکەت خەرج بوو، بۆیە گەڕانەوە مانای ئەوەیە دووبارە تۆمارببە."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "کلیپبۆرد بۆ سێشن نێردرا"
 
 msgid "connected"
-msgstr ""
+msgstr "پەیوەست"
 
 msgid "connecting"
-msgstr ""
+msgstr "پەیوەستبوون"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del نێردرا"
 
 msgid "disconnected"
-msgstr ""
+msgstr "جیابووەوە"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "کلیپبۆردی دوور ئامادەیە — Ctrl+C دابگرە بۆ پاراستنی"

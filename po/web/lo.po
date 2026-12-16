@@ -12,25 +12,25 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "ເຊີບເວີປະຕິເສດການເຂົ້າເຖິງ"
 
 msgid "Close the session"
-msgstr ""
+msgstr "ປິດເຊສຊັນ"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "ການເຊື່ອມຕໍ່ຖືກປິດແລ້ວ."
 
 msgid "Connection error"
-msgstr ""
+msgstr "ຄວາມຜິດພາດຂອງການເຊື່ອມຕໍ່"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "ບໍ່ສາມາດໂຫຼດໄຄລິເອັນ RDP ໄດ້."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "ບໍ່ສາມາດເຂົ້າເຖິງເກີດເວັຍໄດ້"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "ບໍ່ສາມາດເລີ່ມເຊສຊັນ RDP ໄດ້."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
@@ -40,31 +40,31 @@ msgid "Disconnect"
 msgstr "ຕັດການເຊື່ອມຕໍ່"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "ໜ້າຈໍເຕັ"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "ການຈັບມື Gateway ລົ້ມເຫຼວ"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "ໃບຢັ້ງຢືນບໍ່ຖືກຕ້ອງ."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "ຫົວໜ່ວຍເບີຊເວີຂາດ"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "ແຄນວັສເຊສຊັນຂາດ"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "ການສະແດງເຊສຊັນຂາດໄປ"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "ເອກະສານເຊສຊັນຂາດໄປ"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "ຄວາມຜິດພາດເຄືອຂ່າຍ. ກວດເຊື່ອມຕໍ່ ແລະ ລອງອີກຄັ້ງ."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "ບໍ່ມີການເຂົ້າສູ່ລະບົບທີ່ກຳລັງໃຊ້ງານ. ເປີດໜ້ານີ້ຈາກໜ້າຈໍເຂົ້າສູ່ລະບົບ."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -75,86 +75,86 @@ msgid "Paste"
 msgstr "ວາງ"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "ການເຈລະຈາໂປໂຕໂຄລວິດລົ້ມເຫຼວ"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "ເຊື່ອມຕໍ່ຄືນໃໝ່"
 
 msgid "Remote Desktop"
 msgstr "ເດັສທັອບທາງໄກ"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "ເຊສຊັນຖືກປິດແລ້ວ"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "ສົ່ງ Ctrl+Alt+ລຶບ"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "ສົ່ງຂໍ້ຄວາມຄລິບໂບດທ້ອງຖິ່ນໄປຍັງເດສກທອບ"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "ການເກັບຂໍ້ມູນຊີເຊຊັນບໍ່ມີໃຫ້ໃຊ້."
 
 msgid "Sign in"
-msgstr ""
+msgstr "ເຂົ້າສ"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "ການເຂົ້າສູ່ລະບົບລົ້ມເຫຼວ."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "ການເຂົ້າສູ່ລະບົບບໍ່ສາມາດໃຊ້ໄດ້ໃນຕອນນີ້."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "ກຳລັງເຂົ້າສູ່ລະບົບ…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "ຂໍ້ມູນການເຂົ້າສູ່ລະບົບທີ່ເກັບໄວ້ອ່ານບໍ່ໄດ້. ໃຫ້ເຂົ້າສູ່ລະບົບອີກຄັ້ງ."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "ເຊີເວີປະຕິເສດການເຂົ້າສູ່ລະບົບ"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "ເຊສຊັນສິ້ນສຸດລົງກ່ອນທີ່ຈະເລີ່ມຕົ້ນ."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "ເບຣວເຊີນີ້ບລັອກການເກັບຂໍ້ມູນເຊສຊັນ; ບໍ່ສາມາດເຂົ້າສູ່ລະບົບຕໍ່ໄດ້."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "ປ່ຽນເປ"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — ເຊສຊັນ"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux ໜ້າຈໍທາງໄກ"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "ຊື່ຜູ້ໃຊ້"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "ຕ້ອງມີຊື່ຜູ້ໃຊ້ ແລະ ລະຫັດຜ່ານ."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "ຊື່ຜູ້ໃຊ້ ຫຼື ລະຫັດຜ່ານບໍ່ຖືກຕ້ອງ"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "ໂທເຄນຂອງທ່ານໝົດແລ"
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "ຄລິບໂບດສົ່ງໄປຍັງເຊຊັນ"
 
 msgid "connected"
-msgstr ""
+msgstr "ເຊື່ອມຕໍ່ແລ້ວ"
 
 msgid "connecting"
-msgstr ""
+msgstr "ກຳລັງເຊື່ອມຕໍ່"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del ສົ່ງແລ້ວ"
 
 msgid "disconnected"
-msgstr ""
+msgstr "ຫາກໍ່ຕັດການເຊື່ອມຕໍ່"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "ຄລິບໂບດຣີມ້ອຍພ້ອມແລ້ວ — ກົດ Ctrl+C ເພື່ອເກັບໄວ້"

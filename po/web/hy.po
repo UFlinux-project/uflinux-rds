@@ -12,145 +12,147 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Սերվերի կողմից հասանելիությունը մերժվել է"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Փակեք սեսիան"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Կապը փակվել է։"
 
 msgid "Connection error"
-msgstr ""
+msgstr "Կապի սխալ"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Հնարավոր չեղավ բեռնել RDP կլիենտը։"
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Հնարավոր չեղավ հասնել գեյթվեյին"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Հնարավոր չեղավ սկսել RDP սեսիան։"
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Անջատել"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Ամբողջ էկրան"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Գեյթվեյի հենդշե"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Անվավեր նույնականացման տվյալներ։"
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Բրաուզերի պատուհանը բացակայում է"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Սեսիայի կանվասը բացակա"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Սեսիայի ցուցադրումը բացակայում է"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Սեսիայի փաստաթուղթը բացակայում է"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Ցանցային սխալ։ Ստուգեք կապը և փորձեք կրկին։"
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Ակտիվ մուտք չկա։ Բացեք այս էջը մուտքի էկրանից։"
 
 msgid "Password"
-msgstr ""
+msgstr "Գաղտնաբառ"
 
 msgid "Paste"
-msgstr ""
+msgstr "Տեղադրիր"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Արձանագրության բանակցումը ձախողվեց"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Վերակապվել"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Հեռավոր աշխատասեղան"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "ՍԵՍԻԱՆ ՓԱԿՎԵԼ Է"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ուղարկի՛ր Ctrl+Alt+Ջնջի՛ր"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Ուղարկիր տեղական կլիպբորդի տեքստը աշխատասեղան"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Սեսիայի պահոցը հասանելի չէ։"
 
 msgid "Sign in"
-msgstr ""
+msgstr "Մուտք գործել"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Մուտքը ձախողվեց։"
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Ներգրավումը ներկայումս հասանելի չէ։"
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Ներգրավվում է…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Պահված ներգրավումը անընթեռնելի է։ Նորից ներգրավվեք։"
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Սերվերը մերժեց մուտքը։"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Սեսիան ավարտվեց մինչև սկսվելը։"
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Այս բրաուզերը արգելափակում է սեսիայի պահոցը. ներգրավումը չի կարող "
+"շարունակվել։"
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Միացնել/անջատել ամբողջ էկր"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Սեսիա"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux հեռավոր ա"
 
 msgid "Username"
-msgstr ""
+msgstr "Օգտանուն"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Օգտանունը և գաղտնաբառը պարտադիր են։"
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Սխալ օգտանուն կամ գաղտնաբառ։"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "Ձեր թոքենը սպառվել է, ուստի վերադառնալ"
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "կլիպբորդը ուղարկվել է սեսիային"
 
 msgid "connected"
-msgstr ""
+msgstr "միացված"
 
 msgid "connecting"
-msgstr ""
+msgstr "միանում է"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del-ը ուղարկվել է"
 
 msgid "disconnected"
-msgstr ""
+msgstr "անջատված"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "Հեռավոր կլիպբորդը պատրաստ է — սեղմիր Ctrl+C՝ այն պահելու համար"

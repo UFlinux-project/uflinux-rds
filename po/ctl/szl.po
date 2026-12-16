@@ -29,81 +29,98 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Użycie: uflinux-rdsctl [OPTYMY] <COMMAND>\n"
+"\n"
+"Polecenia:\n"
+" status               Podsumowanie konfiguracji, słuchacza i rejestru\n"
+"  sessions             Jeden wiersz na sesję na żywo\n"
+"  disconnect <id>      Zakończ jedną sesję\n"
+"  apply <file>         Wysył konfigurację JSON do brokera\n"
+"  enable               Dodaj usługę do domyślnego poziomu uruchamiania\n"
+"  disable              Usuń usługę z domyślnego poziomu uruchamiania\n"
+"  start                Uruchom usługę teraz\n"
+"  stop                 Zatrzymaj usługę teraz\n"
+"\n"
+"Optymy:\n"
+"  --socket <path>      Kontrola socketu (domyślnie $UFLINUX_RDS_CONTROL_SOCKET lub\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Pokaż tę pomoc\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket potrzebuje ścieżki"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect potrzebuje session id"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply potrzebuje pliku konfiguracyjnego"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "konfiguracja zastosowana"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker nie zwrócił żadnego stanu"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker nie zwrócił żadnych sesji"
 
 msgid "Service"
-msgstr ""
+msgstr "Usługa"
 
 msgid "enabled"
-msgstr ""
+msgstr "włączony"
 
 msgid "disabled"
-msgstr ""
+msgstr "wyłączone"
 
 msgid "running"
-msgstr ""
+msgstr "działający"
 
 msgid "stopped"
-msgstr ""
+msgstr "zatrzymany"
 
 msgid "listening"
-msgstr ""
+msgstr "nasłuchujący"
 
 msgid "closed"
-msgstr ""
+msgstr "zamknięty"
 
 msgid "required"
-msgstr ""
+msgstr "wymagane"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "wyłączone, TLS tylko"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       wyłączone"
 
 msgid "Codecs"
 msgstr "Kodeki"
 
 msgid "on"
-msgstr ""
+msgstr "włączone"
 
 msgid "off"
-msgstr ""
+msgstr "wyłączone"
 
 msgid "Sessions"
 msgstr "Sesje"
 
 msgid "Fault"
-msgstr ""
+msgstr "Błąd"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker zamknął połączenie"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Zarządzaj ustawieniami i sesjami Remote Desktop"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Do zarządzania Remote Desktop wymagana jest autoryzacja administratora"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Zainstaluj certyfikat TLS Remote Desktop"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Do zmiany certyfikatu Remote Desktop wymagana jest autoryzacja"

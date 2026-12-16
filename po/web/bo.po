@@ -12,145 +12,147 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "සර්වරය་གྱིས ප්‍රවේශය ප්‍රතික්ෂේප කළේය"
 
 msgid "Close the session"
-msgstr ""
+msgstr "ཚོགས་འདུ་བསྡམས།"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "སྦྲེལ་མཐུད་བཅད་པ།"
 
 msgid "Connection error"
-msgstr ""
+msgstr "སྦྲེལ་མཐུད་ནོར་འཁྲུལ།"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP་འཕྲུལ་ཆས་བླུགས་མི་ཐུབ།"
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "འགྲོ་ལམ་སྒོར་འབྱོར་མ་ཐུབ།"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP མཉམ་འདུས་འགོ་མ་ཚུགས་པ།"
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "སྦྲེལ་མཚམས་བཅད།"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "ཡོངས་སྒྲོན།"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "འགྲོ་ལམ་སྒོའི་ལག་འཛིན་བརྗེ་རེས་ཕམ་པ།"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "རྒྱུ་ཆ་དངོས་འཁྱོལ་མེད།"
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "དྲ་ཞིབ་ཀྱི་སྒེའུ་ཁུང་མེད།"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "སེෂන་ཁན་ཝාස་མེད།"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "སེෂන་འགྲེམས་སྟོན་མེད།"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "སེෂන་ཡིག་ཆ་མེད།"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "਀ු་ལ་པར་འགལ་བ། ���ንኙነት་ཞིབ་བཤེར་བྱས་རྗེས་ཡང་བསྐྱར་ཚོད་ལྟ་བྱོས།"
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "���්‍රියාකාරී ���ግባት་མེད། ���ັນ་འདིའི་ཤོག་ངོས་"
 
 msgid "Password"
-msgstr ""
+msgstr "སྒོ་ཀོད་ཚིག"
 
 msgid "Paste"
-msgstr ""
+msgstr "འགལ་བཞག"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "ཕ್ರೋටෝකෝල් �ාර්ගའི་གྲོས་མོལ་ཕམ་སོང་།"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "ངැນསྦྲེལ།"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "རིང་རིང་སྒྲིག་ངོས།"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "གྲོས་ཚོགས་བསྡུས་མཇུག"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del་བསྐུར"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "ས་གནས་ཁྱབ་བྱང་གི་ཡིག་རིགས་གློག་ཐོག་ངོས་ལ་སྐུར"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "སེ་ཧྲན་གསོག་འཇོག་བེད་སྤྱོད་བྱེད་མི་རུང།"
 
 msgid "Sign in"
-msgstr ""
+msgstr "ཨུ་ཐོག་འགོད་པ།"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "ཨུ་ཡོན་འགོད་པར་ཕམ་སོང་།"
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "ད་ལྟ་ཨུ་ཡོན་འགོད་པ་བྱེད་མི་ཐུབ།"
 
 msgid "Signing in…"
-msgstr ""
+msgstr "ཨུ་ཡོན་འགོད་བཞིན་ཡོད…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "���ກັບ་ཉར་བའི་ཨུ་ཡོན་འགོད་པ་ཀློག་མི་ཐུབ། ཡང་བསྐྱར་ཨུ་ཡོན་འགོད་རོགས།"
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "ཞབས་ཞུའི་འཕྲུལ་ཆས་ཀྱིས་ཨུ་ཡོན་འགོད་པར་དང་ལེན་མ་བྱས།"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "སེෂන་དེ་འགོ་མ་ཚུགས་གོང་མཇུག་སྒྲིལ་སོང་།"
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"དྲ་ཐོག་བལྟ་ཆས་འདིས་སེෂන་ཉར་ཚགས་བཀག་འགོག་བྱེད་པས་ཨུ་ཡོན་འགོད་པ་མུ་མཐུད་བྱེད་མི་ཐུབ།"
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "ཡོངས་རྒྱ་འཁྱོལ་/མེད་པར་བརྒྱབ་རོགས།"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — སེෂන།"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux �རྒྱང་རིང་སྒྲོམ་ངོས།"
 
 msgid "Username"
-msgstr ""
+msgstr "རྒྱུད་མིང་"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "རྟགས་མཚན་དང་གསང་བརྡ་དགོས།"
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "རྟགས་མཚན་ངན་པའམ་གསང་བརྡ་ངན་པ།"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "ཁྱོད་ཀྱི་ཐོ་ཁུངས་ཟད་སོང་བས་ཕြར་ལོག་པ་ནི་ཡང་བསྐྱར་ཞུགས་པ་མཚོན།"
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "ཁ्लिपबोर्ड་སེッション་ལ་བསྐུར་བ།"
 
 msgid "connected"
-msgstr ""
+msgstr "སྦྲེལ་བ།"
 
 msgid "connecting"
-msgstr ""
+msgstr "སྦྲེལ་བཞིན།"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del་བསྐུར་བ།"
 
 msgid "disconnected"
-msgstr ""
+msgstr "སྦྲེལ་མཚམས་བཞག།"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
 msgstr ""
+"རྒྱང་རིང་ཁ्लिपबोर्ड་གྲ་སྒྲིག་ཚར་བ་—དེ་རྒྱུན་འཁྱོངས་བྱེད་པར Ctrl+C་ལ་གནོན།"

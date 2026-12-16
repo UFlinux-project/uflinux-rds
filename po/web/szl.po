@@ -12,25 +12,25 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=(0);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Dostęp zablokowany przez serwer"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Zamknij sesję"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Połączenie zamknięte."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Błąd połączenia"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Nie udało się załadować klienta RDP."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Nie udało się połączyć z bramką"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Nie udało się uruchomić sesji RDP."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
@@ -39,118 +39,120 @@ msgid "Disconnect"
 msgstr "Odłącz"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Pełny ekran"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Nie powiodło się ustanowienie połączenia z bramką"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Nieważne dane uwierzytelniające."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Brakuje okna przeglądarki"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Brakuje płótna sesji"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Brak wyświetlenia sesji"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Brak dokumentu sesji"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Błąd sieciowy. Sprawdź połączenie i spróbuj ponownie."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Brak aktywnego zalogowania. Otwórz tę stronę ze ekranu logowania."
 
 msgid "Password"
 msgstr "Hasło"
 
 msgid "Paste"
-msgstr ""
+msgstr "Wklej"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Negocjacja protokołu nie powiodła się"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Ponownie połącz"
 
 msgid "Remote Desktop"
 msgstr "Dalowy pulpit"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SESJA ZAMKNIĘTA"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Wyślij Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Wyślij tekst lokalnego schowka na biurko"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Pamięć sesji nie jest dostępna."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Zaloguj się"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Logowanie nie powiodło się."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Logowanie w tej chwili nie jest dostępne."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Logowanie…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Zapisane logowanie nie da się odczytać. Zaloguj się ponownie."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Serwer odrzucił logowanie"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Sesja skończyła się, zanim się rozpoczęła."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Ten przeglądarka blokuje przechowywanie sesji; logowanie nie może być "
+"kontynuowane."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Włącz pełny ekran"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Sesja"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux – zdalny pulpit"
 
 msgid "Username"
 msgstr "Nazwa użytkownika"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Wymagane jest imię użytkownika i hasło."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Błędne imię użytkownika lub hasło"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "Twój token został zużyty, więc powrót oznacza ponowne logowanie."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "schowek wysłany do sesji"
 
 msgid "connected"
-msgstr ""
+msgstr "połączony"
 
 msgid "connecting"
-msgstr ""
+msgstr "łączy się"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del wysłano"
 
 msgid "disconnected"
-msgstr ""
+msgstr "rozłączony"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "zdalny schowek gotowy — naciśnij Ctrl+C, aby go zachować"

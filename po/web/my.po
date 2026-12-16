@@ -12,25 +12,25 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "ဆာဗာမှ ဝင်ရောက်ခွင့်ကို ငြင်းပယ်ထားသည်"
 
 msgid "Close the session"
-msgstr ""
+msgstr "ဆက်စပ်မှုကို ပိတ်ပါ"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "ချိတ်ဆက်မှု ပိတ်လိုက်ပြီ။"
 
 msgid "Connection error"
-msgstr ""
+msgstr "ချိတ်ဆက်မှု အမှား"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP client ကို ဖွင့်နိုင်ခြင်း မရှိပါ။"
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "gateway သို့ ဆက်သွယ်နိုင်ခြင်း မရှိပါ။"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP ဆက်စပ်မှုကို စတင်နိုင်ခြင်း မရှိပါ။"
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
@@ -40,121 +40,126 @@ msgid "Disconnect"
 msgstr "ဖြတ်ချမည်"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "ဖူးလ်စခရင်"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "ဂိတ်ဝေး ဟန်းရှိတ် မအောင်မြင်ပါ"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "မှန်ကန်သော လော့ဂ်အင်အချက်အလက်များ မရ"
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "ပျောက်ဆုံးနေသော ဘရောက်ဇာဝင်းဒိုး"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "ပျောက်ဆုံးနေသော ဆက်ရှင် ကန်ဗတ်"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "ဆက်စပ်မှု ပြသခြင်း မရှိခြင်း"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "ဆက်စပ်မှု စာရွက်စာတမ်း မရှိခြင်း"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "ကွန်ရက်အမှား။ ချိတ်ဆက်မှုကို စစ်ဆေးပြီး ထပ်မံကြိုးစားပါ။"
 
 msgid "No active sign-in. Open this page from the login screen."
 msgstr ""
+"လက်ရှိ လော့ဂ်အင် မရှိပါ။ ဤစာမျက်နှာကို လော့ဂ်အင်ဝင်ရောက်သည့် မျက်နှာပြင်မှ "
+"ဖွင့်ပါ။"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
 msgstr "စကားဝှက်"
 
 msgid "Paste"
-msgstr ""
+msgstr "ကူးထည့်ရန်"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "ပရိုတို"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "ပြန်လည်ချိတ်ဆက်ပါ"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Remote Desktop"
 msgstr "အဝေးထိန်း Desktop"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "ဆက်ရှင် ပိတ်လိုက်ပြီ"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del ကို ပို့ပါ"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "ဒေသတွင်း clipboard စာသားကို desktop သို့ ပို့ပါ"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "ဆက်ရှင် storage ကို အသုံး"
 
 msgid "Sign in"
-msgstr ""
+msgstr "လော့ဂ်အင်ဝင်ရန်"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "လော့ဂ်အင် မအောင်မြင်ပါ။"
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "လောလောဆယ် လော့ဂ်အင်လုပ်၍ မရနိုင်ပါ။"
 
 msgid "Signing in…"
-msgstr ""
+msgstr "လော့ဂ်အင်လုပ်နေပါသည်…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
 msgstr ""
+"သိမ်းဆည်းထားသော လော့ဂ်အင်အချက်အလက်ကို ဖတ်၍မရပါ။ ထပ်မံ၍ လော့ဂ်အင်လုပ်ပါ။"
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "ဆာဗာက လော့ဂ်အွန်ကို ငြင်းပယ်ခဲ့ပါသည်။"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "ဆက်ရှင်သည် မစတင်မီကပင် ပြီးဆုံးသွားခဲ့ပါသည်။"
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "ဤဘရောက်ဇာသည် ဆက်ရှင်သိမ်းဆည်းမှုကို ပိတ"
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "ဖူးလ်စခရင်ကို ဖွင့်/ပိတ်ရန်"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — ဆက်စပ်မှု"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux အဝေးထိန်း ဒက်စ်တော့"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "အသုံးပြုသူအမည်"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "အသုံးပြုသူအမည်နှင့် စကာ"
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "မှားယွင်းသော အသုံးပြုသူအမည် သို့မဟုတ် စကားဝှက်"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "သင့် token ကုန်ဆုံးသွားပြီဖြစ်သောကြောင့် ပြန်လာခြင်း"
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "ကလစ်ပ်ဘုတ်ကို ဆက်ဆွန်သို့ ပေးပို့ပြီးပါပြီ"
 
 msgid "connected"
-msgstr ""
+msgstr "ချိတ်ဆက်ပြီးပါပြီ"
 
 msgid "connecting"
-msgstr ""
+msgstr "ချိတ်ဆက်နေပါသည်"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del ကို ပေးပို့ပြီးပါပ"
 
 msgid "disconnected"
-msgstr ""
+msgstr "ချိတ်ဆက်မှုပြတ်တောက်သည်"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
 msgstr ""
+"အဝေးထိန်း ကလစ်ပ်ဘုတ် အသင့်ဖြစ်နေပါပြီ — ၎င်းကို ဆက်ထားရန် Ctrl+C ကို "
+"နှိပ်ပါ။"

@@ -29,82 +29,99 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Пайдалану: uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"Командалар:\n"
+"  status               Конфигурация, тыңдаушы және ростер қорытындысы\n"
+"  sessions             Әрбір тірі сеанс үшін бір жол\n"
+"  disconnect <id>      Бір сеансты тоқтату\n"
+"  apply <file>         JSON конфигурациясын брокерге жіберу\n"
+"  enable               Қызметті әдепкі ранлевелге қосу\n"
+"  disable              Қызметті әдепкі ранлевелден жою\n"
+"  start                Қызметті қазір іске қосу\n"
+"  stop                 Қызметті қазір тоқтату\n"
+"\n"
+"Опциялар:\n"
+"  --socket <path>      Контроль сокеті (әдепкі $UFLINUX_RDS_CONTROL_SOCKET немесе\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Осы анықтаманы көрсету\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket жол қажет"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect сессия идентификаторын қажет етеді"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply конфигурация файлын қажет етеді"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "конфигурация қолданылды"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker ешқандай күй қайтармады"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker ешқандай сессия қайтармады"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Қызмет"
 
 msgid "enabled"
-msgstr ""
+msgstr "қосылды"
 
 msgid "disabled"
-msgstr ""
+msgstr "өшірілген"
 
 msgid "running"
-msgstr ""
+msgstr "жұмыс істеп тұр"
 
 msgid "stopped"
-msgstr ""
+msgstr "тоқтатылды"
 
 msgid "listening"
-msgstr ""
+msgstr "тыңдап тұр"
 
 msgid "closed"
-msgstr ""
+msgstr "жабылды"
 
 msgid "required"
-msgstr ""
+msgstr "қажет"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "Өшіру, тек TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Веб:       өшірілген"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Кодектер"
 
 msgid "on"
-msgstr ""
+msgstr "Қосу"
 
 msgid "off"
-msgstr ""
+msgstr "өшірулі"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Сеанстар"
 
 msgid "Fault"
-msgstr ""
+msgstr "Ақау"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "брокер қосылымды жапты"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Қашықтағы жұмыс үстелінің параметрлері мен сеанстарын басқару"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "Қашықтағы жұмыс үстелін басқару үшін әкімші аутентификациясы қажет"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Қашықтағы жұмыс үстелінің TLS сертификатын орнату"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Қашықтағы жұмыс үстелінің сертификатын өзгерту үшін аутентификация қажет"

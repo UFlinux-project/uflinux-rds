@@ -29,81 +29,97 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"کارونه: uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"امرونه:\n"
+"  status               ترتیبات، لیسنر او روستر لنډیز\n"
+"  sessions             د هرې ژوندې ناستې لپاره یوه کرښه\n"
+"  disconnect <id>      یوه ناسته پای ته ورسوه\n"
+"  apply <file>         یو JSON ترتیبات بروکر ته واستوه\n"
+"  enable               خدمت په ډیفالټ رنلیول کې اضافه کړه\n"
+"  disable              خدمت له ډیفالټ رنلیول څخه لرې کړه\n"
+"  start                خدمت اوس پیل کړه\n"
+"  stop                 خدمت اوس ودروه\n"
+"\n"
+"انتخابونه:\n"
+"  --socket <path>      د کنټرول ساکټ (ډیفالټ $UFLINUX_RDS_CONTROL_SOCKET یا\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           دا مرسته وښایه\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket ته لارې ته اړتیا ده"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect ته د سیشن ID ته اړتیا ده"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply ته د کانفیګریشن فایل ته اړتیا ده"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "کانفیګریشن پلي شو"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker هېڅ حالت ونه راستانه کړ"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker هېڅ سیشنونه ونه راستانه کړل"
 
 msgid "Service"
-msgstr ""
+msgstr "خدمت"
 
 msgid "enabled"
-msgstr ""
+msgstr "فعال"
 
 msgid "disabled"
-msgstr ""
+msgstr "غیرفعال"
 
 msgid "running"
-msgstr ""
+msgstr "چلېدونکی"
 
 msgid "stopped"
-msgstr ""
+msgstr "ودرېدلی"
 
 msgid "listening"
-msgstr ""
+msgstr "اورېدونکی"
 
 msgid "closed"
-msgstr ""
+msgstr "بند"
 
 msgid "required"
-msgstr ""
+msgstr "اړین"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "بند، یوازې TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "وېب:       غیرفعال"
 
 msgid "Codecs"
-msgstr ""
+msgstr "کوډیکونه"
 
 msgid "on"
-msgstr ""
+msgstr "فعال"
 
 msgid "off"
-msgstr ""
+msgstr "بند"
 
 msgid "Sessions"
-msgstr ""
+msgstr "سیشنونه"
 
 msgid "Fault"
-msgstr ""
+msgstr "خطا"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "بروکر اړیکه بنده کړه"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "د ریموټ ډیسکټاپ ترتیبات او سیشنونه مدیریت کړئ"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "د ریموټ ډیسکټاپ د مدیریت لپاره د ادمین تصدیق اړین دی"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "د ریموټ ډیسکټاپ TLS سند نصب کړئ"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "د ریموټ ډیسکټاپ سند بدلولو لپاره تصدیق اړین دی"

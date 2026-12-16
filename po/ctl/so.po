@@ -29,81 +29,99 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Isticmaalka: uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"Amarro:\n"
+"  status               Soo-koobka qaabaynta, dhegeystaha iyo liiska dadka\n"
+"  sessions             Hal saf oo kasta oo session toos ah\n"
+"  disconnect <id>      Jooji hal session\n"
+"  apply <file>         Ku riix qaabaynta JSON-ka broker-ka\n"
+"  enable               Ku dar adeegga heerka socodka caadiga ah\n"
+"  disable              Ka saar adeegga heerka socodka caadiga ah\n"
+"  start                Hadda bilaab adeegga\n"
+"  stop                 Hadda jooji adeegga\n"
+"\n"
+"Ikhtiyaarro:\n"
+"  --socket <path>      Xakamee socket-ka (caadi ahaan $UFLINUX_RDS_CONTROL_SOCKET ama\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Muuji caawintan\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket waxay u baahan tahay waddo"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect waxay u baahan tahay session id"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply waxay u baahan tahay fayl qaabayn"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "qaabaynta la dabaqay"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker ma soo celin xaalad"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker ma soo celin sessions"
 
 msgid "Service"
-msgstr ""
+msgstr "Adeeg"
 
 msgid "enabled"
-msgstr ""
+msgstr "la shiday"
 
 msgid "disabled"
-msgstr ""
+msgstr "la damiyay"
 
 msgid "running"
-msgstr ""
+msgstr "socda"
 
 msgid "stopped"
-msgstr ""
+msgstr "la joojiyay"
 
 msgid "listening"
-msgstr ""
+msgstr "dhegeysanaya"
 
 msgid "closed"
-msgstr ""
+msgstr "xiran"
 
 msgid "required"
-msgstr ""
+msgstr "loo baahan yahay"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "daman, TLS oo keliya"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       daman"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Koodecyo"
 
 msgid "on"
-msgstr ""
+msgstr "shidan"
 
 msgid "off"
-msgstr ""
+msgstr "daman"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Kalfadhiyada"
 
 msgid "Fault"
-msgstr ""
+msgstr "Cillad"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker-ku wuxuu xiray xiriirka"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Maaree dejimaha iyo sessions-yada Remote Desktop"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Aqoonsiga maamulaha ayaa loo baahan yahay si loo maareeyo Remote Desktop"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Ku rakib shahaadada TLS ee Remote Desktop"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
 msgstr ""
+"Aqoonsiga ayaa loo baahan yahay si loo beddelo shahaadada Remote Desktop"

@@ -29,81 +29,97 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"بەکارهێنان: uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"فەرمانەکان:\n"
+"  status               کۆنفیگەراسیۆن، پوختەی گوێگر و ڕۆستەر\n"
+"  sessions             یەک هێڵ بۆ هەر سێشنێکی زیندوو\n"
+"  disconnect <id>      کۆتاییهێنان بە یەک سێشن\n"
+"  apply <file>         ڕێکخستنێکی JSON بۆ برۆکەر پاڵ بنێ\n"
+"  enable               سێرڤیسەکە زیاد بکە بۆ ئاستی کارکردنی بنەڕەتی\n"
+"  disable              سێرڤیسەکە لە ئاستی کارکردنی بنەڕەتی لابەرە\n"
+"  start                ئێستا سێرڤیسەکە دەستپێبکە\n"
+"  stop                 ئێستا سێرڤیسەکە بوەستێنە\n"
+"\n"
+"هەڵبژاردنەکان:\n"
+"  --socket <path>      سۆکێتی کۆنترۆڵ (بنەڕەتی $UFLINUX_RDS_CONTROL_SOCKET یان\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           ئەم یارمەتییە پیشان بدە\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket پێویستی بە ڕێگایەک هەیە"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect پێویستی بە session id هەیە"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply پێویستی بە فایلی ڕێکخستن هەیە"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "ڕێکخستن جێبەجێ کرا"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker هیچ دۆخێکی نەگەڕاندەوە"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker هیچ sessionێکی نەگەڕاندەوە"
 
 msgid "Service"
-msgstr ""
+msgstr "خزمەتگوزاری"
 
 msgid "enabled"
-msgstr ""
+msgstr "چالاک کرا"
 
 msgid "disabled"
-msgstr ""
+msgstr "ناچالاک"
 
 msgid "running"
-msgstr ""
+msgstr "لە کاردایە"
 
 msgid "stopped"
-msgstr ""
+msgstr "وەستا"
 
 msgid "listening"
-msgstr ""
+msgstr "گوێگرتن دەکات"
 
 msgid "closed"
-msgstr ""
+msgstr "داخرا"
 
 msgid "required"
-msgstr ""
+msgstr "پێویستە"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "کوژێنراوەتەوە، تەنها TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "وێب:       ناچالاک"
 
 msgid "Codecs"
-msgstr ""
+msgstr "کۆدێکس"
 
 msgid "on"
-msgstr ""
+msgstr "کراوە"
 
 msgid "off"
-msgstr ""
+msgstr "کوژاوە"
 
 msgid "Sessions"
-msgstr ""
+msgstr "دانیشتنەکان"
 
 msgid "Fault"
-msgstr ""
+msgstr "هەڵە"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "برۆکەر پەیوەندییەکەی داخست"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "بەڕێوەبردنی ڕێکخستنەکان و دانیشتنەکانی ڕیمۆت دێسکتۆپ"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "پشتڕاستکردنەوەی بەڕێوەبەر پێویستە بۆ بەڕێوەبردنی ڕیمۆت دێسکتۆپ"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "بڵاوکردنەوەی بڕوانامەی TLSی ڕیمۆت دێسکتۆپ"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "پشتڕاستکردنەوە پێویستە بۆ گۆڕینی بڕوانامەی ڕیمۆت دێسکتۆپ"

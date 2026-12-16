@@ -29,82 +29,98 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Matumizi: uflinux-rdsctl [CHAGUO] <COMMAND>\n"
+"\n"
+"Amari:\n"
+"  hali               Muhtasari wa usanidi, kisikilizaji na orodha\n"
+"  seva                 Mstari mmoja kwa kila seva ya moja kwa moja\n"
+"  kutenganisha <id>      Kukomesha seva moja\n"
+"  kutumia <file>         Kupeleka usanidi wa JSON kwa broker\n"
+"  kuwezesha               Kuongeza huduma kwenye kiwango cha uendeshaji cha chaguo-msingi\n"
+"  kuzima              Kuondoa huduma kutoka kiwango cha uendeshaji cha chaguo-msingi\n"
+"  kuanza                Kuanza huduma sasa\n"
+"  kusimamisha             Kusimamisha huduma sasa\n"
+"\n"
+"Chaguo:\n"
+"  --socket <path>      Udhibiti wa soketi (chaguo-msingi $UFLINUX_RDS_CONTROL_SOCKET au\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Onyesha msaada huu\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket inahitaji njia"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect inahitaji session id"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply inahitaji faili ya usanidi"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "usanidi umetekelezwa"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker haikurudisha hali yoyote"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker haikurudisha seva zozote"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Huduma"
 
 msgid "enabled"
-msgstr ""
+msgstr "imewezeshwa"
 
 msgid "disabled"
-msgstr ""
+msgstr "imezimwa"
 
 msgid "running"
-msgstr ""
+msgstr "inaendesha"
 
 msgid "stopped"
-msgstr ""
+msgstr "imezimwa"
 
 msgid "listening"
-msgstr ""
+msgstr "inasikiliza"
 
 msgid "closed"
-msgstr ""
+msgstr "imefungwa"
 
 msgid "required"
-msgstr ""
+msgstr "inahitajika"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "zimezimwa, TLS pekee"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       zimezimwa"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kodeki"
 
 msgid "on"
-msgstr ""
+msgstr "wazi"
 
 msgid "off"
-msgstr ""
+msgstr "zimezimwa"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Seseni"
 
 msgid "Fault"
-msgstr ""
+msgstr "Hitilafu"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker ilifunga muunganisho"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Sanduku la udhibiti wa mipangilio na seseni za Remote Desktop"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "Uthibitishaji wa meneja unahitajika ili kusimamia Remote Desktop"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Sasisha cheti cha TLS cha Remote Desktop"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Uthibitishaji unahitajika ili kubadilisha cheti cha Remote Desktop"

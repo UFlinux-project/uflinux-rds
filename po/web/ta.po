@@ -12,58 +12,60 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "சர்வரால் அணுகல் மறுக்கப்பட்டது"
 
 msgid "Close the session"
-msgstr ""
+msgstr "அமர்வை மூடு"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "இணைப்பு மூடப்பட்டது."
 
 msgid "Connection error"
-msgstr ""
+msgstr "இணைப்பு பிழை"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP கிளையண்டை ஏற்ற முடியவில்லை."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "கேட்வேயை அடைய முடியவில்லை"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP அமர்வைத் தொடங்க முடியவில்லை."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "துண்டிக்க"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "முழுத்திரை"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "கேட்வே ஹேண்ட்ஷேக் தோல்வியடைந்தது"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "செல்லாத அங்கீகாரத் தரவுகள்."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "உலாவி சாளரம் இல்லை"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "அமர்வு கேன்வ"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "இல்லாத அமர்வு காட்சி"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "இல்லாத அமர்வு ஆவணம்"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "நெட்வொர்க் பிழை. இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சி செய்யவும்."
 
 msgid "No active sign-in. Open this page from the login screen."
 msgstr ""
+"எந்த செயலிலும் உள்ள உள்நுழைவும் இல்லை. இந்தப் பக்கத்தை உள்நுழைவு "
+"திரையிலிருந்து திறக்கவும்."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -74,86 +76,86 @@ msgid "Paste"
 msgstr "ஒட்டு"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "நெறிமுறை பேச்சுவார்த்தை தோல்வியடைந்தது"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "மீண்டும் இணை"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "ரிமோட் டெஸ்க்டாப்"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "அமர்வு மூடப்பட்டது"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del ஐ அனுப்பு"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "உள்ளூர் கிளிப்போர்டு உரையை டெஸ்க்டாப்புக்கு அனுப்பு"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "செஷன் சேமிப்பு கிடைக்கவில்லை."
 
 msgid "Sign in"
-msgstr ""
+msgstr "உள்நுழைக"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "உள்நுழைவு தோல்வியடைந்தது."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "இப்போது உள்நுழைவு கிடைக்கவில்லை."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "உள்நுழைதல்…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "சேமிக்கப்பட்ட உள்நுழைவு படிக்க முடியாதது. மீண்டும் உள்நுழையவும்."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "சர்வர் உள்நுழைவை மறுத்தது"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "அமர்வு தொடங்குவதற்கு முன்பே முடிந்தது."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "இந்த உலாவி அமர்வு சேமிப்பைத் தடுக்கிறது; உள்நுழைவைத் தொடர முடியாது."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "முழுத்திரையை மாற்று"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — அமர்வு"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux ரிமோட் டெஸ்க்டாப்"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "பயனர்பெயர்"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "பயனர்பெயரும் கடவுச்சொல்லும் தேவை."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "தவறான பயனர்பெயர் அல்லது கடவுச்சொல்"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "உங்கள் டோக்"
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "கிளிப்போர்ட் செஷனு"
 
 msgid "connected"
-msgstr ""
+msgstr "இணைக்கப்பட்டது"
 
 msgid "connecting"
-msgstr ""
+msgstr "இணைத்துக் கொண்டிருக்கிறது"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del அனுப்பப்பட்டது"
 
 msgid "disconnected"
-msgstr ""
+msgstr "துண்டிக்கப்பட்டது"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "ரிமோட் கிளிப்போர்டு தயார் — அதைத் தக்கவைக்க Ctrl+C ஐ அழுத்தவும்"

@@ -12,25 +12,25 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Ufikiaji umekataliwa na seva"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Funga sesheni"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Muunganisho umefungwa."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Hitilafu ya muunganisho"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Hakuwezekana kupakia kliendi wa RDP."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Hakuwezekana kufikia lango"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Hakuwezekana kuanza sesheni ya RDP."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
@@ -40,31 +40,33 @@ msgid "Disconnect"
 msgstr "Tenganisha"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Skrini kamili"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Mkataba wa mkono wa lango ulishindikana"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Tovuti za kuingia hazitakiwi."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Dirisha la kivinjari liko hapo"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Canvas ya sesheni liko hapo"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Onyesho la sesheni linafikia"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Hati ya sesheni haijapatikana"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Hitilafu ya mtandao. Angalia muunganisho na jaribu tena."
 
 msgid "No active sign-in. Open this page from the login screen."
 msgstr ""
+"Hakuna kuingia kikiwa kimewezeshwa. Fungua ukurasa huu kutoka kwenye skrini "
+"ya kuingia."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -75,86 +77,87 @@ msgid "Paste"
 msgstr "Bandika"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Majadiliano ya itifaki yalikataliwa"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Unganisha tena"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Meza ya Mbali"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SESHENI IMEFUNGWA"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Tuma Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Tuma maandishi ya clipboard ya ndani kwenye desktop"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Hifadhi ya sesheni haijapatikana."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Ingia"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Kuingia kukataliwa."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Kuingia hakipatikani sasa."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Kuingia…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Uingiaji uliohifadhiwa hauwezi kusomwa. Ingia tena."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Seva ilikataa uingiaji"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Seseni ilimalizika kabla ya kuanza."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Kivinjari hiki kinazuia uhifadhi wa seseni; uingiaji hauwezi kuendelea."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Badilisha hadi skrini kamili"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Seseni"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Desktop ya Mbali"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "Jina la mtumiaji"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Jina la mtumiaji na nenosiri vinahitajika."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Jina la mtumiaji au nenosiri lisilo sahihi"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "Token yako ilitumika, kwa hivyo kurudi kunamaanisha kuingia tena."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "clipboard imetumwa kwenye seseni"
 
 msgid "connected"
-msgstr ""
+msgstr "imewekwa muunganisho"
 
 msgid "connecting"
-msgstr ""
+msgstr "ikiunganisha"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del imepelekwa"
 
 msgid "disconnected"
-msgstr ""
+msgstr "imekatwa muunganisho"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "clipboard ya mbali iko tayari — bonyeza Ctrl+C ili kuuihifadhi"

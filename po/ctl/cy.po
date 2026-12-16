@@ -29,81 +29,97 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Defnydd: uflinux-rdsctl [OPSIYNAU] <COMMAND>\n"
+"\n"
+"Gorchmynion:\n"
+"  statws               Crynodeb o ffurfweddiad, gwrandawr a rhestr\n"
+"  sesiynau             Un llinell fesul sesiwn fyw\n"
+"  datgysylltu <id>      Terfynu un sesiwn\n"
+"  cymhwyso <file>         Gwthio ffurfweddiad JSON i'r broker\n"
+"  galluogi               Ychwanegu'r gwasanaeth at lefel redeg ddiofyn\n"
+"  analluogi              Tynnu'r gwasanaeth o'r lefel redeg ddiofyn\n"
+"  cychwyn                Cychwyn y gwasanaeth nawr\n"
+"  stopio                 Stopio'r gwasanaeth nawr\n"
+"\n"
+"Opsiynau:\n"
+"  --socket <path>      Rheoli soced (ddiofyn $UFLINUX_RDS_CONTROL_SOCKET neu\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Dangos y gymorth hwn\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket mae angen llwybr"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "mae disconnect yn gofyn am ID sesiwn"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "mae apply yn gofyn am ffeil ffurfweddu"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "ffurfweddiad wedi'i gymhwyso"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "ni ddyrchafodd y broker unrhyw gyflwr"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "ni ddyrchafodd y broker unrhyw sesiynau"
 
 msgid "Service"
-msgstr ""
+msgstr "Gwasanaeth"
 
 msgid "enabled"
-msgstr ""
+msgstr "wedi'i alluogi"
 
 msgid "disabled"
-msgstr ""
+msgstr "wedi'i analluogi"
 
 msgid "running"
-msgstr ""
+msgstr "yn rhedeg"
 
 msgid "stopped"
-msgstr ""
+msgstr "wedi'i atal"
 
 msgid "listening"
-msgstr ""
+msgstr "yn gwrando"
 
 msgid "closed"
-msgstr ""
+msgstr "wedi'i gau"
 
 msgid "required"
-msgstr ""
+msgstr "gofynnol"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "i ffwrdd, TLS yn unig"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Gwe:       wedi'i analluogi"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Codiaduron"
 
 msgid "on"
-msgstr ""
+msgstr "ymlaen"
 
 msgid "off"
-msgstr ""
+msgstr "i ffwrdd"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sesiynau"
 
 msgid "Fault"
-msgstr ""
+msgstr "Camgymeriad"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "caeodd y broker y cysylltiad"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Rheoli gosodiadau a sesiynau Remote Desktop"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "Mae dilysu gweinyddwr yn ofynnol i reoli Remote Desktop"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Gosod tystysgrif TLS Remote Desktop"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Mae dilysu yn ofynnol i newid tystysgrif Remote Desktop"

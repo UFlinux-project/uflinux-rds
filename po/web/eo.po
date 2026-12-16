@@ -12,25 +12,25 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Aliro malpermesita de la servilo"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Fermu la sesion"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "La konekto fermiĝis."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Eraro de konekto"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "Ne eblis ŝarĝi la RDP-klienton."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Ne eblis atingi la pordalon"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "Ne eblis komenci la RDP-sesion."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
@@ -40,31 +40,31 @@ msgid "Disconnect"
 msgstr "Malkonekti"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Plena ekrano"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "La pordaĵa manpremo malsukcesis"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Nekonvalidaj kredenciaj datumoj."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Mankas retumila fenestro"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Mankas sesia kanvaso"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Mankas la montrado de sesio"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Mankas la dokumento de sesio"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Reta eraro. Kontrolu la konekton kaj provu denove."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Neniu aktiva ensaluto. Malfermu ĉi tiun paĝon el la ensaluta ekrano."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -75,85 +75,86 @@ msgid "Paste"
 msgstr "Alglui"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "La intertraktado de protokolo malsukcesis"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Rekonektiĝu"
 
 msgid "Remote Desktop"
 msgstr "Fora labortablo"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SESIO FERMITA"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Sendu Ctrl+Alt+Del"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Sendu la tekston de la loka klipbordo al la labortablo"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "La stokado de sesio ne estas disponebla."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Ensaliĝu"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "La ensaluto malsukcesis."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "La ensaluto nuntempe ne estas disponebla."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Ensalutado…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "La konservita ensaluto estas nelegebla. Ensalu denove."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "La servilo rifuzis la ensaluton"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "La sesio finiĝis antaŭ ol ĝi komenciĝis."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Ĉi tiu retumilo blokas konservadon de sesioj; la ensaluto ne povas daŭri."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Ŝalti plenan ekranon"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Sesio"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Fora Desktablo"
 
 msgid "Username"
 msgstr "Uzantonomo"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Nomo de uzanto kaj pasvorto estas postulataj."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Malĝusta nomo de uzanto aŭ pasvorto"
 
 msgid "Your token was spent, so coming back means signing in again."
-msgstr ""
+msgstr "Via tokeno estis eluzita, do reveni signifas ensaluti denove."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "Klipta tabulo sendita al la sesio"
 
 msgid "connected"
-msgstr ""
+msgstr "konektita"
 
 msgid "connecting"
-msgstr ""
+msgstr "konektanta"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del sento"
 
 msgid "disconnected"
-msgstr ""
+msgstr "malkonektita"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "fora klipbordo preta — premu Ctrl+C por konservi ĝin"

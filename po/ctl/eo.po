@@ -29,82 +29,99 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Uzo: uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"Komandoj:\n"
+"  status               Agordo, resumo de aŭskultilo kaj listo\n"
+"  sessions             Unu linio por ĉiu vivanta sesio\n"
+"  disconnect <id>      Fini unu sesion\n"
+"  apply <file>         Puŝu JSON-konfiguracion al la brokero\n"
+"  enable               Aldonu la servon al la defaŭlta runnivelo\n"
+"  disable              Forigu la servon el la defaŭlta runnivelo\n"
+"  start                Komencu la servon nun\n"
+"  stop                 Halту la servon nun\n"
+"\n"
+"Opcioj:\n"
+"  --socket <path>      Kontrola ingo (defaŭlte $UFLINUX_RDS_CONTROL_SOCKET aŭ\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Montri ĉi tiun helpon\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket bezonas vojon"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disligi bezonas sesian ID-on"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apliki bezonas konfiguran dosieron"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "konfiguracio aplikita"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "la brokero ne resendis staton"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "la brokero ne resendis sesiojn"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Service"
 msgstr "Servo"
 
 msgid "enabled"
-msgstr ""
+msgstr "ebligita"
 
 msgid "disabled"
-msgstr ""
+msgstr "malŝaltita"
 
 msgid "running"
-msgstr ""
+msgstr "funkcianta"
 
 msgid "stopped"
-msgstr ""
+msgstr "haltigita"
 
 msgid "listening"
-msgstr ""
+msgstr "aŭskultanta"
 
 msgid "closed"
-msgstr ""
+msgstr "fermita"
 
 msgid "required"
-msgstr ""
+msgstr "postulata"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "malŝaltita, nur TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Reto:       malŝaltita"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Kodoĉipoj"
 
 msgid "on"
-msgstr ""
+msgstr "ŝaltita"
 
 msgid "off"
-msgstr ""
+msgstr "malŝaltita"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sesioj"
 
 msgid "Fault"
-msgstr ""
+msgstr "Eraro"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "la broker fermis la konekton"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Administri agordojn kaj sesiojn de Fora Desktablo"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
 msgstr ""
+"Administristra aŭtentikigo estas postulata por administri Foran Desktablon"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Instali la TLS-atestilon de Fora Desktablo"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Aŭtentikigo estas postulata por ŝanĝi la atestilon de Fora Desktablo"

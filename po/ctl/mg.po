@@ -29,81 +29,97 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Fampiasana: uflinux-rdsctl [OPTION] <COMMAND>\n"
+"\n"
+"Baiko:\n"
+"  status               Famintinana ny fandrindrana, ny mpihaino ary ny lisitra\n"
+"  sessions             Andalana iray isaky ny sesiona mivantana\n"
+"  disconnect <id>      Mampitsahatra sesiona iray\n"
+"  apply <file>         Mandefa fandrindrana JSON any amin'ny broker\n"
+"  enable               Manampy ny serivisy ao amin'ny runlevel mahazatra\n"
+"  disable              Manala ny serivisy amin'ny runlevel mahazatra\n"
+"  start                Manomboka ny serivisy izao\n"
+"  stop                 Mampitsahatra ny serivisy izao\n"
+"\n"
+"Option:\n"
+"  --socket <path>      Mifehy socket (mahazatra $UFLINUX_RDS_CONTROL_SOCKET na\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Aseho ity torolalana ity\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket mila lalana"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect mila session id"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply mila rakitra configuration"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "configuration nampiharina"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "ny broker tsy namerina toe-javatra"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "ny broker tsy namerina sesiona"
 
 msgid "Service"
-msgstr ""
+msgstr "Serivisy"
 
 msgid "enabled"
-msgstr ""
+msgstr "nampandehanina"
 
 msgid "disabled"
-msgstr ""
+msgstr "nofoanana"
 
 msgid "running"
-msgstr ""
+msgstr "mandeha"
 
 msgid "stopped"
-msgstr ""
+msgstr "nijanona"
 
 msgid "listening"
-msgstr ""
+msgstr "mihaino"
 
 msgid "closed"
-msgstr ""
+msgstr "mihidy"
 
 msgid "required"
-msgstr ""
+msgstr "ilaina"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "tapaka, TLS ihany"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       tsy mandeha"
 
 msgid "Codecs"
-msgstr ""
+msgstr "Codecs"
 
 msgid "on"
-msgstr ""
+msgstr "mandeha"
 
 msgid "off"
-msgstr ""
+msgstr "tapaka"
 
 msgid "Sessions"
-msgstr ""
+msgstr "Sesiona"
 
 msgid "Fault"
-msgstr ""
+msgstr "Fahadisoana"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "nihidy ny fifandraisana tamin'ny broker"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Mandamina ny fandrindrana sy ny sessions an'ny Remote Desktop"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "Ilaina ny fanamarinana mpitantana mba handaminana ny Remote Desktop"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Ampidiro ny sertifika TLS an'ny Remote Desktop"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Ilaina ny fanamarinana mba hanovana ny sertifika Remote Desktop"

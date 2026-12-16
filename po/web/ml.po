@@ -12,25 +12,25 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "സർവർ വഴി പ്രവേശനം നിഷേധിച്ചു"
 
 msgid "Close the session"
-msgstr ""
+msgstr "സെഷൻ അടയ്ക്കുക"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "കണക്ഷൻ അടഞ്ഞു."
 
 msgid "Connection error"
-msgstr ""
+msgstr "കണക്ഷൻ പിശക്"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP ക്ലയന്റ് ലോഡ് ചെയ്യാൻ കഴിഞ്ഞില്ല."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "ഗേറ്റ്വേയിൽ എത്താൻ കഴിഞ്ഞില്ല"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP സെഷൻ ആരംഭിക്കാൻ കഴിഞ്ഞില്ല."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
@@ -40,31 +40,31 @@ msgid "Disconnect"
 msgstr "ബന്ധം അടയ്ക്കു"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "ഫുൾസ്ക്രീൻ"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "ഗേറ്റ്വേ ഹാൻഡ്ഷേക്ക് പരാജയപ്പെട്ടു"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "അമിതമായ ക്രെഡൻഷ്യലുകൾ."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "ബ്രൗസർ വിൻഡോ ലഭ്യമല്ല"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "സെഷൻ കാൻവാസ് ലഭ്യമല്ല"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "സെഷൻ ഡിസ്പ്ലേ ഇല്ല"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "സെഷൻ ഡോക്യുമെന്റ് ഇല്ല"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "നെറ്റ്വർക്ക് പിശക്. കണക്ഷൻ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "യാതൊരു സജീവ സൈൻ-ഇൻ ഇല്ല. ലോഗിൻ സ്ക്രീനിൽ നിന്ന് ഈ പേജ് തുറക്കുക."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -75,86 +75,88 @@ msgid "Paste"
 msgstr "ഒട്ടിയ്ക്കുക"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "പ്രോട്ടോക്കോൾ ചർച്ച പരാജയപ്പെട്ടു"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "വീണ്ടും ബന്ധിപ്പിക്കുക"
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "റിമോട്ട് ഡെസ്ക്ടോപ്പ്"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "സെഷൻ അടച്ചു"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del അയയ്ക്കുക"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "ലോക്കൽ ക്ലിപ്പ്ബോർഡ് ടെക്സ്റ്റ് ഡെസ്ക്ടോപ്പിലേക്ക് അയ"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "സെഷൻ സ്റ്റോറേജ് ലഭ്യമല്ല."
 
 msgid "Sign in"
-msgstr ""
+msgstr "സൈൻ ഇൻ ചെയ്യുക"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "സൈൻ-"
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "ഇപ്പോൾ സൈൻ-ഇൻ ലഭ്യമല്ല."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "സൈൻ ഇൻ ചെയ്യുന്നു…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "സംഭരിച്ച സൈൻ-ഇൻ വായിക്കാനാകാത്തതാണ്. വീണ്ടും സൈൻ ഇൻ ചെയ്യുക."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "സർവർ ലോഗിൻ നിരസിച്ചു"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "സെഷൻ തുടങ്ങുന്നതിന് മുമ്പേ അവസാനിച്ചു."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "ഈ ബ്രൗസർ സെഷൻ സംഭരണം തടയുന്നു; സൈൻ-ഇൻ തുടരാൻ കഴിയില്ല."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "ഫുൾസ്ക്രീൻ ഓൺ/ഓഫ് ചെയ്യുക"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — സെഷൻ"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux റിമോട്ട് ഡെസ്ക്ടോപ്പ്"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Username"
 msgstr "ഉപയോക്താവിന്റെ പേര്"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "യൂസർനെയിം, പാസ്വേഡ് ആവശ്യമാണ്."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "തെറ്റ"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"നിങ്ങളുടെ ടോക്കൻ ചെലവഴിച്ചു; അതിനാൽ മടങ്ങിവരുന്നത് വീണ്ടും സൈൻ-ഇൻ "
+"ചെയ്യുന്നതിന് തുല്യമാണ്."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "ക്ല"
 
 msgid "connected"
-msgstr ""
+msgstr "ബന്ധിപ്പിച്ചിരിക്കുന്നു"
 
 msgid "connecting"
-msgstr ""
+msgstr "ബന്ധിപ്പിക്കുകയാണ്"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del അയച്ചു"
 
 msgid "disconnected"
-msgstr ""
+msgstr "വിച്ഛേദിച്ചിരിക്കുന്നു"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "റിമോട്ട് ക്ലിപ്പ്ബോർഡ് തയ്യാറാണ് — അത് നിലനിർത്താൻ Ctrl+C അമർത്തുക"

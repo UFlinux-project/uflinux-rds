@@ -15,22 +15,22 @@ msgid "Access denied by the server"
 msgstr "Сервер tomonidan kirish taqiqlandi"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Сессияни yop"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Уланиш ёпилди."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Уланиш хатоси"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "РДП клиентини юклаб олиш мумкин бўлмади."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Shлюзга ulanish mumkin bo‘lmadi"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "РДП сеансини бошлаш мумкин бўлмади."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
@@ -39,31 +39,31 @@ msgid "Disconnect"
 msgstr "Алоқани узиш"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Тўлиқ экран"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Гатевай ҳандшаке муваффақиятсиз бўлди"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Ножўя аутентификатсия маълумотлари."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Браузер ойнаси йўқ"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Сеанс канваси йўқ"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Йўқотилган сессия дисплейи"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Йўқотилган сессия ҳужжати"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Тармоқ хатоси. Уланишни текширинг ва қайта уриниб кўринг."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Фаол кириш йўқ. Ушбу саҳифани кириш экранидан очинг."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Password"
@@ -74,85 +74,87 @@ msgid "Paste"
 msgstr "Қўйиш"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Протокол музокаралари муваффақиятсиз бўлди"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Қайта уланиш"
 
 msgid "Remote Desktop"
 msgstr "Узоқдан иш юритадиган иш юритувчи"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "СЕССИОН ЁПИЛДИ"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Дел юборинг"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Маҳаллий клипборд матнини иш столига юборинг"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Сессия сақлаш мавжуд эмас."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Кириш"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Кириш муваффақиятсиз бўлди."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Ҳозирча кириш мавжуд эмас."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Кириш…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Сақланган кириш маълумоти ўқилмас. Яна киринг."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Сервер авторизatsiyani rad etdi"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Сессия boshlanishidan oldin tugadi."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
 msgstr ""
+"Ушбу браузер сеанс сақлашини блоклайди; кириш давом эттирилиши мумкин эмас."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Тўлиқ экран режимини алмаштир"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux РДС — Сеанс"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Узактан иш столи"
 
 msgid "Username"
 msgstr "Фойдаланувчи номи"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Фойдаланувчи номи ва парол талаб қилинади."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Нотўғри фойдаланувчи номи ёки парол"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Сизнинг токенингиз тугаб кетди, шунинг учун қайтиш яна киришни англатади."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "клипборд сеансга юборилди"
 
 msgid "connected"
-msgstr ""
+msgstr "уланган"
 
 msgid "connecting"
-msgstr ""
+msgstr "улаётган"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "цтрл-алт-дел юборилди"
 
 msgid "disconnected"
-msgstr ""
+msgstr "узилган"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "масофавий клипборд тайёр — уни сақлаб қолиш учун Ctrl+Ц ни босинг"

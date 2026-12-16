@@ -12,25 +12,25 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Access denied by the server"
-msgstr ""
+msgstr "Serwer tarapyndan giriş rugsat edilmedi"
 
 msgid "Close the session"
-msgstr ""
+msgstr "Sesýany ýap"
 
 msgid "Connection closed."
-msgstr ""
+msgstr "Baglanyşyk ýapyldy."
 
 msgid "Connection error"
-msgstr ""
+msgstr "Baglanyşyk ýalňyşlygy"
 
 msgid "Could not load the RDP client."
-msgstr ""
+msgstr "RDP klientini ýüklemek mümkin boldy."
 
 msgid "Could not reach the gateway"
-msgstr ""
+msgstr "Geýtewe ýetip bolmady"
 
 msgid "Could not start the RDP session."
-msgstr ""
+msgstr "RDP sesýasyny başlatmak mümkin boldy."
 
 msgid "Ctrl Alt Del"
 msgstr "Ctrl Alt Del"
@@ -39,118 +39,120 @@ msgid "Disconnect"
 msgstr "Aýyr"
 
 msgid "Fullscreen"
-msgstr ""
+msgstr "Tutuş ekran"
 
 msgid "Gateway handshake failed"
-msgstr ""
+msgstr "Geýtew bilen el sallamak şertnamasy şowsuz boldy"
 
 msgid "Invalid credentials."
-msgstr ""
+msgstr "Nädogry autentifikasiýa maglumatlary."
 
 msgid "Missing browser window"
-msgstr ""
+msgstr "Brauzer penjiresi ýok"
 
 msgid "Missing session canvas"
-msgstr ""
+msgstr "Sesýa kanwasy ýok"
 
 msgid "Missing session display"
-msgstr ""
+msgstr "Ýetmeýän sessiýa görkezilişi"
 
 msgid "Missing session document"
-msgstr ""
+msgstr "Ýetmeýän sessiýa resminamasy"
 
 msgid "Network error. Check the connection and try again."
-msgstr ""
+msgstr "Tora ýalňyşlygy. Birikmäni barlaň we täzeden synanyşyň."
 
 msgid "No active sign-in. Open this page from the login screen."
-msgstr ""
+msgstr "Işjeň giriş ýok. Bu sahypany giriş ekranynyň üstünden açyň."
 
 msgid "Password"
 msgstr "Parol"
 
 msgid "Paste"
-msgstr ""
+msgstr "Ýapışdyr"
 
 msgid "Protocol negotiation failed"
-msgstr ""
+msgstr "Protokol gepleşikleri şowsuz boldy"
 
 msgid "Reconnect"
-msgstr ""
+msgstr "Täzeden birikdir"
 
 msgid "Remote Desktop"
 msgstr "Uzak masştably stansiýa"
 
 msgid "SESSION CLOSED"
-msgstr ""
+msgstr "SESSION ÝAPYLDY"
 
 msgid "Send Ctrl+Alt+Del"
-msgstr ""
+msgstr "Ctrl+Alt+Del ibermek"
 
 msgid "Send local clipboard text to the desktop"
-msgstr ""
+msgstr "Ýerli klipbord tekstini iş stoluna ibermek"
 
 msgid "Session storage is unavailable."
-msgstr ""
+msgstr "Sessiýa saklaýyşy elýeterli däl."
 
 msgid "Sign in"
-msgstr ""
+msgstr "Giriş et"
 
 msgid "Sign-in failed."
-msgstr ""
+msgstr "Giriş şowsuz boldy."
 
 msgid "Sign-in is unavailable right now."
-msgstr ""
+msgstr "Häzir giriş mümkin däl."
 
 msgid "Signing in…"
-msgstr ""
+msgstr "Giriş edilýär…"
 
 msgid "Stored sign-in is unreadable. Sign in again."
-msgstr ""
+msgstr "Saklanan giriş okalmaýar. Täzeden giriş ediň."
 
 msgid "The server refused the logon"
-msgstr ""
+msgstr "Serwer girişi ret etdi"
 
 msgid "The session ended before it started."
-msgstr ""
+msgstr "Sesiýa başlamazdan ozal gutardy."
 
 msgid "This browser blocks session storage; sign-in cannot continue."
-msgstr ""
+msgstr "Bu brauzer sesiýa saklaýyşyny bloklaýar; giriş dowam edip bilmez."
 
 msgid "Toggle fullscreen"
-msgstr ""
+msgstr "Doly ekran režimini aç/ýap"
 
 msgid "UFlinux RDS — Session"
-msgstr ""
+msgstr "UFlinux RDS — Seswýa"
 
 msgid "UFlinux Remote Desktop"
-msgstr ""
+msgstr "UFlinux Uzak stol"
 
 msgid "Username"
 msgstr "Ulanyjy ady"
 
 msgid "Username and password are required."
-msgstr ""
+msgstr "Ulanyjy ady we parol zerur."
 
 msgid "Wrong username or password"
-msgstr ""
+msgstr "Nädogry ulanyjy ady ýa-da parol"
 
 msgid "Your token was spent, so coming back means signing in again."
 msgstr ""
+"Siziň tokenyňyz sarp edildi, şonuň üçin yzyna dolanmak täzeden giriş etmek "
+"diýmegi aňladýar."
 
 msgid "clipboard sent to session"
-msgstr ""
+msgstr "klipbord sessiýa iberildi"
 
 msgid "connected"
-msgstr ""
+msgstr "birikdirildi"
 
 msgid "connecting"
-msgstr ""
+msgstr "birikdirilýär"
 
 msgid "ctrl-alt-del sent"
-msgstr ""
+msgstr "ctrl-alt-del iberildi"
 
 msgid "disconnected"
-msgstr ""
+msgstr "aýryldy"
 
 msgid "remote clipboard ready — press Ctrl+C to keep it"
-msgstr ""
+msgstr "uzakdaky klipbord taýýar — ony saklamak üçin Ctrl+C basyň"

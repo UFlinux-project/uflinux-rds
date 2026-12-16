@@ -29,81 +29,97 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"Ulanylyşy: uflinux-rdsctl [OPSIONLAR] <COMMAND>\n"
+"\n"
+"Buýruklar:\n"
+"  status               Konfigurasiýa, diňleýji we roster gysgaça maglumaty\n"
+"  sessions             Her işjeň sesiýa üçin bir setir\n"
+"  disconnect <id>      Bir sesiýany bes etmek\n"
+"  apply <file>         JSON konfigurasiýasyny broker-a ibermek\n"
+"  enable               Hyzmaty adaty runlevel-e goşmak\n"
+"  disable              Hyzmaty adaty runlevel-den aýyrmak\n"
+"  start                Hyzmaty häzir başlatmak\n"
+"  stop                 Hyzmaty häzir bes etmek\n"
+"\n"
+"Opsionlar:\n"
+"  --socket <path>      Soketi dolandyrmak (adaty $UFLINUX_RDS_CONTROL_SOCKET ýa-da\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           Şu kömek maglumatyny görkezmek\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket ýola mätäç"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "aýyrmak sessiýa ID-sine mätäç"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "ulanmak konfigurasiýa faýlyna mätäç"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "konfigurasiýa ulanyldy"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker hiç hili ýagdaýy yzyna bermedi"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker hiç hili sessiýany yzyna bermedi"
 
 msgid "Service"
-msgstr ""
+msgstr "Hyzmat"
 
 msgid "enabled"
-msgstr ""
+msgstr "işjeňleşdirildi"
 
 msgid "disabled"
-msgstr ""
+msgstr "öçürilen"
 
 msgid "running"
-msgstr ""
+msgstr "işleýär"
 
 msgid "stopped"
-msgstr ""
+msgstr "bes edildi"
 
 msgid "listening"
-msgstr ""
+msgstr "diňleýär"
 
 msgid "closed"
-msgstr ""
+msgstr "ýapyldy"
 
 msgid "required"
-msgstr ""
+msgstr "zerur"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "öçürilen, diňe TLS"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "Web:       öçürilen"
 
 msgid "Codecs"
 msgstr "Kodekler"
 
 msgid "on"
-msgstr ""
+msgstr "açylan"
 
 msgid "off"
-msgstr ""
+msgstr "öçük"
 
 msgid "Sessions"
 msgstr "Sessiýalar"
 
 msgid "Fault"
-msgstr ""
+msgstr "näsazlyk"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "broker birikmäni ýapdy"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "Uzak stoluň sazlamalaryny we sessiýalaryny dolandyrmak"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "Uzak stolu dolandyrmak üçin administrator autentifikasiýasy zerur"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "Uzak stoluň TLS sertifikatyny gurnamak"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "Uzak stoluň sertifikatyny üýtgetmek üçin autentifikasiýa zerur"

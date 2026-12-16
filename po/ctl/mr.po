@@ -29,81 +29,97 @@ msgid ""
 "                       /run/uflinux-rds/control.sock)\n"
 "  -h, --help           Show this help\n"
 msgstr ""
+"वापर: uflinux-rdsctl [OPTIONS] <COMMAND>\n"
+"\n"
+"कमांड्स:\n"
+"  status               कॉन्फिगरेशन, लिसनर आणि रोस्टर सारांश\n"
+"  sessions             प्रत्येक लाइव्ह सेशनसाठी एक ओळ\n"
+"  disconnect <id>      एक सेशन समाप्त करा\n"
+"  apply <file>         ब्रोकरवर JSON कॉन्फिगरेशन पुश करा\n"
+"  enable               सर्व्हिस डीफॉल्ट रनलेव्हलमध्ये जोडा\n"
+"  disable              सर्व्हिस डीफॉल्ट रनलेव्हलमधून काढा\n"
+"  start                सर्व्हिस आता सुरू करा\n"
+"  stop                 सर्व्हिस आता थांबवा\n"
+"\n"
+"पर्याय:\n"
+"  --socket <path>      कंट्रोल सॉकेट (डीफॉल्ट $UFLINUX_RDS_CONTROL_SOCKET किंवा\n"
+"                       /run/uflinux-rds/control.sock)\n"
+"  -h, --help           ही मदत दाखव\n"
 
 msgid "--socket needs a path"
-msgstr ""
+msgstr "--socket ला मार्ग आवश्यक आहे"
 
 msgid "disconnect needs a session id"
-msgstr ""
+msgstr "disconnect ला सेशन आयडी आवश्यक आहे"
 
 msgid "apply needs a configuration file"
-msgstr ""
+msgstr "apply ला कॉन्फिगरेशन फाइल आवश्यक आहे"
 
 msgid "configuration applied"
-msgstr ""
+msgstr "कॉन्फिगरेशन लागू केले"
 
 msgid "broker returned no state"
-msgstr ""
+msgstr "broker ने कोणतीही स्थिती परत केली नाही"
 
 msgid "broker returned no sessions"
-msgstr ""
+msgstr "broker ने कोणतीही सेशन्स परत केली नाहीत"
 
 msgid "Service"
-msgstr ""
+msgstr "सेवा"
 
 msgid "enabled"
-msgstr ""
+msgstr "सक्रिय केले"
 
 msgid "disabled"
-msgstr ""
+msgstr "निष्क्रिय"
 
 msgid "running"
-msgstr ""
+msgstr "चालू"
 
 msgid "stopped"
-msgstr ""
+msgstr "थांबवले"
 
 msgid "listening"
-msgstr ""
+msgstr "ऐकत आहे"
 
 msgid "closed"
-msgstr ""
+msgstr "बंद"
 
 msgid "required"
-msgstr ""
+msgstr "आवश्यक"
 
 msgid "off, TLS only"
-msgstr ""
+msgstr "बंद, TLS फक्त"
 
 msgid "Web:       disabled"
-msgstr ""
+msgstr "वेब:       निष्क्रिय"
 
 msgid "Codecs"
-msgstr ""
+msgstr "कोडेक्स"
 
 msgid "on"
-msgstr ""
+msgstr "चालू"
 
 msgid "off"
-msgstr ""
+msgstr "बंद"
 
 msgid "Sessions"
-msgstr ""
+msgstr "सत्रे"
 
 msgid "Fault"
-msgstr ""
+msgstr "दोष"
 
 msgid "broker closed the connection"
-msgstr ""
+msgstr "ब्रोकरने कनेक्शन बंद केले"
 
 msgid "Manage Remote Desktop settings and sessions"
-msgstr ""
+msgstr "रिमोट डेस्कटॉप सेटिंग्ज आणि सत्रे व्यवस्थापित करा"
 
 msgid "Administrator authentication is required to manage Remote Desktop"
-msgstr ""
+msgstr "रिमोट डेस्कटॉप व्यवस्थापित करण्यासाठी प्रशासक प्रमाणीकरण आवश्यक आहे"
 
 msgid "Install the Remote Desktop TLS certificate"
-msgstr ""
+msgstr "रिमोट डेस्कटॉप TLS प्रमाणपत्र स्थापित करा"
 
 msgid "Authentication is required to change the Remote Desktop certificate"
-msgstr ""
+msgstr "रिमोट डेस्कटॉप प्रमाणपत्र बदलण्यासाठी प्रमाणीकरण आवश्यक आहे"
