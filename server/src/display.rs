@@ -724,8 +724,26 @@ fn run(
     Some(backend)
 }
 
+/// Keep the charge until the last clone (including one in the encoder)
+/// is released. The queue stays compatible with IronRDP's DisplayUpdate.
+struct ChargedPixels {
+    bytes: Bytes,
+    used: Arc<std::sync::atomic::AtomicUsize>,
+}
+impl AsRef<[u8]> for ChargedPixels {
+    fn as_ref(&self) -> &[u8] {
+        &self.bytes
+    }
+}
+impl Drop for ChargedPixels {
+    fn drop(&mut self) {
+        self.used.fetch_sub(self.bytes.len(), Ordering::Relaxed);
+    }
+}
+
 /// The pump's publishing side.
 struct Sink {
+    queued_bytes: Arc<std::sync::atomic::AtomicUsize>,
     shared: Arc<std::sync::Mutex<DisplayShared>>,
     updates: mpsc::Sender<DisplayUpdate>,
     #[cfg(feature = "egfx")]
@@ -765,6 +783,7 @@ impl Sink {
             started: Instant::now(),
             frame_count: 0,
             resync: true,
+            queued_bytes: Arc::default(),
         }
     }
 
@@ -859,39 +878,67 @@ impl Sink {
                 _ => self.lock().tier = self.bitmap_tier,
             }
         }
-        match bitmap_updates(frame, self.resync) {
-            Some(updates) => {
-                let total = updates.len();
-                let mut sent = 0;
-                for update in updates {
-                    if self.updates.try_send(update).is_err() {
-                        break;
-                    }
-                    sent += 1;
-                }
-                if sent == 0 {
-                    trace!("display queue full; frame dropped");
-                    self.resync = true;
-                    return;
-                }
-                // A partial send leaves the client with half a frame: keep the
-                // resync flag so the rectangles that never made it into the
-                // queue come back with the next update as a full refresh.
-                self.resync = sent < total;
-                if self.resync {
-                    trace!(
-                        sent,
-                        total, "display queue full mid-frame; next update resyncs"
-                    );
-                }
-                self.mark_sent(now);
-            }
-            None => debug!(
-                width = frame.width,
-                height = frame.height,
-                "frame cannot be expressed as an RDP bitmap; skipped"
-            ),
+        let full = frame.pixels.len();
+        let capacity = self.updates.capacity();
+        let remaining = full
+            .saturating_mul(2)
+            .saturating_sub(self.queued_bytes.load(Ordering::Relaxed));
+        if capacity == 0 || remaining == 0 {
+            self.resync = true;
+            return;
         }
+        // Coalesce excessive damage into one shared whole-frame reference.
+        // Never allocate rectangle buffers before reserving space for all of them.
+        let mut whole = self.resync || frame.dirty.is_empty() || frame.dirty.len() > capacity;
+        if !whole {
+            let damage = frame.dirty.iter().fold(0usize, |n, r| {
+                n.saturating_add((usize::from(r.width) * usize::from(r.height)).saturating_mul(4))
+            });
+            whole = damage >= full
+                || damage == 0
+                || frame.dirty.iter().any(|r| {
+                    r.width == 0
+                        || r.height == 0
+                        || u32::from(r.x) + u32::from(r.width) > frame.width
+                        || u32::from(r.y) + u32::from(r.height) > frame.height
+                });
+            if !whole && damage > remaining {
+                self.resync = true;
+                return;
+            }
+        }
+        if whole && full > remaining {
+            self.resync = true;
+            return;
+        }
+        let count = if whole { 1 } else { frame.dirty.len() };
+        {
+            let Ok(permits) = self.updates.try_reserve_many(count) else {
+                self.resync = true;
+                return;
+            };
+            let Some(updates) = bitmap_updates(frame, whole) else {
+                self.resync = true;
+                return;
+            };
+            if updates.len() != count {
+                self.resync = true;
+                return;
+            }
+            for (permit, mut update) in permits.zip(updates) {
+                if let DisplayUpdate::Bitmap(bitmap) = &mut update {
+                    let bytes = std::mem::take(&mut bitmap.data);
+                    self.queued_bytes.fetch_add(bytes.len(), Ordering::Relaxed);
+                    bitmap.data = Bytes::from_owner(ChargedPixels {
+                        bytes,
+                        used: Arc::clone(&self.queued_bytes),
+                    });
+                }
+                permit.send(update);
+            }
+        }
+        self.resync = false;
+        self.mark_sent(now);
     }
 
     fn mark_sent(&mut self, now: Instant) {
@@ -1549,10 +1596,7 @@ mod tests {
     }
 
     #[test]
-    fn a_partial_send_keeps_the_resync_flag_set() {
-        // A queue that fills up mid-frame leaves the client with half a frame.
-        // Clearing the resync flag there loses every rectangle that never made
-        // it in, until those pixels happen to change again.
+    fn coalesces_damage_before_copying_when_only_one_slot_is_free() {
         let (tx, mut rx) = mpsc::channel(1);
         let mut sink = Sink::new(PumpConfig {
             shared: Arc::new(std::sync::Mutex::new(shared())),
@@ -1569,13 +1613,8 @@ mod tests {
         sink.resync = false;
         let dirty = vec![rect(0, 0, 8, 8), rect(16, 16, 8, 8)];
 
-        sink.publish(&frame(64, 64, dirty.clone()));
-        assert_eq!(sink.resync, true, "the second rectangle was dropped");
-        assert!(rx.try_recv().is_ok(), "the first rectangle went out");
-
-        // The queue has room again: the next update must be a whole frame, not
-        // a diff of the rectangles that changed since the partial send.
-        sink.publish(&frame(64, 64, dirty.clone()));
+        sink.publish(&frame(64, 64, dirty));
+        assert!(!sink.resync);
         let update = rx.try_recv().expect("an update");
         let DisplayUpdate::Bitmap(bitmap) = update else {
             panic!("expected a bitmap update");
@@ -1586,7 +1625,7 @@ mod tests {
 
     #[test]
     fn a_full_queue_resyncs_and_a_complete_send_clears_it() {
-        let (tx, mut rx) = mpsc::channel(1);
+        let (tx, mut rx) = mpsc::channel(16);
         let mut sink = Sink::new(PumpConfig {
             shared: Arc::new(std::sync::Mutex::new(shared())),
             updates: tx,
@@ -1602,7 +1641,17 @@ mod tests {
         // The first frame is a resync and fits.
         sink.publish(&frame(64, 64, vec![rect(0, 0, 8, 8)]));
         assert!(!sink.resync);
-        assert!(rx.try_recv().is_ok());
+        let first = rx.try_recv().unwrap();
+        sink.publish(&frame(64, 64, Vec::new()));
+        sink.publish(&frame(64, 64, Vec::new()));
+        assert!(sink.resync);
+        assert_eq!(sink.queued_bytes.load(Ordering::Relaxed), 2 * 64 * 64 * 4);
+        drop(first);
+        sink.publish(&frame(64, 64, vec![rect(1, 1, 1, 1)]));
+        assert!(!sink.resync);
+        assert_eq!(rx.len(), 2);
+        drop(rx);
+        assert_eq!(sink.queued_bytes.load(Ordering::Relaxed), 0);
     }
 
     #[test]

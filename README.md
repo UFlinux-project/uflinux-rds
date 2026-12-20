@@ -224,7 +224,7 @@ services use the RDS account allow-lists and share the maximum session count.
 - With Moonlight Qt's command line, choose **Show PIN** in Settings and run
   `moonlight pair HOST --pin PIN` on the client within one minute.
 
-Choose **Desktop** in Moonlight and sign in with a UFLinux account in ReGreet.
+Choose **Desktop** in Moonlight and sign in with a UFLinux account on the UFlinux sign-in screen.
 **Disconnect** keeps the desktop available to the same paired client for five
 minutes, including running applications. **Quit** or logging out ends the
 desktop immediately. Launch Desktop again to choose a different account.

@@ -307,16 +307,7 @@ fn serve(mut socket: UnixStream) -> io::Result<()> {
     listener.set_nonblocking(true)?;
     let mut command = account_command("/usr/bin/dbus-run-session", &greeter)?;
     command
-        .args([
-            "--",
-            "/usr/bin/regreet",
-            "--config",
-            "/usr/share/uflinux-rds-moonlight/regreet.toml",
-            "--log-level",
-            "off",
-        ])
-        .arg("--logs")
-        .arg(greeter_runtime.join("regreet.log"))
+        .args(["--", "/usr/bin/uflinux-lockscreen", "--moonlight"])
         .env("GREETD_SOCK", &login_path)
         .env("XDG_RUNTIME_DIR", &greeter_runtime)
         .env("XDG_CACHE_HOME", &greeter_runtime)
