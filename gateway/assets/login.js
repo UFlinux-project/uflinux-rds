@@ -63,11 +63,13 @@
           // and the gateway token does not carry it. the Wasm client deletes the
           // whole record before it connects, so it lives in storage only for
           // the redirect.
+          const socket = new URL("/ws", window.location.href);
+          socket.protocol = window.location.protocol === "https:" ? "wss:" : "ws:";
           sessionStorage.setItem(
             "uflinux-rds",
             JSON.stringify({
               token: result.data.token,
-              ws_url: result.data.ws_url,
+              ws_url: socket.href,
               destination: result.data.destination,
               username: username,
               password: passField.value,

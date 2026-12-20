@@ -290,25 +290,19 @@ async fn sign_in(state: AppState, headers: HeaderMap, body: LoginRequest) -> Res
     let token = state
         .tokens()
         .issue(&username, &destination, std::time::Instant::now());
-    let host = request_host(&headers).unwrap_or(bind.as_str());
+    let authority = headers
+        .get(header::HOST)
+        .and_then(|host| host.to_str().ok())
+        .and_then(|host| host.parse::<axum::http::uri::Authority>().ok())
+        .filter(|host| !host.host().is_empty());
+    let host = authority.as_ref().map_or(bind.as_str(), |host| host.host());
+    let port = authority.as_ref().and_then(|host| host.port_u16()).unwrap_or(port);
     let response = LoginResponse {
         token: token.secret,
         ws_url: ws_url(state.inner.https, host, port),
         destination,
     };
     (StatusCode::OK, Json(response)).into_response()
-}
-
-/// Host the browser used, without the port. Falls back to `None`.
-fn request_host(headers: &HeaderMap) -> Option<&str> {
-    headers
-        .get(header::HOST)?
-        .to_str()
-        .ok()
-        .map(|host| match host.rsplit_once(':') {
-            Some((name, port)) if port.chars().all(|c| c.is_ascii_digit()) => name,
-            _ => host,
-        })
 }
 
 fn unauthorized(message: &str) -> Response {
@@ -398,16 +392,6 @@ mod tests {
     }
 
     #[test]
-    fn host_header_loses_its_port() {
-        let mut headers = HeaderMap::new();
-        headers.insert(header::HOST, HeaderValue::from_static("rds.lab:3390"));
-        assert_eq!(request_host(&headers), Some("rds.lab"));
-        headers.insert(header::HOST, HeaderValue::from_static("rds.lab"));
-        assert_eq!(request_host(&headers), Some("rds.lab"));
-        assert_eq!(request_host(&HeaderMap::new()), None);
-    }
-
-    #[test]
     fn fallback_state_matches_the_disabled_broker_shape() {
         let value = fallback_state();
         assert_eq!(value["enabled"], Value::Bool(false));
@@ -476,6 +460,17 @@ mod tests {
             .expect("the issued token resolves");
         assert_eq!(session.user, "alice");
         assert_eq!(session.target, "127.0.0.1:3391");
+    }
+
+    #[tokio::test]
+    async fn login_uses_the_port_seen_by_the_client() {
+        let response = sign_in(
+            state_for(3389, "alice"),
+            headers_with("[::1]:24390"),
+            LoginRequest { username: "alice".into(), password: "hunter2".into() },
+        )
+        .await;
+        assert_eq!(json_of(response).await["ws_url"], "ws://[::1]:24390/ws");
     }
 
     #[tokio::test]
