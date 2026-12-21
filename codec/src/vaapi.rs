@@ -10,6 +10,7 @@
 //! be driven by a fake process in tests; nothing here requires ffmpeg or a GPU.
 
 use std::io::{BufReader, Read, Write};
+use std::os::unix::process::CommandExt;
 use std::path::{Path, PathBuf};
 use std::process::{Child, ChildStdin, Command, Stdio};
 use std::sync::mpsc::{self, Receiver, RecvTimeoutError};
@@ -176,6 +177,8 @@ impl EncoderSpawner for FfmpegSpawner {
         let args = ffmpeg_args(config, width, height);
         tracing::debug!(program = ?self.program, ?args, "starting VA-API encoder helper");
         let mut child = Command::new(&self.program)
+            // Match the session encoder independently of other FFmpeg jobs.
+            .arg0("uflinux-rds-vaapi-encoder")
             .args(&args)
             .stdin(Stdio::piped())
             .stdout(Stdio::piped())
