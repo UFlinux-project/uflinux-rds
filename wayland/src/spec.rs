@@ -11,7 +11,7 @@ static SOCKET_SEQ: AtomicU32 = AtomicU32::new(0);
 /// Everything the backend needs to know in order to start one desktop.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct DesktopSpec {
-    /// Session program to execute, e.g. `uflinux-session` or `pila`.
+    /// Session program to execute, e.g. `uflinux-session`.
     ///
     /// A bare name is looked up in `$PATH`; a value containing `/` is used as
     /// a path. `None` in [`Config::session_command`] maps to the default
@@ -80,7 +80,7 @@ impl DesktopSpec {
 
     /// A unique socket name for this session.
     ///
-    /// Pila chooses its own wayland-N socket. Discover it after startup.
+    /// Mutter chooses its own wayland-N socket. Discover it after startup.
     pub fn socket_name(&self) -> String {
         let seq = SOCKET_SEQ.fetch_add(1, Ordering::Relaxed);
         format!("wayland-uflinux-{}-{seq}", std::process::id())
@@ -90,6 +90,12 @@ impl DesktopSpec {
     /// [`Self::runtime_dir`].
     pub fn socket_path(&self, socket_name: &str) -> PathBuf {
         self.runtime_dir.join(socket_name)
+    }
+
+    pub(crate) fn pipewire(&self) -> bool {
+        std::path::Path::new(self.effective_command())
+            .file_name()
+            .is_some_and(|name| name == Self::DEFAULT_COMMAND)
     }
 
     pub(crate) fn validate(&self) -> Result<(), BackendError> {
@@ -126,31 +132,31 @@ mod tests {
 
     #[test]
     fn whitespace_is_trimmed_but_not_swallowed() {
-        let spec = DesktopSpec::new("  cage  ", 800, 600, "/tmp/x");
-        assert_eq!(spec.effective_command(), "cage");
+        let spec = DesktopSpec::new("  custom-session  ", 800, 600, "/tmp/x");
+        assert_eq!(spec.effective_command(), "custom-session");
     }
 
     #[test]
     fn socket_names_are_unique() {
-        let spec = DesktopSpec::new("pila", 64, 64, "/tmp/x");
+        let spec = DesktopSpec::new("uflinux-session", 64, 64, "/tmp/x");
         assert_ne!(spec.socket_name(), spec.socket_name());
     }
 
     #[test]
     fn socket_path_is_under_runtime_dir() {
-        let spec = DesktopSpec::new("pila", 64, 64, "/run/user/1000/sess");
+        let spec = DesktopSpec::new("uflinux-session", 64, 64, "/run/user/1000/sess");
         let path = spec.socket_path("wayland-1");
         assert_eq!(path, PathBuf::from("/run/user/1000/sess/wayland-1"));
     }
 
     #[test]
     fn zero_sized_desktop_is_rejected() {
-        let err = DesktopSpec::new("pila", 0, 720, "/tmp/x")
+        let err = DesktopSpec::new("uflinux-session", 0, 720, "/tmp/x")
             .validate()
             .unwrap_err();
         match err {
             BackendError::Spawn { command, reason } => {
-                assert_eq!(command, "pila");
+                assert_eq!(command, "uflinux-session");
                 assert!(reason.contains("0x720"), "{reason}");
             }
             other => panic!("unexpected error: {other:?}"),
@@ -159,7 +165,7 @@ mod tests {
 
     #[test]
     fn empty_runtime_dir_is_rejected() {
-        let spec = DesktopSpec::new("pila", 64, 64, "");
+        let spec = DesktopSpec::new("uflinux-session", 64, 64, "");
         assert!(spec.validate().is_err());
     }
 }

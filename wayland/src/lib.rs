@@ -1,13 +1,9 @@
 //! Headless desktop backend for UFLinux RDS.
 //!
-//! [`DesktopBackend`] spawns the session launcher (`uflinux-session` by
-//! default, which starts `dbus-run-session` and Pila
-//! with `--backend headless`) inside a private
-//! `XDG_RUNTIME_DIR`, connects to it as a Wayland client, captures its
-//! output with `zwlr_screencopy_manager_v1` (full frames in shared
-//! memory, diffed in software into dirty rectangles) and injects input
-//! with `zwp_virtual_keyboard_v1` / `zwlr_virtual_pointer_v1`. No
-//! `/dev/uinput` and no root privileges are required.
+//! [`DesktopBackend`] starts a private login. On UFlinux the unprivileged
+//! session agent owns Mutter RemoteDesktop and ScreenCast sessions, and
+//! delivers PipeWire frames through a private socket. Legacy installations
+//! can still use the wlroots capture and virtual input protocols.
 //!
 //! ## Threading model
 //!

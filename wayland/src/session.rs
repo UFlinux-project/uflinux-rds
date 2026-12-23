@@ -67,9 +67,9 @@ use crate::spec::DesktopSpec;
 /// directives are resolved by the compositor against the system xkb rules.
 const KEYMAP: &[u8] = include_bytes!("keymap/us.xkb");
 /// `zwp_virtual_keyboard_v1::keymap` format of an XKB text keymap
-/// Compile the Pila keyboard settings for the virtual keyboard. Read only
+/// Compile the The compositor keyboard settings for the virtual keyboard. Read only
 /// assignment values and use the distro's XKB data directory.
-fn keymap(spec: &DesktopSpec) -> Vec<u8> {
+fn keymap() -> Vec<u8> {
     use std::io::Read;
     use std::os::unix::fs::{MetadataExt, OpenOptionsExt};
 
@@ -99,22 +99,6 @@ fn keymap(spec: &DesktopSpec) -> Vec<u8> {
         if file.take(65_537).read_to_string(&mut input).is_err() || input.len() > 65_536 {
             return;
         }
-        if path.extension().is_some_and(|ext| ext == "toml") {
-            let Ok(config) = input.parse::<toml::Table>() else {
-                return;
-            };
-            let Some(kb) = config.get("keyboard").and_then(toml::Value::as_table) else {
-                return;
-            };
-            input = ["layout", "variant", "model", "options"]
-                .into_iter()
-                .filter_map(|key| {
-                    let v = kb.get(key)?.as_str()?;
-                    (!v.contains(['\n', '\r']))
-                        .then(|| format!("XKB_DEFAULT_{}={v}\n", key.to_uppercase()))
-                })
-                .collect();
-        }
         for line in input.lines() {
             let Some((name, value)) = line.trim().split_once('=') else {
                 continue;
@@ -134,15 +118,6 @@ fn keymap(spec: &DesktopSpec) -> Vec<u8> {
     };
 
     read_settings(std::path::Path::new("/etc/uflinux-keyboard"), 0);
-    if let Some(user) = spec
-        .user
-        .as_deref()
-        .and_then(|name| nix::unistd::User::from_name(name).ok().flatten())
-    {
-        for name in ["uflinux-migrated.toml", "config.toml"] {
-            read_settings(&user.dir.join(".config/pila").join(name), user.uid.as_raw());
-        }
-    }
     if values.iter().all(Option::is_none) {
         return KEYMAP.to_vec();
     }
@@ -191,6 +166,24 @@ struct Shared {
     wake: OwnedFd,
     size: Mutex<(u32, u32)>,
     error: Mutex<Option<BackendError>>,
+}
+
+mod pipewire;
+
+impl Shared {
+    fn new(spec: &DesktopSpec) -> Result<Arc<Self>, BackendError> {
+        // SAFETY: eventfd returns a new descriptor or -1 on failure.
+        let fd = unsafe { libc::eventfd(0, libc::EFD_CLOEXEC | libc::EFD_NONBLOCK) };
+        if fd < 0 {
+            return Err(BackendError::wayland(std::io::Error::last_os_error()));
+        }
+        Ok(Arc::new(Shared {
+            // SAFETY: the successful call above gives us sole ownership.
+            wake: unsafe { OwnedFd::from_raw_fd(fd) },
+            size: Mutex::new((spec.width, spec.height)),
+            error: Mutex::new(None),
+        }))
+    }
 }
 
 /// The shared-memory capture buffer, kept alive across frames.
@@ -772,7 +765,7 @@ impl Dispatch<ZwlrScreencopyFrameV1, ()> for Session {
                 height,
                 stride,
             } => {
-                // Pila offers the output's native format. `setup_buffer`
+                // The compositor offers the output's native format. `setup_buffer`
                 // rejects anything we cannot turn into RGBA8888.
                 let offered = match format {
                     WEnum::Value(format) => Some(format),
@@ -1197,6 +1190,9 @@ impl DesktopBackend {
     fn start(spec: DesktopSpec) -> Result<Started, BackendError> {
         // Dropping `compositor` on any error path terminates the child.
         let compositor = Compositor::spawn(&spec)?;
+        if spec.pipewire() {
+            return pipewire::start(&spec, compositor);
+        }
         let socket_path = compositor.socket_path().to_path_buf();
         let pid = compositor.pid();
         let command = compositor.command().to_owned();
@@ -1227,17 +1223,7 @@ impl DesktopBackend {
         let pointer_manager: Option<ZwlrVirtualPointerManagerV1> =
             globals.bind(&qhandle, 1..=2, ()).ok();
 
-        // SAFETY: eventfd returns a new descriptor or -1 on failure.
-        let fd = unsafe { libc::eventfd(0, libc::EFD_CLOEXEC | libc::EFD_NONBLOCK) };
-        if fd < 0 {
-            return Err(BackendError::wayland(std::io::Error::last_os_error()));
-        }
-        let shared = Arc::new(Shared {
-            // SAFETY: the successful call above gives us sole ownership.
-            wake: unsafe { OwnedFd::from_raw_fd(fd) },
-            size: Mutex::new((spec.width, spec.height)),
-            error: Mutex::new(None),
-        });
+        let shared = Shared::new(&spec)?;
         let (frames_tx, frames) = sync_channel(FRAME_CHANNEL_DEPTH);
         let (commands, command_rx) = channel();
 
@@ -1251,7 +1237,7 @@ impl DesktopBackend {
             pointer_manager,
             frames_tx,
             Arc::clone(&shared),
-            keymap(&spec),
+            keymap(),
         );
         // Receive the output manager's initial heads and configuration serial.
         queue
@@ -1434,7 +1420,7 @@ mod tests {
 
     #[test]
     fn pixels_to_rgba_reorders_xbgr_to_rgba() {
-        // cage/headless offers XBGR8888: the same pixel is R, G, B, pad.
+        // An alternative compositor may offer XBGR8888: the same pixel is R, G, B, pad.
         let src = [30u8, 20, 10, 0];
         let order = pixel_order(ShmFormat::Xbgr8888).unwrap();
         assert_eq!(
@@ -1639,7 +1625,7 @@ mod tests {
 
     #[test]
     fn keymap_is_text_xkb() {
-        // Pila parses the fd with XKB_KEYMAP_FORMAT_TEXT_V1, so the shipped
+        // The compositor parses the fd with XKB_KEYMAP_FORMAT_TEXT_V1, so the shipped
         // keymap must be text, not a compiled (`mkx` / 0x0f magic) blob.
         assert!(!KEYMAP.is_empty());
         assert_eq!(&KEYMAP[..10], b"xkb_keymap");
@@ -1667,26 +1653,26 @@ mod tests {
     fn spec_rejects_zero_dimensions() {
         let dir = std::env::temp_dir().join(format!("uflinux-rds-resize-{}", std::process::id()));
         assert!(
-            DesktopSpec::new("pila", 0, 480, dir.clone())
+            DesktopSpec::new("uflinux-session", 0, 480, dir.clone())
                 .validate()
                 .is_err()
         );
         assert!(
-            DesktopSpec::new("pila", 640, 480, dir.clone())
+            DesktopSpec::new("uflinux-session", 640, 480, dir.clone())
                 .validate()
                 .is_ok()
         );
         let _ = fs::remove_dir_all(&dir);
     }
 
-    /// Spawns a real headless compositor (`pila`), checks modes with wlr-randr and
+    /// Spawns a real headless compositor with a private PipeWire graph and
     /// drives one frame plus some input. Run with:
     /// `cargo test -p uflinux-rds-wayland -- --ignored --nocapture`
     #[test]
     #[ignore = "spawns a real headless compositor; run with `cargo test -- --ignored`"]
     fn end_to_end_desktop_session() {
         let dir = std::env::temp_dir().join(format!("uflinux-rds-e2e-{}", std::process::id()));
-        let command = "pila";
+        let command = "uflinux-session";
         let mut spec = DesktopSpec::new(command, 1280, 720, dir.clone());
         spec.refresh = 30;
         let mut backend = DesktopBackend::spawn(spec).expect("spawn the compositor");
@@ -1714,7 +1700,7 @@ mod tests {
                         .expect("timed out waiting for resized frame");
                     if (frame.width, frame.height) == (width, height) {
                         assert_eq!(backend.size(), (width, height));
-                        // Pila's built-in test modes used to reset RDP to 60 Hz.
+                        // The compositor's built-in test modes used to reset RDP to 60 Hz.
                         let output = std::process::Command::new("wlr-randr")
                             .env("WAYLAND_DISPLAY", backend.socket_path().unwrap())
                             .env_remove("WAYLAND_SOCKET")
@@ -1724,7 +1710,10 @@ mod tests {
                         assert!(output.status.success());
                         let modes = String::from_utf8(output.stdout).unwrap();
                         let current = modes.lines().find(|line| line.contains("current")).unwrap();
-                        assert!(current.contains(&format!("{width}x{height} px, 30.")), "{modes}");
+                        assert!(
+                            current.contains(&format!("{width}x{height} px, 30.")),
+                            "{modes}"
+                        );
                         break;
                     }
                 }

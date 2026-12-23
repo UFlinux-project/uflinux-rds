@@ -4466,7 +4466,6 @@ dependencies = [
  "libc",
  "nix",
  "thiserror",
- "toml",
  "tracing",
  "uflinux-rds-common",
  "wayland-client",

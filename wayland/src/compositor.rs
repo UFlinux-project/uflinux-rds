@@ -1,4 +1,4 @@
-//! Nested pila compositor lifecycle: fork, exec, supervise, tear down.
+//! Headless compositor lifecycle: fork, exec, supervise, tear down.
 //!
 //! One [`Compositor`] runs per RDP session. It is spawned with
 //! [`Compositor::spawn`], which returns only once the compositor's private
@@ -68,29 +68,7 @@ impl Compositor {
         let env = child_env(spec, target.as_ref());
         let filename = CString::new(command.as_str())
             .map_err(|e| BackendError::spawn(command.clone(), e.to_string()))?;
-        let mut args = vec![filename.clone()];
-        if Path::new(&command)
-            .file_name()
-            .is_some_and(|name| name == "pila")
-        {
-            // Bare compositor for backend tests and explicitly shell-less sessions.
-            let mode = format!(
-                "HEADLESS-1:{}x{}@{}/fixed",
-                spec.width, spec.height, spec.refresh
-            );
-            for arg in [
-                "--backend",
-                "headless",
-                "--headless-outputs",
-                &mode,
-                "--command",
-                ":",
-                "--config",
-                "/dev/null",
-            ] {
-                args.push(CString::new(arg).expect("fixed argument or numeric mode"));
-            }
-        }
+        let args = [filename.clone()];
 
         // CLOEXEC error pipe: `exec` closes the child's end, so an immediate
         // EOF in the parent means the exec succeeded. Anything the child
@@ -150,7 +128,7 @@ impl Compositor {
 
     /// Block until the compositor creates its socket, or the child dies.
     ///
-    /// Discover Pila’s wayland-N socket in the private runtime directory.
+    /// Discover the compositor’s wayland-N socket in the private runtime directory.
     fn discover_socket(&mut self, timeout: Duration) -> Result<(), BackendError> {
         let deadline = Instant::now() + timeout;
         while Instant::now() < deadline {
@@ -277,7 +255,7 @@ struct TargetUser {
     home: PathBuf,
 }
 
-/// `true` for the socket names a pila compositor may choose via
+/// `true` for the socket names a Wayland compositor may choose via
 /// `wl_display_add_socket_auto`, i.e. `wayland`, `wayland-0`, `wayland-71`.
 fn is_socket_name(name: &std::ffi::OsStr) -> bool {
     let name = name.to_string_lossy();
@@ -314,7 +292,7 @@ fn prune_stale_sockets(runtime_dir: &Path) {
         let stale_socket = entry
             .file_type()
             .is_ok_and(|file_type| file_type.is_socket() && is_socket_name(&name));
-        // pila also drops a `<socket>.lock` next to the socket.
+        // Wayland also drops a `<socket>.lock` next to the socket.
         let stale_lock = name.to_string_lossy().starts_with("wayland-")
             && name.to_string_lossy().ends_with(".lock");
         if stale_socket || stale_lock {
@@ -339,10 +317,10 @@ fn child_env(spec: &DesktopSpec, target: Option<&TargetUser>) -> Vec<CString> {
                         | "DISPLAY"
                         | "WAYLAND_SOCKET"
                         | "UFLINUX_RDS_MODE"
+                        | "UFLINUX_RDS_TRANSPORT"
+                        | "UFLINUX_COMPOSITOR"
                         | "XDG_SESSION_DESKTOP"
-                        | "PILA_SOCKET"
                         | "UFLINUX_COMPOSITOR_PID"
-                        | "UFLINUX_PILA_DEFAULTS"
                         | "DBUS_SESSION_BUS_ADDRESS"
                         | "XDG_SESSION_ID"
                         | "XDG_SEAT"
@@ -370,7 +348,16 @@ fn child_env(spec: &DesktopSpec, target: Option<&TargetUser>) -> Vec<CString> {
             "UFLINUX_RDS_MODE",
             format!("{}x{}@{}", spec.width, spec.height, spec.refresh),
         ),
-        ("XDG_SESSION_DESKTOP", "pila".to_string()),
+        ("XDG_SESSION_DESKTOP", "UFlinux".to_string()),
+        (
+            "UFLINUX_RDS_TRANSPORT",
+            if spec.pipewire() {
+                "pipewire"
+            } else {
+                "wayland"
+            }
+            .to_string(),
+        ),
         ("XDG_RUNTIME_DIR", spec.runtime_dir.display().to_string()),
         ("UFLINUX_RDS_SESSION", "1".to_string()),
         ("XDG_SESSION_TYPE", "wayland".to_string()),
@@ -379,19 +366,6 @@ fn child_env(spec: &DesktopSpec, target: Option<&TargetUser>) -> Vec<CString> {
         .into_iter()
         .map(|(k, v)| (k.to_string(), v))
         .collect();
-    if Path::new(&spec.command)
-        .file_name()
-        .is_some_and(|name| name == "pila")
-    {
-        overrides.push((
-            "XDG_STATE_HOME".into(),
-            spec.runtime_dir.display().to_string(),
-        ));
-        overrides.push((
-            "XDG_CONFIG_HOME".into(),
-            spec.runtime_dir.display().to_string(),
-        ));
-    }
     if let Some(session_id) = &spec.session_id {
         overrides.push(("XDG_SESSION_ID".to_owned(), session_id.clone()));
     }
@@ -539,20 +513,24 @@ mod tests {
 
     #[test]
     fn env_overrides_replace_inherited_values() {
-        let env = child_env(&DesktopSpec::new("pila", 640, 480, "/run/user/1000"), None);
+        let env = child_env(
+            &DesktopSpec::new("uflinux-session", 640, 480, "/run/user/1000"),
+            None,
+        );
         let text: Vec<String> = env
             .iter()
             .map(|e| e.to_string_lossy().into_owned())
             .collect();
         assert!(text.iter().any(|e| e == "UFLINUX_RDS_MODE=640x480@60"));
         assert!(text.iter().any(|e| e == "XDG_RUNTIME_DIR=/run/user/1000"));
+        assert!(text.iter().any(|e| e == "UFLINUX_RDS_TRANSPORT=pipewire"));
         for name in ["WAYLAND_DISPLAY=", "DISPLAY=", "WAYLAND_SOCKET="] {
             assert!(text.iter().all(|entry| !entry.starts_with(name)));
         }
     }
 
     #[test]
-    fn socket_names_must_look_like_pila_auto_names() {
+    fn socket_names_must_look_like_wayland_auto_names() {
         assert!(is_socket_name(OsStr::new("wayland")));
         assert!(is_socket_name(OsStr::new("wayland-0")));
         assert!(is_socket_name(OsStr::new("wayland-42")));
@@ -570,7 +548,7 @@ mod tests {
         assert!(find_socket(&dir).is_none());
 
         // A bound unix socket is exactly what a running compositor leaves
-        // behind, so bind one under a pila-style name.
+        // behind, so bind one under a Wayland-style name.
         let _listener = UnixListener::bind(dir.join("wayland-3")).expect("bind");
         assert_eq!(find_socket(&dir), Some(dir.join("wayland-3")));
 

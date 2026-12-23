@@ -283,7 +283,7 @@ mod tests {
             "--transport",
             "web",
             "--session-command",
-            "pila --backend headless",
+            "uflinux-session --headless",
             "--idle-timeout",
             "0",
         ])
@@ -293,7 +293,10 @@ mod tests {
         assert_eq!(args.status_fd, Some(8));
         assert_eq!(args.session_user(), Some("panos"));
         assert_eq!(args.transport, Transport::Web);
-        assert_eq!(args.session_command.as_deref(), Some("pila --backend headless"));
+        assert_eq!(
+            args.session_command.as_deref(),
+            Some("uflinux-session --headless")
+        );
         assert_eq!(args.idle_timeout, Some(0));
     }
 
@@ -308,12 +311,12 @@ mod tests {
             "--config",
             "/etc/uflinux/rds.json",
             "--session-command",
-            "pila",
+            "uflinux-session",
         ])
         .expect("broker command line");
         assert_eq!(args.client_fd, Some(3));
         assert_eq!(args.status_fd, Some(4));
-        assert_eq!(args.session_command.as_deref(), Some("pila"));
+        assert_eq!(args.session_command.as_deref(), Some("uflinux-session"));
     }
 
     #[test]
@@ -351,14 +354,17 @@ mod tests {
             ("UFLINUX_RDS_CLIENT_FD".to_owned(), "3".to_owned()),
             ("UFLINUX_RDS_STATUS_FD".to_owned(), "4".to_owned()),
             ("UFLINUX_RDS_CONFIG".to_owned(), "/env/rds.json".to_owned()),
-            ("UFLINUX_RDS_SESSION_COMMAND".to_owned(), "cage".to_owned()),
+            (
+                "UFLINUX_RDS_SESSION_COMMAND".to_owned(),
+                "test-compositor".to_owned(),
+            ),
             ("UFLINUX_RDS_SESSION_USER".to_owned(), "fromenv".to_owned()),
         ];
         let args = Args::parse(Vec::new(), env.clone()).expect("env only");
         assert_eq!(args.client_fd, Some(3));
         assert_eq!(args.status_fd, Some(4));
         assert_eq!(args.config, PathBuf::from("/env/rds.json"));
-        assert_eq!(args.session_command.as_deref(), Some("cage"));
+        assert_eq!(args.session_command.as_deref(), Some("test-compositor"));
         assert_eq!(args.session_user(), Some("fromenv"));
 
         let overridden = Args::parse(vec!["--client-fd".to_owned(), "9".to_owned()], env)

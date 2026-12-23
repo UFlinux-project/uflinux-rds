@@ -1,6 +1,6 @@
 //! Frame pacing.
 //!
-//! Pila schedules damaged frames at the negotiated headless refresh rate.
+//! Mutter schedules damaged frames at the negotiated headless refresh rate.
 //! The network ceiling still applies when a client or compositor runs faster.
 //!
 //! The gate is a plain struct over an injectable clock so the arithmetic can be

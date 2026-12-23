@@ -86,9 +86,10 @@ The session host creates private desktop runtime directories under
    user's supplementary groups and a private `XDG_RUNTIME_DIR` owned by it —
    and starts the headless compositor for `session_command` (by default the
    `uflinux-session` launcher, so the session gets its own D-Bus session bus,
-   `uflinux-compositor`, pila and everything in `/usr/libexec/uflinux-autostart`),
-   attaching to it over Wayland using the virtual-pointer, virtual-keyboard and
-   screencopy protocols. Input is injected rather than shared, so two users on
+   `uflinux-compositor` and the desktop). The private session uses Mutter
+   RemoteDesktop for input and PipeWire for video. Each resize switches to a
+   fresh frame stream. Moonlight presents the stream in a private Wolf viewer.
+   Input is scoped to the remote session, so two users on
    one machine cannot see or drive each other's desktop. This is why the service
    runs as root: the desktop must belong to whoever logged in, not to whoever
    owns the daemon.

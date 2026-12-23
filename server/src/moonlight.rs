@@ -355,19 +355,27 @@ fn serve(mut socket: UnixStream) -> io::Result<()> {
     command
         .env("XDG_RUNTIME_DIR", &desktop)
         .env("UFLINUX_RDS_SESSION", "1")
+        .env("UFLINUX_RDS_MODE", "1920x1080@60")
         .env("XDG_SESSION_TYPE", "wayland")
         .env("XDG_SESSION_CLASS", "user");
     if let Some(id) = &login.session_id {
         command.env("XDG_SESSION_ID", id);
     }
-    let desktop_process = on_display(command, &desktop_display)?;
+    let desktop_process = Process(command.spawn()?);
+    let mut viewer = account_command("/usr/bin/uflinux-desktop", &owner)?;
+    viewer
+        .arg("--moonlight-display")
+        .env("XDG_RUNTIME_DIR", &desktop)
+        .env("GDK_BACKEND", "wayland")
+        .env("GTK_A11Y", "none");
+    let viewer_process = on_display(viewer, &desktop_display)?;
     drop(desktop_display);
     let audio_deadline = Instant::now() + Duration::from_secs(8);
     let mut audio = None;
     let mut last_input = Instant::now();
     let registry = Path::new(WOLF_RUN).join(format!("input-{}", request.session));
     let private_pulse = desktop.join("pulse/native");
-    while !disconnected(&mut socket)? && !desktop_process.exited()? {
+    while !disconnected(&mut socket)? && !desktop_process.exited()? && !viewer_process.exited()? {
         if last_input.elapsed() >= Duration::from_millis(100) {
             if let Err(error) = sync_gamepads(&registry, &devices, &owner) {
                 eprintln!("Moonlight gamepad: {error}");
