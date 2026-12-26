@@ -15,7 +15,7 @@ use std::sync::mpsc::{
 };
 use std::sync::{Arc, Mutex, MutexGuard};
 use std::thread::JoinHandle;
-use std::time::Duration;
+use std::time::{Duration, Instant};
 
 use bytes::Bytes;
 use nix::errno::Errno;
@@ -265,8 +265,41 @@ impl Capture {
     }
 }
 
-// `frame` is dropped without an explicit `destroy()`; the compositor reaps
-// the object when the capture is abandoned.
+// A failed copy can be reported synchronously on every round trip.
+// Keep accepting keyboard, pointer and resize events while waiting to retry.
+#[derive(Default)]
+struct CaptureRetry {
+    until: Option<Instant>,
+    failures: u8,
+}
+
+impl CaptureRetry {
+    fn failed(&mut self, now: Instant) {
+        let delay = (16_u64 << self.failures).min(1000);
+        self.failures = (self.failures + 1).min(6);
+        self.until = Some(now + Duration::from_millis(delay));
+    }
+
+    fn poll_ms(&self, now: Instant) -> i32 {
+        self.until.map_or(1000, |deadline| {
+            deadline
+                .saturating_duration_since(now)
+                .as_nanos()
+                .div_ceil(1_000_000)
+                .min(1000) as i32
+        })
+    }
+}
+
+// Wayland shm pool lengths and buffer dimensions are signed 32-bit values.
+// Every format accepted by pixel_order uses four bytes per pixel.
+fn frame_size(width: u32, height: u32, stride: u32) -> Option<usize> {
+    if width == 0 || height == 0 || stride < width.checked_mul(4)? {
+        return None;
+    }
+    let bytes = height.checked_mul(stride)?;
+    (bytes <= i32::MAX as u32).then_some(bytes as usize)
+}
 
 /// The user-data object dispatched on the event-loop thread.
 struct Session {
@@ -287,6 +320,7 @@ struct Session {
     bound_outputs: Vec<u32>,
     heads: Vec<ZwlrOutputHeadV1>,
     capture: Option<Capture>,
+    retry: CaptureRetry,
     shm_buf: Option<ShmBuffer>,
     scratch: Vec<u8>,
     previous: Bytes,
@@ -330,6 +364,7 @@ impl Session {
             bound_outputs: Vec::new(),
             heads: Vec::new(),
             capture: None,
+            retry: CaptureRetry::default(),
             shm_buf: None,
             scratch: Vec::new(),
             previous: Bytes::new(),
@@ -434,6 +469,10 @@ impl Session {
         let Some(output) = self.outputs.first().cloned() else {
             return;
         };
+        if self.retry.until.is_some_and(|until| Instant::now() < until) {
+            return;
+        }
+        self.retry.until = None;
         let frame = self
             .screencopy
             .capture_output(0, &output, &self.qhandle, ());
@@ -607,10 +646,10 @@ impl Session {
             self.abandon_capture(proxy);
             return;
         };
-        let size = (stride as u64 * height as u64) as usize;
-        if size == 0 {
+        let Some(size) = frame_size(width, height, stride) else {
+            self.abandon_capture(proxy);
             return;
-        }
+        };
         if self
             .shm_buf
             .as_ref()
@@ -619,6 +658,7 @@ impl Session {
             self.shm_buf = None;
         }
         if self.shm_buf.is_none() && !self.create_shm_buffer(width, height, stride, format, size) {
+            self.abandon_capture(proxy);
             return;
         }
 
@@ -721,6 +761,7 @@ impl Session {
 
     fn abandon_capture(&mut self, proxy: &ZwlrScreencopyFrameV1) {
         self.capture = None;
+        self.retry.failed(Instant::now());
         proxy.destroy();
     }
 }
@@ -803,9 +844,11 @@ impl Dispatch<ZwlrScreencopyFrameV1, ()> for Session {
                         )
                     });
                 let Some((width, height, stride, inverted, order)) = geometry else {
+                    session.abandon_capture(proxy);
                     return;
                 };
                 let Some(buf) = session.shm_buf.as_ref() else {
+                    session.abandon_capture(proxy);
                     return;
                 };
                 pixels_to_rgba_into(
@@ -819,6 +862,7 @@ impl Dispatch<ZwlrScreencopyFrameV1, ()> for Session {
                 );
                 // The frame is done, but the shm buffer and its mapping stay
                 // around for the next capture.
+                session.retry = CaptureRetry::default();
                 session.capture = None;
                 proxy.destroy();
                 session.deliver(width, height);
@@ -890,6 +934,7 @@ impl Dispatch<ZwlrOutputConfigurationV1, ()> for Session {
             cfg_evt::Event::Succeeded => {
                 // A damage request on the old geometry can wait indefinitely
                 // for a change on an idle desktop. Request the new output.
+                session.retry = CaptureRetry::default();
                 if let Some(old) = session.capture.take() {
                     old.frame.destroy();
                 }
@@ -1096,9 +1141,9 @@ fn event_loop(
                     revents: 0,
                 },
             ];
-            // SAFETY: both descriptors remain live until poll returns. The
-            // timeout is only a child-liveness backstop.
-            let ready = unsafe { libc::poll(fds.as_mut_ptr(), 2, 1000) };
+            let timeout = session.retry.poll_ms(Instant::now());
+            // SAFETY: both descriptors remain live until poll returns.
+            let ready = unsafe { libc::poll(fds.as_mut_ptr(), 2, timeout) };
             if ready < 0 && Errno::last() != Errno::EINTR {
                 session.fail(BackendError::wayland(std::io::Error::last_os_error()));
                 break;
@@ -1169,7 +1214,13 @@ impl DesktopBackend {
     /// a compositor that starts but never publishes its socket yields
     /// [`BackendError::Connect`]. On any error the child process is terminated.
     pub fn spawn(spec: DesktopSpec) -> Result<Self, BackendError> {
-        fs::create_dir_all(&spec.runtime_dir)?;
+        use std::os::unix::fs::DirBuilderExt;
+        // The PipeWire helper requires a private runtime directory even if
+        // the launcher did not pre-create it and the process umask is 022.
+        fs::DirBuilder::new()
+            .recursive(true)
+            .mode(0o700)
+            .create(&spec.runtime_dir)?;
         let runtime_dir = spec.runtime_dir.clone();
         match Self::start(spec) {
             Ok(started) => Ok(Self {
@@ -1544,6 +1595,34 @@ mod tests {
     }
 
     #[test]
+    fn retries_are_bounded_and_round_up_fractional_milliseconds() {
+        let mut retry = CaptureRetry::default();
+        let now = Instant::now();
+        retry.failed(now);
+        assert_eq!(retry.poll_ms(now + Duration::from_micros(450)), 16);
+        assert_eq!(retry.poll_ms(now + Duration::from_millis(16)), 0);
+        for _ in 0..100 {
+            retry.failed(now);
+        }
+        assert_eq!(retry.poll_ms(now), 1000);
+    }
+
+    #[test]
+    fn only_valid_shm_rows_and_pool_lengths_are_accepted() {
+        assert_eq!(frame_size(1280, 720, 5184), Some(720 * 5184));
+        for (w, h, stride) in [
+            (0, 1, 4),
+            (1, 0, 4),
+            (1280, 720, 512),
+            (1, u32::MAX, 4),
+            (1, 2, 1 << 30),
+            (u32::MAX, 2, 32),
+        ] {
+            assert_eq!(frame_size(w, h, stride), None);
+        }
+    }
+
+    #[test]
     fn damage_from_a_dropped_frame_survives_into_the_next_one() {
         // Screen goes 0 -> 1 while the encoder is busy, then stays at 1. The
         // dropped frame must not move the baseline, so the change is still
@@ -1665,6 +1744,57 @@ mod tests {
         let _ = fs::remove_dir_all(&dir);
     }
 
+    // Use the standard wl_output mode event on both Mutter and wlroots.
+    // The test session has one virtual output.
+    #[derive(Default)]
+    struct CurrentMode(Option<(i32, i32, i32)>);
+
+    impl Dispatch<WlRegistry, GlobalListContents> for CurrentMode {
+        fn event(
+            _: &mut Self,
+            _: &WlRegistry,
+            _: wl_registry::Event,
+            _: &GlobalListContents,
+            _: &Connection,
+            _: &QueueHandle<Self>,
+        ) {
+        }
+    }
+
+    impl Dispatch<WlOutput, ()> for CurrentMode {
+        fn event(
+            state: &mut Self,
+            _: &WlOutput,
+            event: wayland_client::protocol::wl_output::Event,
+            _: &(),
+            _: &Connection,
+            _: &QueueHandle<Self>,
+        ) {
+            use wayland_client::protocol::wl_output::{Event, Mode};
+            if let Event::Mode {
+                flags: WEnum::Value(flags),
+                width,
+                height,
+                refresh,
+            } = event
+            {
+                if flags.contains(Mode::Current) {
+                    state.0 = Some((width, height, refresh));
+                }
+            }
+        }
+    }
+
+    fn current_mode(backend: &DesktopBackend) -> (i32, i32, i32) {
+        let socket = UnixStream::connect(backend.socket_path().unwrap()).unwrap();
+        let conn = Connection::from_socket(socket).unwrap();
+        let (globals, mut queue) = registry_queue_init::<CurrentMode>(&conn).unwrap();
+        let _output: WlOutput = globals.bind(&queue.handle(), 1..=4, ()).unwrap();
+        let mut mode = CurrentMode::default();
+        queue.roundtrip(&mut mode).unwrap();
+        mode.0.expect("current output mode")
+    }
+
     /// Spawns a real headless compositor with a private PipeWire graph and
     /// drives one frame plus some input. Run with:
     /// `cargo test -p uflinux-rds-wayland -- --ignored --nocapture`
@@ -1701,18 +1831,9 @@ mod tests {
                     if (frame.width, frame.height) == (width, height) {
                         assert_eq!(backend.size(), (width, height));
                         // The compositor's built-in test modes used to reset RDP to 60 Hz.
-                        let output = std::process::Command::new("wlr-randr")
-                            .env("WAYLAND_DISPLAY", backend.socket_path().unwrap())
-                            .env_remove("WAYLAND_SOCKET")
-                            .env("LC_ALL", "C")
-                            .output()
-                            .expect("query the headless output");
-                        assert!(output.status.success());
-                        let modes = String::from_utf8(output.stdout).unwrap();
-                        let current = modes.lines().find(|line| line.contains("current")).unwrap();
-                        assert!(
-                            current.contains(&format!("{width}x{height} px, 30.")),
-                            "{modes}"
+                        assert_eq!(
+                            current_mode(&backend),
+                            (width as i32, height as i32, 30_000)
                         );
                         break;
                     }
